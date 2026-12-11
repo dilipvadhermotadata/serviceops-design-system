@@ -1,0 +1,32 @@
+{
+  "components": {
+    "app-components-utilities-theme-component": {
+      "id": "app-components-utilities-theme-component",
+      "name": "FlotoThemeComponent",
+      "path": "./stories/product/utilities/ThemeComponent.stories.js",
+      "stories": {
+        "app-components-utilities-theme-component--default-palette": {
+          "id": "app-components-utilities-theme-component--default-palette",
+          "name": "Default Palette",
+          "description": "No saved palette: the default ServiceOps palette is applied."
+        },
+        "app-components-utilities-theme-component--brand-palette": {
+          "id": "app-components-utilities-theme-component--brand-palette",
+          "name": "Brand Palette",
+          "description": "A tenant brand palette (teal) re-colours primary buttons, links and nav."
+        },
+        "app-components-utilities-theme-component--low-contrast-primary": {
+          "id": "app-components-utilities-theme-component--low-contrast-primary",
+          "name": "Low Contrast Primary",
+          "description": "Brand colour too close to body text: links keep the default blue (WCAG 1.4.1)."
+        },
+        "app-components-utilities-theme-component--all-variants": {
+          "id": "app-components-utilities-theme-component--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

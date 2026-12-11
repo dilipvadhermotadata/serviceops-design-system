@@ -1,0 +1,30 @@
+{
+  "components": {
+    "app-components-forms-font-family-selector": {
+      "id": "app-components-forms-font-family-selector",
+      "name": "FlotoFontFamilySelector",
+      "path": "./stories/product/data-entry/FontFamilySelector.stories.js",
+      "stories": {
+        "app-components-forms-font-family-selector--playground": {
+          "id": "app-components-forms-font-family-selector--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-font-family-selector--preselected": {
+          "id": "app-components-forms-font-family-selector--preselected",
+          "name": "Preselected"
+        },
+        "app-components-forms-font-family-selector--pick-font": {
+          "id": "app-components-forms-font-family-selector--pick-font",
+          "name": "Pick a font",
+          "description": "Open the list and pick the second font."
+        },
+        "app-components-forms-font-family-selector--all-variants": {
+          "id": "app-components-forms-font-family-selector--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

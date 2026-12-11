@@ -1,0 +1,60 @@
+{
+  "components": {
+    "foundation-colors": {
+      "id": "foundation-colors",
+      "name": "Colors",
+      "path": "./stories/foundations/Colors.stories.js",
+      "stories": {
+        "foundation-colors--brand": {
+          "id": "foundation-colors--brand",
+          "name": "Brand"
+        },
+        "foundation-colors--neutrals": {
+          "id": "foundation-colors--neutrals",
+          "name": "Neutrals"
+        },
+        "foundation-colors--status-colors": {
+          "id": "foundation-colors--status-colors",
+          "name": "Status Colors"
+        },
+        "foundation-colors--chart-palette": {
+          "id": "foundation-colors--chart-palette",
+          "name": "Chart Palette"
+        },
+        "foundation-colors--surfaces": {
+          "id": "foundation-colors--surfaces",
+          "name": "Surfaces"
+        },
+        "foundation-colors--text-colors": {
+          "id": "foundation-colors--text-colors",
+          "name": "Text Colors"
+        },
+        "foundation-colors--borders": {
+          "id": "foundation-colors--borders",
+          "name": "Borders"
+        },
+        "foundation-colors--severity": {
+          "id": "foundation-colors--severity",
+          "name": "Severity",
+          "description": "Severity ramp: base colour + its tint. Monitoring states, SLA, health."
+        },
+        "foundation-colors--status-tags": {
+          "id": "foundation-colors--status-tags",
+          "name": "Status Tags",
+          "description": "Detail-page status tag pairs (background + text) with their measured contrast."
+        },
+        "foundation-colors--all-tokens": {
+          "id": "foundation-colors--all-tokens",
+          "name": "All colour tokens",
+          "description": "Every colour custom property the app declares, read from the loaded\nstylesheets. Search by name or value. \"Dark\" marks tokens restated in the\n`[data-theme='dark-theme']` block — tokens without it keep their light value."
+        },
+        "foundation-colors--key-pairs": {
+          "id": "foundation-colors--key-pairs",
+          "name": "Key Pairs",
+          "description": "Quick reference used on the Colors page intro: current theme's key pairs."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

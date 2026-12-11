@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{n as t,t as n}from"./modulesStore-C-GhMfZ8.js";function r(){let e=t();return{getModuleRoute:(t,n,r={})=>e.getModuleRoute(t,n,r),getModule:t=>e.getModule(t),getCurrentModule:()=>e.currentModule,getAvailableModules:()=>e.availableModules,setCurrentModule:t=>{e.setCurrentModule(t)}}}var i=e((()=>{n()}));export{r as n,i as t};

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-data-display-icon": {
+      "id": "suggested-design-system-data-display-icon",
+      "name": "Icon",
+      "path": "./stories/suggested/Icon.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/Icon.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/Icon.stories.js:\nimport spec from '../_proposed/specs/Icon'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Data display/Icon',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

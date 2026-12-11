@@ -1,0 +1,40 @@
+{
+  "v": 1,
+  "docs": {
+    "introduction-welcome--docs": {
+      "id": "introduction-welcome--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/introduction-welcome--docs.json#/components/introduction-welcome--docs/docs/introduction-welcome--docs"
+      },
+      "title": "Introduction/Welcome",
+      "summary": "# ServiceOps Design System This Storybook is the living reference for the **ServiceOps (Mo..."
+    },
+    "introduction-getting-started--docs": {
+      "id": "introduction-getting-started--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/introduction-getting-started--docs.json#/components/introduction-getting-started--docs/docs/introduction-getting-started--docs"
+      },
+      "title": "Introduction/Getting Started",
+      "summary": "# Getting Started ## Run it locally ```bash cd new-ui/storybook npm install # first time o..."
+    },
+    "introduction-contributing--docs": {
+      "id": "introduction-contributing--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/introduction-contributing--docs.json#/components/introduction-contributing--docs/docs/introduction-contributing--docs"
+      },
+      "title": "Introduction/Contributing",
+      "summary": "# Contributing The full engineering guide is `stories/_shared/AUTHORING.md`. This page is ..."
+    },
+    "design-system-audit-component-inventory--docs": {
+      "id": "design-system-audit-component-inventory--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/design-system-audit-component-inventory--docs.json#/components/design-system-audit-component-inventory--docs/docs/design-system-audit-component-inventory--docs"
+      },
+      "title": "Design System Audit/Component Inventory"
+    }
+  }
+}

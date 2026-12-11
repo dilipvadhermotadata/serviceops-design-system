@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-role-picker": {
+      "id": "app-components-pickers-role-picker",
+      "name": "FlotoRolePicker",
+      "path": "./stories/product/pickers/RolePicker.stories.js",
+      "description": "Picks a user role. Loads roles from `POST /role/search/byqual`; pass `roles` to supply them yourself. With `mandatory` the default role is selected.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/RolePicker.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/pickers/RolePicker.stories.js:\nimport FlotoRolePicker from '@components/data-picker/_base-role-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks a user role. Loads roles from `POST /role/search/byqual`; pass `roles` to supply them yourself. With `mandatory` the default role is selected.\n */\nconst meta = {\n  title: 'App Components/Pickers/Role Picker',\n  component: FlotoRolePicker,\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\n    placeholder: { control: 'text' },\n    isRequester: { control: 'boolean', description: 'Load requester roles.' },\n    keepUnassigned: { control: 'boolean', description: 'Prepend a \"Default\" option.' },\n    mandatory: { control: 'boolean' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: { asInput: true },\n  render: renderPicker(FlotoRolePicker),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 2 } }\nexport const Multiple = { args: { multiple: true, modelValue: [2, 3] } }\nexport const Disabled = { args: { disabled: true, modelValue: 2 } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('Change Manager') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoRolePicker')\n"
+      }
+    }
+  }
+}

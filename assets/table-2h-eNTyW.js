@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";var t,n=e((()=>{t=(e,t=350,n=80)=>{let r=n;return e&&(r=e&&e<=7?e*43+50>150?e*43+50:150:t),r}}));export{n,t};

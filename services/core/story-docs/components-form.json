@@ -1,0 +1,56 @@
+{
+  "components": {
+    "components-form": {
+      "id": "components-form",
+      "name": "MForm",
+      "path": "./stories/components/data-entry/Form.stories.js",
+      "stories": {
+        "components-form--playground": {
+          "id": "components-form--playground",
+          "name": "Playground"
+        },
+        "components-form--layouts": {
+          "id": "components-form--layouts",
+          "name": "Layouts",
+          "description": "MForm layouts and options, plus MFormItem states, with product usage."
+        },
+        "components-form--labels-and-required-marks": {
+          "id": "components-form--labels-and-required-marks",
+          "name": "Labels And Required Marks"
+        },
+        "components-form--validation-states": {
+          "id": "components-form--validation-states",
+          "name": "Validation States"
+        },
+        "components-form--custom-submit-row": {
+          "id": "components-form--custom-submit-row",
+          "name": "Custom Submit Row"
+        },
+        "components-form--submitting": {
+          "id": "components-form--submitting",
+          "name": "Submitting"
+        },
+        "components-form--new-incident": {
+          "id": "components-form--new-incident",
+          "name": "New Incident",
+          "description": "A realistic **New Incident** form, validated with vee-validate the same way\n`FlotoForm` does it (`VForm` + `VField` → `MFormItem :error`)."
+        },
+        "components-form--new-incident-validation": {
+          "id": "components-form--new-incident-validation",
+          "name": "New Incident Validation",
+          "description": "Submitting the empty form shows an error under every required field."
+        },
+        "components-form--new-incident-submit": {
+          "id": "components-form--new-incident-submit",
+          "name": "New Incident Submit",
+          "description": "Filling every required field and submitting creates the incident."
+        },
+        "components-form--all-variants": {
+          "id": "components-form--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

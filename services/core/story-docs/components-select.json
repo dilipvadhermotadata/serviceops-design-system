@@ -1,0 +1,93 @@
+{
+  "components": {
+    "components-select": {
+      "id": "components-select",
+      "name": "MSelect",
+      "path": "./stories/components/data-entry/Select.stories.js",
+      "stories": {
+        "components-select--playground": {
+          "id": "components-select--playground",
+          "name": "Playground"
+        },
+        "components-select--preselected": {
+          "id": "components-select--preselected",
+          "name": "Preselected",
+          "description": "MSelect modes, sizes and states, with product usage."
+        },
+        "components-select--sizes": {
+          "id": "components-select--sizes",
+          "name": "Sizes"
+        },
+        "components-select--multiple": {
+          "id": "components-select--multiple",
+          "name": "Multiple"
+        },
+        "components-select--multiple-collapsed": {
+          "id": "components-select--multiple-collapsed",
+          "name": "Multiple Collapsed",
+          "description": "`maxTagCount` keeps a multi-select on one line."
+        },
+        "components-select--tags": {
+          "id": "components-select--tags",
+          "name": "Tags",
+          "description": "`tags` mode lets the user add free values (e.g. labels on a request); `,` splits entries."
+        },
+        "components-select--searchable": {
+          "id": "components-select--searchable",
+          "name": "Searchable"
+        },
+        "components-select--option-children": {
+          "id": "components-select--option-children",
+          "name": "Option Children",
+          "description": "Children API: `MSelectOption` with a custom label, and disabled options."
+        },
+        "components-select--disabled-options": {
+          "id": "components-select--disabled-options",
+          "name": "Disabled Options"
+        },
+        "components-select--groups": {
+          "id": "components-select--groups",
+          "name": "Groups",
+          "description": "Grouped options with `MSelectOptGroup` (technicians by support group)."
+        },
+        "components-select--custom-option-slot": {
+          "id": "components-select--custom-option-slot",
+          "name": "Custom Option Slot",
+          "description": "Custom option rendering through the scoped `option` slot."
+        },
+        "components-select--loading": {
+          "id": "components-select--loading",
+          "name": "Loading"
+        },
+        "components-select--empty": {
+          "id": "components-select--empty",
+          "name": "Empty",
+          "description": "No options: the dropdown shows `MNoData`."
+        },
+        "components-select--many-options": {
+          "id": "components-select--many-options",
+          "name": "Many Options"
+        },
+        "components-select--states": {
+          "id": "components-select--states",
+          "name": "States"
+        },
+        "components-select--open-and-select": {
+          "id": "components-select--open-and-select",
+          "name": "Open And Select",
+          "description": "Interaction test: open the dropdown, choose \"High\", value + events update."
+        },
+        "components-select--search-and-multi-select": {
+          "id": "components-select--search-and-multi-select",
+          "name": "Search And Multi Select",
+          "description": "Interaction test: type to filter, then pick two technicians in multiple mode."
+        },
+        "components-select--all-variants": {
+          "id": "components-select--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

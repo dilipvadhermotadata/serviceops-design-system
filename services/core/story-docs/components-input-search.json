@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-input-search": {
+      "id": "components-input-search",
+      "name": "MInputSearch",
+      "path": "./stories/components/data-entry/InputSearch.stories.js",
+      "stories": {
+        "components-input-search--playground": {
+          "id": "components-input-search--playground",
+          "name": "Playground"
+        },
+        "components-input-search--enter-button": {
+          "id": "components-input-search--enter-button",
+          "name": "Enter Button",
+          "description": "MInputSearch variants. The product never renders it directly (search inputs use FlotoSearchBar)."
+        },
+        "components-input-search--loading": {
+          "id": "components-input-search--loading",
+          "name": "Loading"
+        },
+        "components-input-search--variants": {
+          "id": "components-input-search--variants",
+          "name": "Variants"
+        },
+        "components-input-search--search-behaviour": {
+          "id": "components-input-search--search-behaviour",
+          "name": "Search Behaviour",
+          "description": "Interaction test: typing updates v-model; the search button and Enter both emit `search` with the text."
+        },
+        "components-input-search--all-variants": {
+          "id": "components-input-search--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

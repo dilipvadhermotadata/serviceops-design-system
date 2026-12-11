@@ -1,0 +1,35 @@
+{
+  "components": {
+    "app-components-navigation-anchor-link": {
+      "id": "app-components-navigation-anchor-link",
+      "name": "FlotoAnchorLink",
+      "path": "./stories/product/navigation/AnchorLink.stories.js",
+      "stories": {
+        "app-components-navigation-anchor-link--playground": {
+          "id": "app-components-navigation-anchor-link--playground",
+          "name": "Playground"
+        },
+        "app-components-navigation-anchor-link--with-icon": {
+          "id": "app-components-navigation-anchor-link--with-icon",
+          "name": "With icon"
+        },
+        "app-components-navigation-anchor-link--in-text": {
+          "id": "app-components-navigation-anchor-link--in-text",
+          "name": "In text",
+          "description": "Inline in body text."
+        },
+        "app-components-navigation-anchor-link--keyboard-and-click": {
+          "id": "app-components-navigation-anchor-link--keyboard-and-click",
+          "name": "Keyboard and click",
+          "description": "Click, Enter and Space all fire `click`."
+        },
+        "app-components-navigation-anchor-link--all-variants": {
+          "id": "app-components-navigation-anchor-link--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

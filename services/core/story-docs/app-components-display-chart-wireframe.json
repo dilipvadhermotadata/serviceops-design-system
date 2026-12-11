@@ -1,0 +1,42 @@
+{
+  "components": {
+    "app-components-display-chart-wireframe": {
+      "id": "app-components-display-chart-wireframe",
+      "name": "FlotoChartWireframe",
+      "path": "./stories/product/data-display/ChartWireframe.stories.js",
+      "stories": {
+        "app-components-display-chart-wireframe--playground": {
+          "id": "app-components-display-chart-wireframe--playground",
+          "name": "Playground"
+        },
+        "app-components-display-chart-wireframe--line": {
+          "id": "app-components-display-chart-wireframe--line",
+          "name": "Line"
+        },
+        "app-components-display-chart-wireframe--donut": {
+          "id": "app-components-display-chart-wireframe--donut",
+          "name": "Donut"
+        },
+        "app-components-display-chart-wireframe--horizontal-bar": {
+          "id": "app-components-display-chart-wireframe--horizontal-bar",
+          "name": "Horizontal Bar"
+        },
+        "app-components-display-chart-wireframe--stacked": {
+          "id": "app-components-display-chart-wireframe--stacked",
+          "name": "Stacked"
+        },
+        "app-components-display-chart-wireframe--dashboard-tiles": {
+          "id": "app-components-display-chart-wireframe--dashboard-tiles",
+          "name": "Dashboard Tiles",
+          "description": "Same tiles as the dashboard layout drawer."
+        },
+        "app-components-display-chart-wireframe--all-variants": {
+          "id": "app-components-display-chart-wireframe--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

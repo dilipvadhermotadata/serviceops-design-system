@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-data-display-badge": {
+      "id": "suggested-design-system-data-display-badge",
+      "name": "Badge",
+      "path": "./stories/suggested/Badge.stories.js",
+      "stories": {
+        "suggested-design-system-data-display-badge--spec": {
+          "id": "suggested-design-system-data-display-badge--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

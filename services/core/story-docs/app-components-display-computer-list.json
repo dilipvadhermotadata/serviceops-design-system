@@ -1,0 +1,46 @@
+{
+  "components": {
+    "app-components-display-computer-list": {
+      "id": "app-components-display-computer-list",
+      "name": "FlotoComputerList",
+      "path": "./stories/product/data-display/ComputerList.stories.js",
+      "stories": {
+        "app-components-display-computer-list--playground": {
+          "id": "app-components-display-computer-list--playground",
+          "name": "Playground"
+        },
+        "app-components-display-computer-list--searchable": {
+          "id": "app-components-display-computer-list--searchable",
+          "name": "Searchable"
+        },
+        "app-components-display-computer-list--selectable-with-actions": {
+          "id": "app-components-display-computer-list--selectable-with-actions",
+          "name": "Selectable with actions"
+        },
+        "app-components-display-computer-list--card-view": {
+          "id": "app-components-display-computer-list--card-view",
+          "name": "Card view"
+        },
+        "app-components-display-computer-list--agent-ids": {
+          "id": "app-components-display-computer-list--agent-ids",
+          "name": "Agent IDs"
+        },
+        "app-components-display-computer-list--empty": {
+          "id": "app-components-display-computer-list--empty",
+          "name": "Empty"
+        },
+        "app-components-display-computer-list--custom-fetch-fn": {
+          "id": "app-components-display-computer-list--custom-fetch-fn",
+          "name": "Custom fetchFn",
+          "description": "Rows from a caller-supplied `fetchFn` instead of the endpoint search API."
+        },
+        "app-components-display-computer-list--all-variants": {
+          "id": "app-components-display-computer-list--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-date-time-picker": {
+      "id": "app-components-not-defined-in-the-product-date-time-picker",
+      "name": "DateTimePicker",
+      "path": "./stories/product/not-defined/FlotoDateTimePicker.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/product/not-defined/FlotoDateTimePicker.stories.js: (24:0)\n> 24 | export default { ...nd.meta, title: 'App Components/Not Defined in the Product/Date Time Picker' }\n     | ^\n\n./stories/product/not-defined/FlotoDateTimePicker.stories.js:\n/**\n * <FlotoDateTimePicker>: used in the product but NOT DEFINED anywhere, so it renders nothing.\n * The schedule time of a workflow conversation. FlotoDatePicker already picks date and time.\n * Page built by ./_not-defined.js. Matched in the catalogue by its tag name: FlotoDateTimePicker\n */\nimport { h, resolveComponent } from 'vue'\nimport DsDatePicker from '../../_proposed/DsDatePicker.vue'\nimport { notDefinedStories } from './_not-defined'\n\nconst nd = notDefinedStories({\n  tag: 'FlotoDateTimePicker',\n  title: 'App Components/Not Defined in the Product/Date Time Picker',\n  intent: \"The schedule time of a workflow conversation. FlotoDatePicker already picks date and time.\",\n  snippet: \"<FlotoDateTimePicker\\n  v-model=\\\"formData.scheduleTime\\\"\\n  :available-keywords=\\\"availableKeywords\\\"\\n  :module-name=\\\"moduleName\\\"\\n  :sub-module-name=\\\"subModuleName\\\"\\n  :keyword-placement=\\\"keywordPlacement\\\"\\n/>\",\n  where: \"components/workflow/nodes/action/conversation-action/conversation-action-input.vue:90\",\n  args: { modelValue: 1796700600000, availableKeywords: [], moduleName: 'request', subModuleName: undefined, keywordPlacement: 'bottom' },\n  argTypes: { modelValue: { control: 'number', description: 'Epoch ms.' } },\n  \n  closest: { name: 'FlotoDatePicker', render: (a) => h(resolveComponent('FlotoDatePicker'), { modelValue: a.modelValue }) },\n  suggested: (a) => h(DsDatePicker, { modelValue: a.modelValue, mode: 'datetime', label: 'Schedule time' }),\n  \n})\n\nexport default { ...nd.meta, title: 'App Components/Not Defined in the Product/Date Time Picker' }\nexport const Playground = nd.Playground\nexport const InTheProduct = nd.InTheProduct\nexport const AllVariants = nd.AllVariants\n"
+      }
+    }
+  }
+}

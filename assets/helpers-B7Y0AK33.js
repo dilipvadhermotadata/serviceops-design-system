@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{$l as t,As as n,Zl as r,ks as i}from"./modulesStore-C-GhMfZ8.js";var a,o,s=e((()=>{r(),i(),a=()=>{let{assetTypes:e,assetTypeOptions:r}=t(n());return{assetTypes:e,assetTypeOptions:r}},o=()=>{let e=n();return{initAssetTypes:e.init,fetchAssetTypes:e.fetch,destroyAssetTypes:e.destroy}}}));export{a as n,o as r,s as t};

@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-priority-picker": {
+      "id": "app-components-pickers-priority-picker",
+      "name": "FlotoPriorityPicker",
+      "path": "./stories/product/pickers/PriorityPicker.stories.js",
+      "description": "Picks a ticket priority. Options load from `/priority/list` (mocked here with\nthe shared `PRIORITIES` fixture) and render through `FlotoDropdownPicker`.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/PriorityPicker.stories.js: (11:0)\n> 11 | const meta = {\n     | ^\n\n./stories/product/pickers/PriorityPicker.stories.js:\nimport { ref } from 'vue'\nimport { expect, userEvent, within, waitFor } from 'storybook/test'\nimport FlotoPriorityPicker from '@components/data-picker/_base-priority-picker.vue'\nimport { PRIORITIES } from '@sb/fixtures'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks a ticket priority. Options load from `/priority/list` (mocked here with\n * the shared `PRIORITIES` fixture) and render through `FlotoDropdownPicker`.\n */\nconst meta = {\n  title: 'App Components/Pickers/Priority Picker',\n  component: FlotoPriorityPicker,\n  argTypes: {\n    modelValue: { control: 'select', options: [undefined, ...PRIORITIES.map((p) => p.id)] },\n    'onUpdate:modelValue': { action: 'update:model-value', table: { category: 'Events' } },\n  },\n  args: { multiple: false, mandatory: false },\n  render: (args) => ({\n    components: { FlotoPriorityPicker },\n    setup() {\n      const value = ref(args.modelValue)\n      return { args, value }\n    },\n    template: '<div style=\"width:260px\"><FlotoPriorityPicker v-bind=\"args\" v-model=\"value\" /></div>',\n  }),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 3 } }\nexport const Multiple = { args: { multiple: true, modelValue: [1, 2] } }\nexport const Mandatory = { args: { mandatory: true } }\n\n/** Server returned nothing: the picker renders with no options. */\nexport const Empty = {\n  parameters: { mockApi: [{ url: /\\/priority\\//, response: { objectList: [] } }] },\n}\n\nexport const OpenAndSelect = {\n  play: async ({ canvasElement }) => {\n    const canvas = within(canvasElement)\n    const trigger = await canvas.findByRole('button').catch(() => canvasElement.querySelector('.ant-dropdown-trigger, [role=\"combobox\"], .dropdown-trigger') )\n    await userEvent.click(trigger)\n    const body = within(document.body)\n    await waitFor(() => expect(body.getByText('High')).toBeVisible())\n  },\n}\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoPriorityPicker')\n"
+      }
+    }
+  }
+}

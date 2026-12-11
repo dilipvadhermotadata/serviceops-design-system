@@ -1,0 +1,39 @@
+{
+  "components": {
+    "app-components-navigation-nav-list": {
+      "id": "app-components-navigation-nav-list",
+      "name": "FlotoNavList",
+      "path": "./stories/product/navigation/NavList.stories.js",
+      "stories": {
+        "app-components-navigation-nav-list--playground": {
+          "id": "app-components-navigation-nav-list--playground",
+          "name": "Playground"
+        },
+        "app-components-navigation-nav-list--collapse-group": {
+          "id": "app-components-navigation-nav-list--collapse-group",
+          "name": "Collapse Group",
+          "description": "Click a group header to collapse it; its rows unmount, the count stays."
+        },
+        "app-components-navigation-nav-list--large-windowed-list": {
+          "id": "app-components-navigation-nav-list--large-windowed-list",
+          "name": "Large Windowed List",
+          "description": "400 rows: only the visible window (+ buffer) is in the DOM."
+        },
+        "app-components-navigation-nav-list--empty": {
+          "id": "app-components-navigation-nav-list--empty",
+          "name": "Empty"
+        },
+        "app-components-navigation-nav-list--without-group-icons": {
+          "id": "app-components-navigation-nav-list--without-group-icons",
+          "name": "Without Group Icons"
+        },
+        "app-components-navigation-nav-list--all-variants": {
+          "id": "app-components-navigation-nav-list--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

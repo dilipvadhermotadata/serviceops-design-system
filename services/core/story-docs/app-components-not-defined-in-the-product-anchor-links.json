@@ -1,0 +1,24 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-anchor-links": {
+      "id": "app-components-not-defined-in-the-product-anchor-links",
+      "name": "AnchorLinks",
+      "path": "./stories/product/not-defined/FlotoAnchorLinks.stories.js",
+      "stories": {
+        "app-components-not-defined-in-the-product-anchor-links--playground": {
+          "id": "app-components-not-defined-in-the-product-anchor-links--playground",
+          "name": "Playground"
+        },
+        "app-components-not-defined-in-the-product-anchor-links--in-the-product": {
+          "id": "app-components-not-defined-in-the-product-anchor-links--in-the-product",
+          "name": "In The Product"
+        },
+        "app-components-not-defined-in-the-product-anchor-links--all-variants": {
+          "id": "app-components-not-defined-in-the-product-anchor-links--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

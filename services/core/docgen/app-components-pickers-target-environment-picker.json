@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-target-environment-picker": {
+      "id": "app-components-pickers-target-environment-picker",
+      "name": "FlotoTargetEnvironmentPicker",
+      "path": "./stories/product/pickers/TargetEnvironmentPicker.stories.js",
+      "description": "Picks the environment a change targets. Searches the server as you type (`POST /change/targetenvironment/search/byqual`). Renders as an input.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/TargetEnvironmentPicker.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/pickers/TargetEnvironmentPicker.stories.js:\nimport FlotoTargetEnvironmentPicker from '@components/data-picker/_base-target-environment-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks the environment a change targets. Searches the server as you type (`POST /change/targetenvironment/search/byqual`). Renders as an input.\n */\nconst meta = {\n  title: 'App Components/Pickers/Target Environment Picker',\n  component: FlotoTargetEnvironmentPicker,\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\n    placeholder: { control: 'text' },\n    validateArchivedValue: { control: 'boolean' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: {},\n  render: renderPicker(FlotoTargetEnvironmentPicker),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 3 } }\nexport const Multiple = { args: { multiple: true, modelValue: [1, 4] } }\nexport const Disabled = { args: { disabled: true, modelValue: 3 } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('Staging') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoTargetEnvironmentPicker')\n"
+      }
+    }
+  }
+}

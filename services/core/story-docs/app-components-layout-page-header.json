@@ -1,0 +1,48 @@
+{
+  "components": {
+    "app-components-layout-page-header": {
+      "id": "app-components-layout-page-header",
+      "name": "FlotoPageHeader",
+      "path": "./stories/product/layout/PageHeader.stories.js",
+      "stories": {
+        "app-components-layout-page-header--playground": {
+          "id": "app-components-layout-page-header--playground",
+          "name": "Playground"
+        },
+        "app-components-layout-page-header--with-back-link": {
+          "id": "app-components-layout-page-header--with-back-link",
+          "name": "With Back Link"
+        },
+        "app-components-layout-page-header--with-actions": {
+          "id": "app-components-layout-page-header--with-actions",
+          "name": "With Actions",
+          "description": "Typical list-page header: title, actions on the right, divider below."
+        },
+        "app-components-layout-page-header--ticket-detail": {
+          "id": "app-components-layout-page-header--ticket-detail",
+          "name": "Ticket Detail",
+          "description": "Detail-page header: back link, ticket ID, status tag and a metadata line."
+        },
+        "app-components-layout-page-header--long-title-truncation": {
+          "id": "app-components-layout-page-header--long-title-truncation",
+          "name": "Long Title Truncation",
+          "description": "Long titles truncate to one line; past 100 characters the text itself is cut.\n\nKnown quirk (product): the inner row uses `flex-no-wrap`, which is not a\nTailwind v4 utility, so in narrow containers the back button wraps onto its\nown line above a long title."
+        },
+        "app-components-layout-page-header--no-padding": {
+          "id": "app-components-layout-page-header--no-padding",
+          "name": "No Padding"
+        },
+        "app-components-layout-page-header--custom-back-button": {
+          "id": "app-components-layout-page-header--custom-back-button",
+          "name": "Custom Back Button"
+        },
+        "app-components-layout-page-header--all-variants": {
+          "id": "app-components-layout-page-header--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

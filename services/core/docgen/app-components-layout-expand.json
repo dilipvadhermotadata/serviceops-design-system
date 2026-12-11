@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-layout-expand": {
+      "id": "app-components-layout-expand",
+      "name": "FlotoExpand",
+      "path": "./stories/product/layout/Expand.stories.js",
+      "description": "Height transition for a single child that is added/removed with `v-if`.\nIt has no state of its own — wrap the element you toggle. When you also want\na trigger and open/closed state, use `FlotoExpandableView`, which is built on this.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/layout/Expand.stories.js: (11:0)\n> 11 | const meta = {\n     | ^\n\n./stories/product/layout/Expand.stories.js:\nimport { ref } from 'vue'\nimport { expect, userEvent, within, waitFor } from 'storybook/test'\nimport FlotoExpand from '@components/_base-expand.vue'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Height transition for a single child that is added/removed with `v-if`.\n * It has no state of its own — wrap the element you toggle. When you also want\n * a trigger and open/closed state, use `FlotoExpandableView`, which is built on this.\n */\nconst meta = {\n  title: 'App Components/Layout/Expand',\n  component: FlotoExpand,\n  argTypes: {\n    default: { control: false, description: 'Single element toggled with `v-if`', table: { category: 'Slots' } },\n  },\n  render: () => ({\n    components: { FlotoExpand },\n    setup: () => ({ show: ref(false) }),\n    template: `\n      <div style=\"width:520px\" class=\"sb-col\">\n        <div><MButton size=\"small\" variant=\"default\" @click=\"show = !show\">{{ show ? 'Hide' : 'Show' }} SLA breakdown</MButton></div>\n        <FlotoExpand>\n          <div v-if=\"show\" class=\"sb-frame\" data-testid=\"panel\">\n            <div class=\"flex justify-between\"><span>First response</span><span>45 min of 1 h</span></div>\n            <div class=\"flex justify-between\"><span>Resolution</span><span>6 h 10 min of 8 h</span></div>\n            <div class=\"flex justify-between\"><span>Paused (awaiting requester)</span><span>1 h 20 min</span></div>\n          </div>\n        </FlotoExpand>\n      </div>`,\n  }),\n}\nexport default meta\n\nexport const Playground = {}\n\nexport const ToggleInteraction = {\n  name: 'Toggle interaction',\n  play: async ({ canvasElement }) => {\n    const canvas = within(canvasElement)\n    expect(canvas.queryByTestId('panel')).toBeNull()\n    await userEvent.click(canvas.getByRole('button', { name: /Show SLA breakdown/ }))\n    await waitFor(() => expect(canvas.getByText('First response')).toBeVisible())\n    await userEvent.click(canvas.getByRole('button', { name: /Hide SLA breakdown/ }))\n    await waitFor(() => expect(canvas.queryByTestId('panel')).toBeNull())\n  },\n}\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoExpand')\n"
+      }
+    }
+  }
+}

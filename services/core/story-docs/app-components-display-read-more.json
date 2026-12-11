@@ -1,0 +1,44 @@
+{
+  "components": {
+    "app-components-display-read-more": {
+      "id": "app-components-display-read-more",
+      "name": "FlotoReadMore",
+      "path": "./stories/product/data-display/ReadMore.stories.js",
+      "stories": {
+        "app-components-display-read-more--playground": {
+          "id": "app-components-display-read-more--playground",
+          "name": "Playground"
+        },
+        "app-components-display-read-more--expand-and-collapse": {
+          "id": "app-components-display-read-more--expand-and-collapse",
+          "name": "Expand And Collapse",
+          "description": "Click the toggle: content expands, label flips, `update:expanded` fires."
+        },
+        "app-components-display-read-more--with-icon": {
+          "id": "app-components-display-read-more--with-icon",
+          "name": "With Icon"
+        },
+        "app-components-display-read-more--custom-labels": {
+          "id": "app-components-display-read-more--custom-labels",
+          "name": "Custom Labels"
+        },
+        "app-components-display-read-more--view-only": {
+          "id": "app-components-display-read-more--view-only",
+          "name": "View Only",
+          "description": "`viewOnly`: the toggle asks the host to open the value elsewhere."
+        },
+        "app-components-display-read-more--short-content": {
+          "id": "app-components-display-read-more--short-content",
+          "name": "Short Content",
+          "description": "Content shorter than `height`: no toggle is rendered."
+        },
+        "app-components-display-read-more--all-variants": {
+          "id": "app-components-display-read-more--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

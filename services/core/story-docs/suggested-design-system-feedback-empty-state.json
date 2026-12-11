@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-feedback-empty-state": {
+      "id": "suggested-design-system-feedback-empty-state",
+      "name": "Emptystate",
+      "path": "./stories/suggested/EmptyState.stories.js",
+      "stories": {
+        "suggested-design-system-feedback-empty-state--spec": {
+          "id": "suggested-design-system-feedback-empty-state--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

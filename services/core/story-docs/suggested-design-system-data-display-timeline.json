@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-data-display-timeline": {
+      "id": "suggested-design-system-data-display-timeline",
+      "name": "Timeline",
+      "path": "./stories/suggested/Timeline.stories.js",
+      "stories": {
+        "suggested-design-system-data-display-timeline--spec": {
+          "id": "suggested-design-system-data-display-timeline--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

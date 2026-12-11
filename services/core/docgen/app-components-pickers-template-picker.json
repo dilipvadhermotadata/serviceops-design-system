@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-template-picker": {
+      "id": "app-components-pickers-template-picker",
+      "name": "FlotoTemplatePicker",
+      "path": "./stories/product/pickers/TemplatePicker.stories.js",
+      "description": "Picks a ticket template for a module (`POST /<module>/template/search/byqual`, enabled only). Emits `templateSelected` with the full template.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/TemplatePicker.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/pickers/TemplatePicker.stories.js:\nimport FlotoTemplatePicker from '@components/data-picker/_base-template-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks a ticket template for a module (`POST /<module>/template/search/byqual`, enabled only). Emits `templateSelected` with the full template.\n */\nconst meta = {\n  title: 'App Components/Pickers/Template Picker',\n  component: FlotoTemplatePicker,\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    disabled: { control: 'boolean' },\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\n    placeholder: { control: 'text' },\n    moduleName: { control: 'select', options: ['request', 'problem', 'change', 'release'] },\n    onTemplateSelected: { action: 'templateSelected', table: { category: 'Events' } },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: { asInput: true, moduleName: 'request' },\n  render: renderPicker(FlotoTemplatePicker),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 2 } }\nexport const Disabled = { args: { disabled: true, modelValue: 2 } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('Software Install') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoTemplatePicker')\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "components": {
+    "components-drawer": {
+      "id": "components-drawer",
+      "name": "MDrawer",
+      "path": "./stories/components/feedback/Drawer.stories.js",
+      "stories": {
+        "components-drawer--playground": {
+          "id": "components-drawer--playground",
+          "name": "Playground"
+        },
+        "components-drawer--opened": {
+          "id": "components-drawer--opened",
+          "name": "Opened"
+        },
+        "components-drawer--placements": {
+          "id": "components-drawer--placements",
+          "name": "Placements"
+        },
+        "components-drawer--widths": {
+          "id": "components-drawer--widths",
+          "name": "Widths"
+        },
+        "components-drawer--with-footer": {
+          "id": "components-drawer--with-footer",
+          "name": "With Footer",
+          "description": "Footer + header `extra` slots: the bulk-edit pattern."
+        },
+        "components-drawer--nested": {
+          "id": "components-drawer--nested",
+          "name": "Nested",
+          "description": "A drawer opened from inside another drawer; the parent is not pushed."
+        },
+        "components-drawer--not-closable": {
+          "id": "components-drawer--not-closable",
+          "name": "Not Closable"
+        },
+        "components-drawer--open-and-close": {
+          "id": "components-drawer--open-and-close",
+          "name": "Open And Close",
+          "description": "Open, then close with ×: `close` fires and the panel slides away."
+        },
+        "components-drawer--rules": {
+          "id": "components-drawer--rules",
+          "name": "Rules"
+        },
+        "components-drawer--all-variants": {
+          "id": "components-drawer--all-variants",
+          "name": "All Variants",
+          "description": "Placement, width and options, with product usage. Click Open to see each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

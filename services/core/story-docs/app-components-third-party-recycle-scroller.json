@@ -1,0 +1,94 @@
+{
+  "components": {
+    "app-components-third-party-recycle-scroller": {
+      "id": "app-components-third-party-recycle-scroller",
+      "name": "RecycleDemo",
+      "path": "./stories/product/third-party/RecycleScroller.stories.js",
+      "stories": {
+        "app-components-third-party-recycle-scroller--playground": {
+          "id": "app-components-third-party-recycle-scroller--playground",
+          "name": "Playground",
+          "snippet": "<script lang=\"ts\" setup>\nimport { RecycleDemo } from './_scrollers';\n</script>\n\n<template>\n  <RecycleDemo :buffer=\"500\" :count=\"5000\" :itemSize=\"36\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { RecycleDemo } from './_scrollers';\n</script>\n\n<template>\n  <RecycleDemo",
+            {
+              "kind": "attr",
+              "arg": "buffer",
+              "text": " :buffer=\"500\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "count",
+              "text": " :count=\"5000\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemSize",
+              "text": " :itemSize=\"36\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "count",
+                "itemSize",
+                "buffer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "app-components-third-party-recycle-scroller--in-the-product": {
+          "id": "app-components-third-party-recycle-scroller--in-the-product",
+          "name": "In the product (InfiniteTree)",
+          "snippet": "<script lang=\"ts\" setup>\nimport { RecycleDemo } from './_scrollers';\n</script>\n\n<template>\n  <RecycleDemo :buffer=\"500\" :count=\"20000\" :itemSize=\"36\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { RecycleDemo } from './_scrollers';\n</script>\n\n<template>\n  <RecycleDemo",
+            {
+              "kind": "attr",
+              "arg": "buffer",
+              "text": " :buffer=\"500\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "count",
+              "text": " :count=\"20000\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemSize",
+              "text": " :itemSize=\"36\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "count",
+                "itemSize",
+                "buffer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "app-components-third-party-recycle-scroller--all-variants": {
+          "id": "app-components-third-party-recycle-scroller--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

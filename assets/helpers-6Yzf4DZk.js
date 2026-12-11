@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{$l as t,Zl as n}from"./modulesStore-C-GhMfZ8.js";import{r,t as i}from"./mspConfigStore-YD8rLam2.js";var a,o,s=e((()=>{n(),i(),a=()=>{let{enableMsp:e}=t(r());return{enableMsp:e}},o=()=>({fetchMspConfigs:r().fetch})}));export{a as n,o as r,s as t};

@@ -1,0 +1,66 @@
+{
+  "components": {
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "name": "MCheckbox",
+      "path": "./stories/components/data-entry/Checkbox.stories.js",
+      "stories": {
+        "components-checkbox--playground": {
+          "id": "components-checkbox--playground",
+          "name": "Playground"
+        },
+        "components-checkbox--states": {
+          "id": "components-checkbox--states",
+          "name": "States",
+          "description": "MCheckbox and MCheckboxGroup, with product usage."
+        },
+        "components-checkbox--without-label": {
+          "id": "components-checkbox--without-label",
+          "name": "Without Label"
+        },
+        "components-checkbox--long-label": {
+          "id": "components-checkbox--long-label",
+          "name": "Long Label"
+        },
+        "components-checkbox--group": {
+          "id": "components-checkbox--group",
+          "name": "Group",
+          "description": "`MCheckboxGroup` with `options` and `v-model` (array of values)."
+        },
+        "components-checkbox--group-vertical": {
+          "id": "components-checkbox--group-vertical",
+          "name": "Group Vertical",
+          "description": "Group with `MCheckbox` children laid out vertically, one option disabled."
+        },
+        "components-checkbox--group-disabled": {
+          "id": "components-checkbox--group-disabled",
+          "name": "Group Disabled"
+        },
+        "components-checkbox--select-all": {
+          "id": "components-checkbox--select-all",
+          "name": "Select All",
+          "description": "Select-all pattern: the header checkbox is indeterminate while only some rows are selected."
+        },
+        "components-checkbox--toggle-behaviour": {
+          "id": "components-checkbox--toggle-behaviour",
+          "name": "Toggle Behaviour",
+          "description": "Interaction test: clicking and pressing Space toggle the checkbox; `change` emits the boolean."
+        },
+        "components-checkbox--disabled-ignores-click": {
+          "id": "components-checkbox--disabled-ignores-click",
+          "name": "Disabled Ignores Click",
+          "description": "Disabled checkboxes ignore clicks."
+        },
+        "components-checkbox--rules": {
+          "id": "components-checkbox--rules",
+          "name": "Rules"
+        },
+        "components-checkbox--all-variants": {
+          "id": "components-checkbox--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

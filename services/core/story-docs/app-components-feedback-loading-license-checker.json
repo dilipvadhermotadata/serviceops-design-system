@@ -1,0 +1,32 @@
+{
+  "components": {
+    "app-components-feedback-loading-license-checker": {
+      "id": "app-components-feedback-loading-license-checker",
+      "name": "FlotoLicenseChecker",
+      "path": "./stories/product/feedback/LicenseChecker.stories.js",
+      "stories": {
+        "app-components-feedback-loading-license-checker--valid-license": {
+          "id": "app-components-feedback-loading-license-checker--valid-license",
+          "name": "Valid License",
+          "description": "Active subscription: the app content renders."
+        },
+        "app-components-feedback-loading-license-checker--license-expired": {
+          "id": "app-components-feedback-loading-license-checker--license-expired",
+          "name": "License Expired",
+          "description": "Subscription expiry date passed: the app is replaced by the contact-sales notice."
+        },
+        "app-components-feedback-loading-license-checker--trial-expired": {
+          "id": "app-components-feedback-loading-license-checker--trial-expired",
+          "name": "Trial Expired",
+          "description": "Trial ended: same notice, worded for the trial."
+        },
+        "app-components-feedback-loading-license-checker--all-variants": {
+          "id": "app-components-feedback-loading-license-checker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

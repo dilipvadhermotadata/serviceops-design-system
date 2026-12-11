@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-technician-picker": {
+      "id": "app-components-pickers-technician-picker",
+      "name": "FlotoTechnicianPicker",
+      "path": "./stories/product/pickers/TechnicianPicker.stories.js",
+      "description": "Picks a technician (with avatar). Reads the technician store (`GET /technician/list`) plus `/technician/active/list` for availability. Supports group scoping (`groupId`), `excludeIds` and an advanced-search drawer.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/TechnicianPicker.stories.js: (10:0)\n> 10 | const meta = {\n     | ^\n\n./stories/product/pickers/TechnicianPicker.stories.js:\nimport FlotoTechnicianPicker from '@components/data-picker/_base-technician-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { withPickerStores } from '@sb/picker-stores'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks a technician (with avatar). Reads the technician store (`GET /technician/list`) plus `/technician/active/list` for availability. Supports group scoping (`groupId`), `excludeIds` and an advanced-search drawer.\n */\nconst meta = {\n  title: 'App Components/Pickers/Technician Picker',\n  component: FlotoTechnicianPicker,\n  decorators: [withPickerStores],\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\n    placeholder: { control: 'text' },\n    groupId: { control: 'number' },\n    showAvatar: { control: 'boolean' },\n    showLoadIndicator: { control: 'boolean' },\n    keepUnassigned: { control: 'boolean' },\n    excludeIds: { control: 'object' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: { asInput: true },\n  render: renderPicker(FlotoTechnicianPicker, 340),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 101 } }\nexport const Multiple = { args: { multiple: true, modelValue: [100, 102] } }\nexport const Disabled = { args: { disabled: true, modelValue: 101 } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('Kenji Tanaka') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoTechnicianPicker', {\n  only: ['asInput', 'disabled', 'multiple', 'mandatorySelection', 'showLoadIndicator', 'changeTechnicianOnGroupChange', 'keepUnassigned', 'showAvatar'],\n})\n"
+      }
+    }
+  }
+}

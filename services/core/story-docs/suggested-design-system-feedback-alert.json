@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-feedback-alert": {
+      "id": "suggested-design-system-feedback-alert",
+      "name": "Alert",
+      "path": "./stories/suggested/Alert.stories.js",
+      "stories": {
+        "suggested-design-system-feedback-alert--spec": {
+          "id": "suggested-design-system-feedback-alert--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,38 @@
+{
+  "components": {
+    "app-components-pickers-asset-type-picker": {
+      "id": "app-components-pickers-asset-type-picker",
+      "name": "FlotoAssetTypePicker",
+      "path": "./stories/product/pickers/AssetTypePicker.stories.js",
+      "stories": {
+        "app-components-pickers-asset-type-picker--default": {
+          "id": "app-components-pickers-asset-type-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-asset-type-picker--preselected": {
+          "id": "app-components-pickers-asset-type-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-asset-type-picker--multiple": {
+          "id": "app-components-pickers-asset-type-picker--multiple",
+          "name": "Multiple"
+        },
+        "app-components-pickers-asset-type-picker--disabled": {
+          "id": "app-components-pickers-asset-type-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-asset-type-picker--open-and-see-options": {
+          "id": "app-components-pickers-asset-type-picker--open-and-see-options",
+          "name": "Open And See Options",
+          "description": "Opens the tree and checks the mocked nodes are listed."
+        },
+        "app-components-pickers-asset-type-picker--all-variants": {
+          "id": "app-components-pickers-asset-type-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

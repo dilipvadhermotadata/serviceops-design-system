@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-source-picker": {
+      "id": "app-components-pickers-source-picker",
+      "name": "FlotoSourcePicker",
+      "path": "./stories/product/pickers/SourcePicker.stories.js",
+      "description": "Picks how a ticket arrived (Email, Portal, Phone …). Reads the source store, which the app warms at sign-in (`GET /source/list`).",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/SourcePicker.stories.js: (10:0)\n> 10 | const meta = {\n     | ^\n\n./stories/product/pickers/SourcePicker.stories.js:\nimport FlotoSourcePicker from '@components/data-picker/_base-source-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { withPickerStores } from '@sb/picker-stores'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks how a ticket arrived (Email, Portal, Phone …). Reads the source store, which the app warms at sign-in (`GET /source/list`).\n */\nconst meta = {\n  title: 'App Components/Pickers/Source Picker',\n  component: FlotoSourcePicker,\n  decorators: [withPickerStores],\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\n    placeholder: { control: 'text' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: { asInput: true },\n  render: renderPicker(FlotoSourcePicker),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 3 } }\nexport const Multiple = { args: { multiple: true, modelValue: [1, 2] } }\nexport const Disabled = { args: { disabled: true, modelValue: 3 } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('Walk-in') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoSourcePicker')\n"
+      }
+    }
+  }
+}

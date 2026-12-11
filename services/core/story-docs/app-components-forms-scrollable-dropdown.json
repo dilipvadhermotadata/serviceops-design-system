@@ -1,0 +1,39 @@
+{
+  "components": {
+    "app-components-forms-scrollable-dropdown": {
+      "id": "app-components-forms-scrollable-dropdown",
+      "name": "FlotoScrollDropdown",
+      "path": "./stories/product/data-entry/ScrollableDropdown.stories.js",
+      "stories": {
+        "app-components-forms-scrollable-dropdown--playground": {
+          "id": "app-components-forms-scrollable-dropdown--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-scrollable-dropdown--select-item": {
+          "id": "app-components-forms-scrollable-dropdown--select-item",
+          "name": "Select Item",
+          "description": "Click the trigger, pick an item: emits the key and closes."
+        },
+        "app-components-forms-scrollable-dropdown--with-search-and-footer": {
+          "id": "app-components-forms-scrollable-dropdown--with-search-and-footer",
+          "name": "With Search And Footer",
+          "description": "Search box in `before-menu`, host-side filtering via `filteredOptions`, footer in `after-menu`."
+        },
+        "app-components-forms-scrollable-dropdown--empty": {
+          "id": "app-components-forms-scrollable-dropdown--empty",
+          "name": "Empty"
+        },
+        "app-components-forms-scrollable-dropdown--disabled": {
+          "id": "app-components-forms-scrollable-dropdown--disabled",
+          "name": "Disabled"
+        },
+        "app-components-forms-scrollable-dropdown--all-variants": {
+          "id": "app-components-forms-scrollable-dropdown--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{n as t,t as n}from"./purify.es-BNM7HSuV.js";function r(e){return e?t.sanitize(e,{USE_PROFILES:{html:!0},ADD_ATTR:[`style`]}):``}var i=e((()=>{n()}));export{r as n,i as t};

@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-requester-picker": {
+      "id": "app-components-pickers-requester-picker",
+      "name": "FlotoRequesterPicker",
+      "path": "./stories/product/pickers/RequesterPicker.stories.js",
+      "description": "Picks a requester. Searches the server (`POST /requester/search/byqual`) when opened and as you type; supports multiple selection and an advanced-search drawer.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/RequesterPicker.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/pickers/RequesterPicker.stories.js:\nimport FlotoRequesterPicker from '@components/data-picker/_base-requester-picker.vue'\r\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\r\nimport { renderPicker, openTypeAndSee } from './_helpers'\r\nimport { autoVariants } from '../../_shared/AutoVariants'\r\n\r\n/**\r\n * Picks a requester. Searches the server (`POST /requester/search/byqual`) when opened and as you type; supports multiple selection and an advanced-search drawer.\r\n */\r\nconst meta = {\r\n  title: 'App Components/Pickers/Requester Picker',\r\n  component: FlotoRequesterPicker,\r\n  parameters: { mockApi: PICKER_ROUTES },\r\n  argTypes: {\r\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\r\n    disabled: { control: 'boolean' },\r\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\r\n    placeholder: { control: 'text' },\r\n    immediateSearch: { control: 'boolean' },\r\n    keepUnassigned: { control: 'boolean' },\r\n    groupId: { control: 'number' },\r\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\r\n  },\r\n  args: { asInput: true },\r\n  render: renderPicker(FlotoRequesterPicker, 320),\r\n}\r\nexport default meta\r\n\r\nexport const Default = {}\r\nexport const Disabled = { args: { disabled: true } }\r\n\r\n/** Opens the picker and checks the mocked options are listed. */\r\n// The picker searches only after 2 typed characters, so type first.\r\nexport const OpenAndSeeOptions = { play: openTypeAndSee('emm', 'Emma Wilson') }\r\n\r\n/** Every variant this component offers, with how often the product uses each one. */\r\nexport const AllVariants = autoVariants(meta, 'FlotoRequesterPicker')\r\n"
+      }
+    }
+  }
+}

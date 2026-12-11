@@ -1,0 +1,52 @@
+{
+  "components": {
+    "components-timeline": {
+      "id": "components-timeline",
+      "name": "MTimeline",
+      "path": "./stories/components/data-display/Timeline.stories.js",
+      "stories": {
+        "components-timeline--playground": {
+          "id": "components-timeline--playground",
+          "name": "Playground"
+        },
+        "components-timeline--alternate": {
+          "id": "components-timeline--alternate",
+          "name": "Alternate",
+          "description": "Default `mode` (`alternate`) when none is passed."
+        },
+        "components-timeline--right": {
+          "id": "components-timeline--right",
+          "name": "Right"
+        },
+        "components-timeline--reversed": {
+          "id": "components-timeline--reversed",
+          "name": "Reversed"
+        },
+        "components-timeline--pending": {
+          "id": "components-timeline--pending",
+          "name": "Pending"
+        },
+        "components-timeline--colours": {
+          "id": "components-timeline--colours",
+          "name": "Colours"
+        },
+        "components-timeline--ticket-activity-history": {
+          "id": "components-timeline--ticket-activity-history",
+          "name": "Ticket Activity History",
+          "description": "Product pattern: ticket activity history with custom dots and field diffs."
+        },
+        "components-timeline--append-activity": {
+          "id": "components-timeline--append-activity",
+          "name": "Append Activity",
+          "description": "Interaction: logging a new activity appends an item to the timeline."
+        },
+        "components-timeline--all-variants": {
+          "id": "components-timeline--all-variants",
+          "name": "All Variants",
+          "description": "Modes and item colours, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

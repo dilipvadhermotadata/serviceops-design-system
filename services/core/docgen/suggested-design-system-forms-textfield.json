@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-forms-textfield": {
+      "id": "suggested-design-system-forms-textfield",
+      "name": "TextField",
+      "path": "./stories/suggested/TextField.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/TextField.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/TextField.stories.js:\nimport spec from '../_proposed/specs/TextField'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Forms/TextField',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

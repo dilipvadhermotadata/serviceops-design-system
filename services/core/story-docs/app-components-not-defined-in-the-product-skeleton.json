@@ -1,0 +1,24 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-skeleton": {
+      "id": "app-components-not-defined-in-the-product-skeleton",
+      "name": "Skeleton",
+      "path": "./stories/product/not-defined/FlotoSkeleton.stories.js",
+      "stories": {
+        "app-components-not-defined-in-the-product-skeleton--playground": {
+          "id": "app-components-not-defined-in-the-product-skeleton--playground",
+          "name": "Playground"
+        },
+        "app-components-not-defined-in-the-product-skeleton--in-the-product": {
+          "id": "app-components-not-defined-in-the-product-skeleton--in-the-product",
+          "name": "In The Product"
+        },
+        "app-components-not-defined-in-the-product-skeleton--all-variants": {
+          "id": "app-components-not-defined-in-the-product-skeleton--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

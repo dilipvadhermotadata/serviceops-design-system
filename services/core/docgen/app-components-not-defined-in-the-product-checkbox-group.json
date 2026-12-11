@@ -1,0 +1,14 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-checkbox-group": {
+      "id": "app-components-not-defined-in-the-product-checkbox-group",
+      "name": "CheckboxGroup",
+      "path": "./stories/product/not-defined/FlotoCheckboxGroup.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/product/not-defined/FlotoCheckboxGroup.stories.js: (24:0)\n> 24 | export default { ...nd.meta, title: 'App Components/Not Defined in the Product/Checkbox Group' }\n     | ^\n\n./stories/product/not-defined/FlotoCheckboxGroup.stories.js:\n/**\n * <FlotoCheckboxGroup>: used in the product but NOT DEFINED anywhere, so it renders nothing.\n * Notification options in the workflow conversation action (MCheckboxGroup is the product group).\n * Page built by ./_not-defined.js. Matched in the catalogue by its tag name: FlotoCheckboxGroup\n */\nimport { h, resolveComponent } from 'vue'\nimport DsCheckbox from '../../_proposed/DsCheckbox.vue'\nimport { notDefinedStories } from './_not-defined'\n\nconst nd = notDefinedStories({\n  tag: 'FlotoCheckboxGroup',\n  title: 'App Components/Not Defined in the Product/Checkbox Group',\n  intent: \"Notification options in the workflow conversation action (MCheckboxGroup is the product group).\",\n  snippet: \"<FlotoCheckboxGroup\\n  v-model=\\\"formData.notificationOptions\\\"\\n  :options=\\\"notificationOptionsList\\\"\\n/>\",\n  where: \"components/workflow/nodes/action/conversation-action/conversation-action-input.vue:76\",\n  args: { modelValue: ['email'], options: [{ label: 'Email', value: 'email' }, { label: 'In-app notification', value: 'in_app' }, { label: 'SMS', value: 'sms' }] },\n  argTypes: { modelValue: { control: 'object' }, options: { control: 'object' } },\n  \n  closest: { name: 'MCheckboxGroup', render: (a) => h(resolveComponent('MCheckboxGroup'), { value: a.modelValue, options: a.options }) },\n  suggested: (a) => h('div', { style: 'display:flex;flex-direction:column;gap:8px' }, a.options.map((o) => h(DsCheckbox, { modelValue: a.modelValue.includes(o.value), label: o.label }))),\n  \n})\n\nexport default { ...nd.meta, title: 'App Components/Not Defined in the Product/Checkbox Group' }\nexport const Playground = nd.Playground\nexport const InTheProduct = nd.InTheProduct\nexport const AllVariants = nd.AllVariants\n"
+      }
+    }
+  }
+}

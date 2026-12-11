@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{Hc as t,Wc as n}from"./modulesStore-C-GhMfZ8.js";var r,i,a=e((()=>{n(),r=t(),i=()=>[{text:r(`packages`),key:`packages_remote_deployment`},{text:`${r(`registry_configuration`)}`,key:`registry_remote_deployment`},{text:`${r(`asset_configuration`)}`,key:`asset_configuration_deployment`}]}));export{a as n,i as t};

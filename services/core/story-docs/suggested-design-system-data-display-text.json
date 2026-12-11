@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-data-display-text": {
+      "id": "suggested-design-system-data-display-text",
+      "name": "Text",
+      "path": "./stories/suggested/Text.stories.js",
+      "stories": {
+        "suggested-design-system-data-display-text--spec": {
+          "id": "suggested-design-system-data-display-text--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

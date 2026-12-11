@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-autocomplete": {
+      "id": "components-autocomplete",
+      "name": "MAutoComplete",
+      "path": "./stories/components/data-entry/AutoComplete.stories.js",
+      "stories": {
+        "components-autocomplete--playground": {
+          "id": "components-autocomplete--playground",
+          "name": "Playground"
+        },
+        "components-autocomplete--email-suggestions": {
+          "id": "components-autocomplete--email-suggestions",
+          "name": "Email Suggestions",
+          "description": "E-mail recipients: suggest `name@domain` completions as the user types."
+        },
+        "components-autocomplete--static-filtered": {
+          "id": "components-autocomplete--static-filtered",
+          "name": "Static Filtered",
+          "description": "Suggest requesters from a static list, filtered by a custom `filterOption`."
+        },
+        "components-autocomplete--states": {
+          "id": "components-autocomplete--states",
+          "name": "States"
+        },
+        "components-autocomplete--type-and-choose": {
+          "id": "components-autocomplete--type-and-choose",
+          "name": "Type And Choose",
+          "description": "Interaction test: type to narrow suggestions, choose one, `change` carries the chosen value."
+        },
+        "components-autocomplete--rules": {
+          "id": "components-autocomplete--rules",
+          "name": "Rules",
+          "description": "Last on the page: which variant for which use case (CODE SUGGESTED; DEV SUGGESTED has its own page)."
+        },
+        "components-autocomplete--all-variants": {
+          "id": "components-autocomplete--all-variants",
+          "name": "All Variants",
+          "description": "MAutoComplete sizes and states, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

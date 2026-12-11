@@ -1,0 +1,50 @@
+{
+  "components": {
+    "components-collapse": {
+      "id": "components-collapse",
+      "name": "MCollapse",
+      "path": "./stories/components/data-display/Collapse.stories.js",
+      "stories": {
+        "components-collapse--playground": {
+          "id": "components-collapse--playground",
+          "name": "Playground"
+        },
+        "components-collapse--multiple-open": {
+          "id": "components-collapse--multiple-open",
+          "name": "Multiple Open"
+        },
+        "components-collapse--all-collapsed": {
+          "id": "components-collapse--all-collapsed",
+          "name": "All Collapsed"
+        },
+        "components-collapse--disabled-panel": {
+          "id": "components-collapse--disabled-panel",
+          "name": "Disabled Panel"
+        },
+        "components-collapse--borderless": {
+          "id": "components-collapse--borderless",
+          "name": "Borderless"
+        },
+        "components-collapse--with-extra-and-no-arrow": {
+          "id": "components-collapse--with-extra-and-no-arrow",
+          "name": "With Extra And No Arrow"
+        },
+        "components-collapse--expand-behaviour": {
+          "id": "components-collapse--expand-behaviour",
+          "name": "Expand Behaviour",
+          "description": "Interaction: clicking a header opens it and (accordion) closes the other one."
+        },
+        "components-collapse--rules": {
+          "id": "components-collapse--rules",
+          "name": "Rules",
+          "description": "Bordered, accordion, icon position and ghost, with product usage."
+        },
+        "components-collapse--all-variants": {
+          "id": "components-collapse--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

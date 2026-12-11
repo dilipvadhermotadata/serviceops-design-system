@@ -1,0 +1,48 @@
+{
+  "components": {
+    "components-floatbutton": {
+      "id": "components-floatbutton",
+      "name": "MFloatButton",
+      "path": "./stories/components/general/FloatButton.stories.js",
+      "stories": {
+        "components-floatbutton--playground": {
+          "id": "components-floatbutton--playground",
+          "name": "Playground"
+        },
+        "components-floatbutton--labelled": {
+          "id": "components-floatbutton--labelled",
+          "name": "Labelled"
+        },
+        "components-floatbutton--default-type": {
+          "id": "components-floatbutton--default-type",
+          "name": "Default Type"
+        },
+        "components-floatbutton--with-badge": {
+          "id": "components-floatbutton--with-badge",
+          "name": "With Badge"
+        },
+        "components-floatbutton--group": {
+          "id": "components-floatbutton--group",
+          "name": "Group",
+          "description": "Group of actions laid out vertically (always visible, no trigger)."
+        },
+        "components-floatbutton--menu-with-backdrop": {
+          "id": "components-floatbutton--menu-with-backdrop",
+          "name": "Menu With Backdrop",
+          "description": "Click-triggered menu with labelled actions, as on the Dashboard page. Open by default."
+        },
+        "components-floatbutton--open-and-close": {
+          "id": "components-floatbutton--open-and-close",
+          "name": "Open And Close",
+          "description": "Interaction test: the trigger opens the menu, and Esc closes it again."
+        },
+        "components-floatbutton--all-variants": {
+          "id": "components-floatbutton--all-variants",
+          "name": "All Variants",
+          "description": "Every type, shape and option, with how often the product uses each one (usage.json)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

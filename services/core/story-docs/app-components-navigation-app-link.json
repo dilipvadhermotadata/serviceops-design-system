@@ -1,0 +1,47 @@
+{
+  "components": {
+    "app-components-navigation-app-link": {
+      "id": "app-components-navigation-app-link",
+      "name": "FlotoLink",
+      "path": "./stories/product/navigation/AppLink.stories.js",
+      "stories": {
+        "app-components-navigation-app-link--playground": {
+          "id": "app-components-navigation-app-link--playground",
+          "name": "Playground"
+        },
+        "app-components-navigation-app-link--as-button": {
+          "id": "app-components-navigation-app-link--as-button",
+          "name": "As button"
+        },
+        "app-components-navigation-app-link--as-button-with-icon": {
+          "id": "app-components-navigation-app-link--as-button-with-icon",
+          "name": "As button with icon"
+        },
+        "app-components-navigation-app-link--disabled": {
+          "id": "app-components-navigation-app-link--disabled",
+          "name": "Disabled"
+        },
+        "app-components-navigation-app-link--new-tab": {
+          "id": "app-components-navigation-app-link--new-tab",
+          "name": "New tab"
+        },
+        "app-components-navigation-app-link--navigates": {
+          "id": "app-components-navigation-app-link--navigates",
+          "name": "Navigates",
+          "description": "Clicking the link navigates the (memory) router."
+        },
+        "app-components-navigation-app-link--button-navigates": {
+          "id": "app-components-navigation-app-link--button-navigates",
+          "name": "Button navigates",
+          "description": "As a button, a click pushes the route."
+        },
+        "app-components-navigation-app-link--all-variants": {
+          "id": "app-components-navigation-app-link--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

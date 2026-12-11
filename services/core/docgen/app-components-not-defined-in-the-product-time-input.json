@@ -1,0 +1,14 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-time-input": {
+      "id": "app-components-not-defined-in-the-product-time-input",
+      "name": "TimeInput",
+      "path": "./stories/product/not-defined/FlotoTimeInput.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/product/not-defined/FlotoTimeInput.stories.js: (28:0)\n> 28 | export default { ...nd.meta, title: 'App Components/Not Defined in the Product/Time Input' }\n     | ^\n\n./stories/product/not-defined/FlotoTimeInput.stories.js:\n/**\n * <FlotoTimeInput>: used in the product but NOT DEFINED anywhere, so it renders nothing.\n * Time spent on a ticket, written by a workflow (a duration). FlotoEstimatedTimePicker is the existing duration field.\n * Page built by ./_not-defined.js. Matched in the catalogue by its tag name: FlotoTimeInput\n */\nimport { h, resolveComponent } from 'vue'\nimport DsTextField from '../../_proposed/DsTextField.vue'\nimport DsSelect from '../../_proposed/DsSelect.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { withPickerStores } from '@sb/picker-stores'\nimport { notDefinedStories } from './_not-defined'\n\nconst nd = notDefinedStories({\n  tag: 'FlotoTimeInput',\n  title: 'App Components/Not Defined in the Product/Time Input',\n  intent: \"Time spent on a ticket, written by a workflow (a duration). FlotoEstimatedTimePicker is the existing duration field.\",\n  snippet: \"<FlotoTimeInput\\n  v-model=\\\"formData.timeSpent\\\"\\n  :available-keywords=\\\"availableKeywords\\\"\\n  :module-name=\\\"moduleName\\\"\\n  :sub-module-name=\\\"subModuleName\\\"\\n  :keyword-placement=\\\"keywordPlacement\\\"\\n/>\",\n  where: \"components/workflow/nodes/action/ticket-work-action/ticket-work-action-input.vue:44\",\n  args: { modelValue: 5400000, availableKeywords: [], moduleName: 'request', subModuleName: undefined, keywordPlacement: 'bottom' },\n  argTypes: { modelValue: { control: 'number', description: 'Duration in ms.' } },\n  \n  closest: { name: 'FlotoEstimatedTimePicker', render: (a) => h(resolveComponent('FlotoEstimatedTimePicker'), { modelValue: a.modelValue, asInput: true }) },\n  suggested: (a) => h('div', { style: 'display:flex;gap:8px' }, [h('div', { style: 'flex:1' }, [h(DsTextField, { type: 'number', modelValue: Math.round(a.modelValue / 60000) })]), h('div', { style: 'width:120px' }, [h(DsSelect, { modelValue: 'minutes', options: [{ label: 'Minutes', value: 'minutes' }, { label: 'Hours', value: 'hours' }] })])]),\n  decorators: [withPickerStores],\n  parameters: { mockApi: PICKER_ROUTES },\n})\n\nexport default { ...nd.meta, title: 'App Components/Not Defined in the Product/Time Input' }\nexport const Playground = nd.Playground\nexport const InTheProduct = nd.InTheProduct\nexport const AllVariants = nd.AllVariants\n"
+      }
+    }
+  }
+}

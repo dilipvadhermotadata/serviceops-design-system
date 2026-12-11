@@ -1,0 +1,41 @@
+{
+  "components": {
+    "app-components-layout-scroll": {
+      "id": "app-components-layout-scroll",
+      "name": "FlotoScrollView",
+      "path": "./stories/product/layout/Scroll.stories.js",
+      "stories": {
+        "app-components-layout-scroll--playground": {
+          "id": "app-components-layout-scroll--playground",
+          "name": "Playground",
+          "description": "Thumbs always visible (`showDuration: 0`)."
+        },
+        "app-components-layout-scroll--fading-thumbs": {
+          "id": "app-components-layout-scroll--fading-thumbs",
+          "name": "Fading Thumbs",
+          "description": "Default: thumbs hidden until scrolling (fade 500 ms)."
+        },
+        "app-components-layout-scroll--thin": {
+          "id": "app-components-layout-scroll--thin",
+          "name": "Thin"
+        },
+        "app-components-layout-scroll--disabled": {
+          "id": "app-components-layout-scroll--disabled",
+          "name": "Disabled",
+          "description": "`disabled`: content is clipped, no rails."
+        },
+        "app-components-layout-scroll--horizontal": {
+          "id": "app-components-layout-scroll--horizontal",
+          "name": "Horizontal",
+          "description": "Wide content scrolls horizontally (try RTL in the toolbar)."
+        },
+        "app-components-layout-scroll--all-variants": {
+          "id": "app-components-layout-scroll--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-display-dot-separator": {
+      "id": "app-components-display-dot-separator",
+      "name": "FlotoDotSeparator",
+      "path": "./stories/product/data-display/DotSeparator.stories.js",
+      "description": "A 4px dot that separates inline meta items (requester · department · time).\nPurely decorative; use `MDivider type=\"vertical\"` when a full rule is wanted,\nand `FlotoDot` for a coloured status swatch.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/data-display/DotSeparator.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/data-display/DotSeparator.stories.js:\nimport FlotoDotSeparator from '@components/_base-dot-separator.vue'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * A 4px dot that separates inline meta items (requester · department · time).\n * Purely decorative; use `MDivider type=\"vertical\"` when a full rule is wanted,\n * and `FlotoDot` for a coloured status swatch.\n */\nconst meta = {\n  title: 'App Components/Display/Dot Separator',\n  component: FlotoDotSeparator,\n  argTypes: {\n    color: { control: 'color', description: 'Fill colour; defaults to `var(--neutral-light)`' },\n  },\n  args: { color: 'var(--neutral-light)' },\n  render: (args) => ({\n    components: { FlotoDotSeparator },\n    setup: () => ({ args }),\n    template: '<FlotoDotSeparator v-bind=\"args\" />',\n  }),\n}\nexport default meta\n\nexport const Playground = {}\n\n/** Meta line under a ticket subject. */\nexport const InMetaLine = {\n  name: 'In a meta line',\n  render: () => ({\n    components: { FlotoDotSeparator },\n    template: `\n      <div>\n        <div class=\"font-medium mb-1\">INC-1042 · VPN disconnects every 10 minutes</div>\n        <div class=\"flex items-center gap-2 text-neutral-regular text-sm\">\n          <span>Priya Nair</span><FlotoDotSeparator /><span>Finance</span><FlotoDotSeparator /><span>Updated 12 min ago</span>\n        </div>\n      </div>`,\n  }),\n}\n\nexport const Colors = {\n  render: () => ({\n    components: { FlotoDotSeparator },\n    template: `\n      <div class=\"sb-row\">\n        <FlotoDotSeparator /> <FlotoDotSeparator color=\"var(--primary)\" />\n        <FlotoDotSeparator color=\"var(--secondary-red)\" /> <FlotoDotSeparator color=\"var(--secondary-green)\" />\n      </div>`,\n  }),\n}\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoDotSeparator')\n"
+      }
+    }
+  }
+}

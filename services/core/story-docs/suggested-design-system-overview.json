@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-overview": {
+      "id": "suggested-design-system-overview",
+      "name": "Overview",
+      "path": "./stories/suggested/Overview.stories.js",
+      "stories": {
+        "suggested-design-system-overview--summary": {
+          "id": "suggested-design-system-overview--summary",
+          "name": "Overview"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

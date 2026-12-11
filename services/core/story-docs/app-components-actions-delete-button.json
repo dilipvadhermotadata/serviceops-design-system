@@ -1,0 +1,53 @@
+{
+  "components": {
+    "app-components-actions-delete-button": {
+      "id": "app-components-actions-delete-button",
+      "name": "FlotoDeleteBtn",
+      "path": "./stories/product/actions/DeleteButton.stories.js",
+      "stories": {
+        "app-components-actions-delete-button--playground": {
+          "id": "app-components-actions-delete-button--playground",
+          "name": "Playground"
+        },
+        "app-components-actions-delete-button--only-icon": {
+          "id": "app-components-actions-delete-button--only-icon",
+          "name": "Only icon"
+        },
+        "app-components-actions-delete-button--no-tooltip": {
+          "id": "app-components-actions-delete-button--no-tooltip",
+          "name": "No tooltip"
+        },
+        "app-components-actions-delete-button--disabled": {
+          "id": "app-components-actions-delete-button--disabled",
+          "name": "Disabled"
+        },
+        "app-components-actions-delete-button--in-table-row": {
+          "id": "app-components-actions-delete-button--in-table-row",
+          "name": "In a table row",
+          "description": "In a table row, as `FlotoComputerList` renders it."
+        },
+        "app-components-actions-delete-button--custom-trigger": {
+          "id": "app-components-actions-delete-button--custom-trigger",
+          "name": "Custom trigger",
+          "description": "Custom trigger via the `#trigger` slot, custom button labels."
+        },
+        "app-components-actions-delete-button--confirm-flow": {
+          "id": "app-components-actions-delete-button--confirm-flow",
+          "name": "Confirm flow",
+          "description": "Click trash → popconfirm → Yes emits `confirm`."
+        },
+        "app-components-actions-delete-button--cancel-flow": {
+          "id": "app-components-actions-delete-button--cancel-flow",
+          "name": "Cancel flow",
+          "description": "Click trash → Cancel emits `cancel`, not `confirm`."
+        },
+        "app-components-actions-delete-button--all-variants": {
+          "id": "app-components-actions-delete-button--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,60 @@
+{
+  "components": {
+    "app-components-forms-value-input": {
+      "id": "app-components-forms-value-input",
+      "name": "FlotoValueInput",
+      "path": "./stories/product/data-entry/ValueInput.stories.js",
+      "stories": {
+        "app-components-forms-value-input--playground": {
+          "id": "app-components-forms-value-input--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-value-input--input-types": {
+          "id": "app-components-forms-value-input--input-types",
+          "name": "Input Types",
+          "description": "One field per common input type, as in the qualification builder."
+        },
+        "app-components-forms-value-input--text-fallback": {
+          "id": "app-components-forms-value-input--text-fallback",
+          "name": "Text Fallback",
+          "description": "Fallback: unknown/`text` type renders `MInput`; typing emits `update:modelValue`."
+        },
+        "app-components-forms-value-input--number-input": {
+          "id": "app-components-forms-value-input--number-input",
+          "name": "Number Input"
+        },
+        "app-components-forms-value-input--boolean-switch": {
+          "id": "app-components-forms-value-input--boolean-switch",
+          "name": "Boolean Switch",
+          "description": "`boolean` renders a Yes/No switch; toggling emits the new value."
+        },
+        "app-components-forms-value-input--boolean-as-dropdown": {
+          "id": "app-components-forms-value-input--boolean-as-dropdown",
+          "name": "Boolean As Dropdown"
+        },
+        "app-components-forms-value-input--multi-select-dropdown": {
+          "id": "app-components-forms-value-input--multi-select-dropdown",
+          "name": "Multi Select Dropdown"
+        },
+        "app-components-forms-value-input--priority-picker": {
+          "id": "app-components-forms-value-input--priority-picker",
+          "name": "Priority Picker"
+        },
+        "app-components-forms-value-input--technician-picker": {
+          "id": "app-components-forms-value-input--technician-picker",
+          "name": "Technician Picker"
+        },
+        "app-components-forms-value-input--sla-status": {
+          "id": "app-components-forms-value-input--sla-status",
+          "name": "Sla Status"
+        },
+        "app-components-forms-value-input--all-variants": {
+          "id": "app-components-forms-value-input--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

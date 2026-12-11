@@ -1,0 +1,33 @@
+{
+  "components": {
+    "app-components-forms-rich-editor": {
+      "id": "app-components-forms-rich-editor",
+      "name": "FlotoRichEditor",
+      "path": "./stories/product/data-entry/RichEditor.stories.js",
+      "stories": {
+        "app-components-forms-rich-editor--default": {
+          "id": "app-components-forms-rich-editor--default",
+          "name": "Default"
+        },
+        "app-components-forms-rich-editor--with-content": {
+          "id": "app-components-forms-rich-editor--with-content",
+          "name": "With Content"
+        },
+        "app-components-forms-rich-editor--read-only": {
+          "id": "app-components-forms-rich-editor--read-only",
+          "name": "Read Only"
+        },
+        "app-components-forms-rich-editor--no-toolbar": {
+          "id": "app-components-forms-rich-editor--no-toolbar",
+          "name": "No Toolbar"
+        },
+        "app-components-forms-rich-editor--all-variants": {
+          "id": "app-components-forms-rich-editor--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

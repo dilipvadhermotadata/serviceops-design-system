@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-navigation-link": {
+      "id": "suggested-design-system-navigation-link",
+      "name": "Link",
+      "path": "./stories/suggested/Link.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/Link.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/Link.stories.js:\nimport spec from '../_proposed/specs/Link'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Navigation/Link',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

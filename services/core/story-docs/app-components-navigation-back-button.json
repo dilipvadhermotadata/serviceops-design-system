@@ -1,0 +1,26 @@
+{
+  "components": {
+    "app-components-navigation-back-button": {
+      "id": "app-components-navigation-back-button",
+      "name": "FlotoBackButton",
+      "path": "./stories/product/navigation/BackButton.stories.js",
+      "stories": {
+        "app-components-navigation-back-button--playground": {
+          "id": "app-components-navigation-back-button--playground",
+          "name": "Playground"
+        },
+        "app-components-navigation-back-button--goes-back": {
+          "id": "app-components-navigation-back-button--goes-back",
+          "name": "Goes back",
+          "description": "Click returns to the list route."
+        },
+        "app-components-navigation-back-button--all-variants": {
+          "id": "app-components-navigation-back-button--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

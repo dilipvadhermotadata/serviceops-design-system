@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{I as t,t as n}from"./vue.esm-bundler-DNBgFaE9.js";function r(){return t(`$currentModule`)||(console.warn(`Current module not found. Using fallback current module.`),{getRoute:(e,t={})=>{let{params:n={}}=t;return n.id?`/ticket/view/${n.id}`:`/ticket`}})}var i=e((()=>{n()}));export{r as n,i as t};

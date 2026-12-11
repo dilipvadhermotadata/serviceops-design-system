@@ -1,0 +1,61 @@
+{
+  "components": {
+    "components-upload": {
+      "id": "components-upload",
+      "name": "MUpload",
+      "path": "./stories/components/data-entry/Upload.stories.js",
+      "stories": {
+        "components-upload--playground": {
+          "id": "components-upload--playground",
+          "name": "Playground"
+        },
+        "components-upload--with-file-list": {
+          "id": "components-upload--with-file-list",
+          "name": "With File List",
+          "description": "MUpload list types and options, with product usage."
+        },
+        "components-upload--drag-area": {
+          "id": "components-upload--drag-area",
+          "name": "Drag Area",
+          "description": "Drop zone: the whole dashed area is the trigger; files can be dropped on it."
+        },
+        "components-upload--as-link": {
+          "id": "components-upload--as-link",
+          "name": "As Link"
+        },
+        "components-upload--picture-list": {
+          "id": "components-upload--picture-list",
+          "name": "Picture List"
+        },
+        "components-upload--disabled": {
+          "id": "components-upload--disabled",
+          "name": "Disabled"
+        },
+        "components-upload--hidden-file-list": {
+          "id": "components-upload--hidden-file-list",
+          "name": "Hidden File List"
+        },
+        "components-upload--upload-fails": {
+          "id": "components-upload--upload-fails",
+          "name": "Upload Fails",
+          "description": "Upload error: the file stays in the list, marked red."
+        },
+        "components-upload--select-file": {
+          "id": "components-upload--select-file",
+          "name": "Select File",
+          "description": "Selecting a file adds it to the list, shows progress, then marks it done."
+        },
+        "components-upload--remove-file": {
+          "id": "components-upload--remove-file",
+          "name": "Remove File",
+          "description": "Removing a file from the list emits `remove`."
+        },
+        "components-upload--all-variants": {
+          "id": "components-upload--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{Q as t,t as n,x as r}from"./vue.esm-bundler-DNBgFaE9.js";import i,{t as a}from"./list-DcjJqsgB.js";var o;e((()=>{n(),a(),o=Object.assign({name:`MyTeamList`},{__name:`my-team-list`,setup(e){return(e,n)=>(t(),r(i,{"view-route-name":`view-my-team`}))}})}))();export{o as default};

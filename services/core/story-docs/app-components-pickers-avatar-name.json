@@ -1,0 +1,33 @@
+{
+  "components": {
+    "app-components-pickers-avatar-name": {
+      "id": "app-components-pickers-avatar-name",
+      "name": "FlotoAvatarName",
+      "path": "./stories/product/pickers/AvatarName.stories.js",
+      "stories": {
+        "app-components-pickers-avatar-name--default": {
+          "id": "app-components-pickers-avatar-name--default",
+          "name": "Default"
+        },
+        "app-components-pickers-avatar-name--icon-only": {
+          "id": "app-components-pickers-avatar-name--icon-only",
+          "name": "Icon Only"
+        },
+        "app-components-pickers-avatar-name--long-name-with-tooltip": {
+          "id": "app-components-pickers-avatar-name--long-name-with-tooltip",
+          "name": "Long Name With Tooltip"
+        },
+        "app-components-pickers-avatar-name--with-load-indicator": {
+          "id": "app-components-pickers-avatar-name--with-load-indicator",
+          "name": "With Load Indicator"
+        },
+        "app-components-pickers-avatar-name--all-variants": {
+          "id": "app-components-pickers-avatar-name--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

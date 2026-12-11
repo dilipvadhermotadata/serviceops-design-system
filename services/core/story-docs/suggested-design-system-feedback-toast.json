@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-feedback-toast": {
+      "id": "suggested-design-system-feedback-toast",
+      "name": "Toast",
+      "path": "./stories/suggested/Toast.stories.js",
+      "stories": {
+        "suggested-design-system-feedback-toast--spec": {
+          "id": "suggested-design-system-feedback-toast--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

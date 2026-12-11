@@ -1,0 +1,24 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-loader": {
+      "id": "app-components-not-defined-in-the-product-loader",
+      "name": "Loader",
+      "path": "./stories/product/not-defined/MLoader.stories.js",
+      "stories": {
+        "app-components-not-defined-in-the-product-loader--playground": {
+          "id": "app-components-not-defined-in-the-product-loader--playground",
+          "name": "Playground"
+        },
+        "app-components-not-defined-in-the-product-loader--in-the-product": {
+          "id": "app-components-not-defined-in-the-product-loader--in-the-product",
+          "name": "In The Product"
+        },
+        "app-components-not-defined-in-the-product-loader--all-variants": {
+          "id": "app-components-not-defined-in-the-product-loader--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

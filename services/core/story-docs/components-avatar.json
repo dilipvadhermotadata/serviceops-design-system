@@ -1,0 +1,49 @@
+{
+  "components": {
+    "components-avatar": {
+      "id": "components-avatar",
+      "name": "MAvatar",
+      "path": "./stories/components/data-display/Avatar.stories.js",
+      "stories": {
+        "components-avatar--playground": {
+          "id": "components-avatar--playground",
+          "name": "Playground"
+        },
+        "components-avatar--sizes": {
+          "id": "components-avatar--sizes",
+          "name": "Sizes"
+        },
+        "components-avatar--shapes": {
+          "id": "components-avatar--shapes",
+          "name": "Shapes"
+        },
+        "components-avatar--content-types": {
+          "id": "components-avatar--content-types",
+          "name": "Content Types",
+          "description": "The three content types: photo, initials and icon."
+        },
+        "components-avatar--image-fallback": {
+          "id": "components-avatar--image-fallback",
+          "name": "Image Fallback",
+          "description": "Broken image URL: the avatar falls back to its text content."
+        },
+        "components-avatar--stacked-with-overflow": {
+          "id": "components-avatar--stacked-with-overflow",
+          "name": "Stacked With Overflow",
+          "description": "`MAvatar` has no group component. Stacks of assignees are composed with\nnegative margins and a trailing \"+N\" avatar for the overflow."
+        },
+        "components-avatar--rules": {
+          "id": "components-avatar--rules",
+          "name": "Rules",
+          "description": "Last on the page: which variant for which use case (CODE SUGGESTED; DEV SUGGESTED has its own page)."
+        },
+        "components-avatar--all-variants": {
+          "id": "components-avatar--all-variants",
+          "name": "All Variants",
+          "description": "Every shape, size and content type, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

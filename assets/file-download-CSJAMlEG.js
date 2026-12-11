@@ -1,0 +1,3 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./xlsx-BZOjCNp1.js","./rolldown-runtime-DAXXjFlN.js","./jszip.min-Hlmmd3J6.js"])))=>i.map(i=>d[i]);
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{n as t,t as n}from"./preload-helper-YAFHy2zH.js";import{Ro as r}from"./modulesStore-C-GhMfZ8.js";function i(e){return e.map(e=>e.map(e=>{let t=e==null?``:String(e);return/[",\r\n]/.test(t)?`"${t.replace(/"/g,`""`)}"`:t}).join(`,`)).join(`\r
+`)}async function a(e,t){if(t===`excel`){let{buildXlsxBlob:t}=await n(async()=>{let{buildXlsxBlob:e}=await import(`./xlsx-BZOjCNp1.js`);return{buildXlsxBlob:e}},__vite__mapDeps([0,1,2]),import.meta.url);return t(e)}return new Blob([`﻿`+i(e)],{type:`text/csv;charset=utf-8;`})}var o=e((()=>{r(),t()}));export{o as n,a as t};

@@ -1,0 +1,38 @@
+{
+  "components": {
+    "app-components-pickers-service-category-picker": {
+      "id": "app-components-pickers-service-category-picker",
+      "name": "FlotoServiceCategoryPicker",
+      "path": "./stories/product/pickers/ServiceCategoryPicker.stories.js",
+      "stories": {
+        "app-components-pickers-service-category-picker--default": {
+          "id": "app-components-pickers-service-category-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-service-category-picker--preselected": {
+          "id": "app-components-pickers-service-category-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-service-category-picker--multiple": {
+          "id": "app-components-pickers-service-category-picker--multiple",
+          "name": "Multiple"
+        },
+        "app-components-pickers-service-category-picker--disabled": {
+          "id": "app-components-pickers-service-category-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-service-category-picker--open-and-see-options": {
+          "id": "app-components-pickers-service-category-picker--open-and-see-options",
+          "name": "Open And See Options",
+          "description": "Opens the picker and checks the mocked options are listed."
+        },
+        "app-components-pickers-service-category-picker--all-variants": {
+          "id": "app-components-pickers-service-category-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

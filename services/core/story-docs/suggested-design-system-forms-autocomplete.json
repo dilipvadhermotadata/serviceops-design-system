@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-forms-autocomplete": {
+      "id": "suggested-design-system-forms-autocomplete",
+      "name": "AutoComplete",
+      "path": "./stories/suggested/AutoComplete.stories.js",
+      "stories": {
+        "suggested-design-system-forms-autocomplete--spec": {
+          "id": "suggested-design-system-forms-autocomplete--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

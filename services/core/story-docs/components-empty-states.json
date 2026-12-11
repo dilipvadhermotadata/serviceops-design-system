@@ -1,0 +1,42 @@
+{
+  "components": {
+    "components-empty-states": {
+      "id": "components-empty-states",
+      "name": "MNoData",
+      "path": "./stories/components/feedback/Data.stories.js",
+      "stories": {
+        "components-empty-states--playground": {
+          "id": "components-empty-states--playground",
+          "name": "Playground"
+        },
+        "components-empty-states--no-data": {
+          "id": "components-empty-states--no-data",
+          "name": "No Data"
+        },
+        "components-empty-states--data-error": {
+          "id": "components-empty-states--data-error",
+          "name": "Data Error"
+        },
+        "components-empty-states--sizes": {
+          "id": "components-empty-states--sizes",
+          "name": "Sizes"
+        },
+        "components-empty-states--retry-to-empty": {
+          "id": "components-empty-states--retry-to-empty",
+          "name": "Retry To Empty",
+          "description": "Error → Retry → empty list: the usual sequence when a widget recovers."
+        },
+        "components-empty-states--rules": {
+          "id": "components-empty-states--rules",
+          "name": "Rules"
+        },
+        "components-empty-states--all-variants": {
+          "id": "components-empty-states--all-variants",
+          "name": "All Variants",
+          "description": "Empty-state sizes for MNoData and MDataError, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

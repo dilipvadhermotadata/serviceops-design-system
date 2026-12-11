@@ -1,0 +1,59 @@
+{
+  "components": {
+    "components-card": {
+      "id": "components-card",
+      "name": "MCard",
+      "path": "./stories/components/data-display/Card.stories.js",
+      "stories": {
+        "components-card--playground": {
+          "id": "components-card--playground",
+          "name": "Playground"
+        },
+        "components-card--bordered-and-borderless": {
+          "id": "components-card--bordered-and-borderless",
+          "name": "Bordered And Borderless"
+        },
+        "components-card--hoverable": {
+          "id": "components-card--hoverable",
+          "name": "Hoverable"
+        },
+        "components-card--loading": {
+          "id": "components-card--loading",
+          "name": "Loading"
+        },
+        "components-card--with-actions-and-cover": {
+          "id": "components-card--with-actions-and-cover",
+          "name": "With Actions And Cover"
+        },
+        "components-card--inner": {
+          "id": "components-card--inner",
+          "name": "Inner"
+        },
+        "components-card--grid": {
+          "id": "components-card--grid",
+          "name": "Grid"
+        },
+        "components-card--ticket-card": {
+          "id": "components-card--ticket-card",
+          "name": "Ticket Card",
+          "description": "Product pattern: a compact ticket card as used in kanban / list views."
+        },
+        "components-card--load-then-show": {
+          "id": "components-card--load-then-show",
+          "name": "Load Then Show",
+          "description": "Interaction: re-keying the card switches it from loading skeleton to content."
+        },
+        "components-card--rules": {
+          "id": "components-card--rules",
+          "name": "Rules",
+          "description": "Bordered, shadow, type and states, with product usage."
+        },
+        "components-card--all-variants": {
+          "id": "components-card--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

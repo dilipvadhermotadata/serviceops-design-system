@@ -1,0 +1,17 @@
+{
+  "components": {
+    "design-system-audit-component-inventory--docs": {
+      "id": "design-system-audit-component-inventory--docs",
+      "name": "design-system-audit-component-inventory--docs",
+      "docs": {
+        "design-system-audit-component-inventory--docs": {
+          "id": "design-system-audit-component-inventory--docs",
+          "name": "Docs",
+          "path": "./stories/audit/ComponentInventory.mdx",
+          "title": "Design System Audit/Component Inventory",
+          "content": "import { Meta, Markdown } from '@storybook/addon-docs/blocks'\nimport report from '../../../design-system-audit/COMPONENT_INVENTORY.md?raw'\n\n<Meta title=\"Design System Audit/Component Inventory\" />\n\n{/* Rendered live from new-ui/design-system-audit/COMPONENT_INVENTORY.md.\n    Re-run the scan in design-system-audit/scan/ and this page updates. */}\n\n<Markdown>{report}</Markdown>\n"
+        }
+      }
+    }
+  }
+}

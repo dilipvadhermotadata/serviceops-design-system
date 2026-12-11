@@ -1,0 +1,55 @@
+{
+  "components": {
+    "components-pagination": {
+      "id": "components-pagination",
+      "name": "MPagination",
+      "path": "./stories/components/navigation/Pagination.stories.js",
+      "stories": {
+        "components-pagination--playground": {
+          "id": "components-pagination--playground",
+          "name": "Playground"
+        },
+        "components-pagination--with-total": {
+          "id": "components-pagination--with-total",
+          "name": "With Total"
+        },
+        "components-pagination--quick-jumper": {
+          "id": "components-pagination--quick-jumper",
+          "name": "Quick Jumper"
+        },
+        "components-pagination--default-size": {
+          "id": "components-pagination--default-size",
+          "name": "Default Size"
+        },
+        "components-pagination--simple": {
+          "id": "components-pagination--simple",
+          "name": "Simple"
+        },
+        "components-pagination--few-items": {
+          "id": "components-pagination--few-items",
+          "name": "Few Items"
+        },
+        "components-pagination--hidden-on-single-page": {
+          "id": "components-pagination--hidden-on-single-page",
+          "name": "Hidden On Single Page",
+          "description": "With the default `hideOnSinglePage`, a single page renders only the caption."
+        },
+        "components-pagination--many-pages": {
+          "id": "components-pagination--many-pages",
+          "name": "Many Pages"
+        },
+        "components-pagination--change-page": {
+          "id": "components-pagination--change-page",
+          "name": "Change Page",
+          "description": "Interaction test: clicking page 3 and \"next\" updates v-model and fires `change`."
+        },
+        "components-pagination--all-variants": {
+          "id": "components-pagination--all-variants",
+          "name": "All Variants",
+          "description": "Every option, with how often the product uses each one (usage.json)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

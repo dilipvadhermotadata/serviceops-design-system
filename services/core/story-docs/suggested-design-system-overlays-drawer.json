@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-overlays-drawer": {
+      "id": "suggested-design-system-overlays-drawer",
+      "name": "Drawer",
+      "path": "./stories/suggested/Drawer.stories.js",
+      "stories": {
+        "suggested-design-system-overlays-drawer--spec": {
+          "id": "suggested-design-system-overlays-drawer--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

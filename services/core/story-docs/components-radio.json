@@ -1,0 +1,52 @@
+{
+  "components": {
+    "components-radio": {
+      "id": "components-radio",
+      "name": "MRadioGroup",
+      "path": "./stories/components/data-entry/Radio.stories.js",
+      "stories": {
+        "components-radio--playground": {
+          "id": "components-radio--playground",
+          "name": "Playground"
+        },
+        "components-radio--button-style": {
+          "id": "components-radio--button-style",
+          "name": "Button Style",
+          "description": "MRadioGroup (and MRadio) variants, with product usage."
+        },
+        "components-radio--sizes": {
+          "id": "components-radio--sizes",
+          "name": "Sizes"
+        },
+        "components-radio--vertical": {
+          "id": "components-radio--vertical",
+          "name": "Vertical",
+          "description": "Vertical list with `MRadio` children and a description under each option."
+        },
+        "components-radio--disabled": {
+          "id": "components-radio--disabled",
+          "name": "Disabled"
+        },
+        "components-radio--info-variant": {
+          "id": "components-radio--info-variant",
+          "name": "Info Variant"
+        },
+        "components-radio--select-behaviour": {
+          "id": "components-radio--select-behaviour",
+          "name": "Select Behaviour",
+          "description": "Interaction test: click an option, then use arrow keys to move the selection."
+        },
+        "components-radio--button-bar-behaviour": {
+          "id": "components-radio--button-bar-behaviour",
+          "name": "Button Bar Behaviour",
+          "description": "Interaction test: a segmented button bar switches value on click."
+        },
+        "components-radio--all-variants": {
+          "id": "components-radio--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

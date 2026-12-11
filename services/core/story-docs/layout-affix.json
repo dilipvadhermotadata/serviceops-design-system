@@ -1,0 +1,30 @@
+{
+  "components": {
+    "layout-affix": {
+      "id": "layout-affix",
+      "name": "MAffix",
+      "path": "./stories/components/layout/Affix.stories.js",
+      "stories": {
+        "layout-affix--playground": {
+          "id": "layout-affix--playground",
+          "name": "Playground"
+        },
+        "layout-affix--with-offset-top": {
+          "id": "layout-affix--with-offset-top",
+          "name": "With Offset Top"
+        },
+        "layout-affix--pins-on-scroll": {
+          "id": "layout-affix--pins-on-scroll",
+          "name": "Pins On Scroll",
+          "description": "Interaction test: scrolling the container fires `change(true)` and pins the toolbar."
+        },
+        "layout-affix--all-variants": {
+          "id": "layout-affix--all-variants",
+          "name": "All Variants",
+          "description": "Every option, with how often the product uses each one (usage.json). Scroll behaviour: see \"Pins On Scroll\"."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

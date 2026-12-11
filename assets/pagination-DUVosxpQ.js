@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";function t(e){return(e||0)>10}var n=e((()=>{}));export{t as n,n as t};

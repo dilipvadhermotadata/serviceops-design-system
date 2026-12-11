@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{Q as t,t as n,x as r}from"./vue.esm-bundler-DNBgFaE9.js";import i,{t as a}from"./my-assets-list-CLSvxegr.js";var o=e((()=>{})),s;e((()=>{n(),a(),o(),s=Object.assign({name:`CiList`},{__name:`myci-list`,setup(e){return(e,n)=>(t(),r(i,{"is-ci":``}))}})}))();export{s as default};

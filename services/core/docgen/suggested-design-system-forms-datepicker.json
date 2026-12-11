@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-forms-datepicker": {
+      "id": "suggested-design-system-forms-datepicker",
+      "name": "DatePicker",
+      "path": "./stories/suggested/DatePicker.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/DatePicker.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/DatePicker.stories.js:\nimport spec from '../_proposed/specs/DatePicker'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Forms/DatePicker',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

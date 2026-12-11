@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{Q as t,t as n,x as r}from"./vue.esm-bundler-DNBgFaE9.js";import i,{t as a}from"./list-DCemLeFp.js";var o;e((()=>{n(),a(),o=Object.assign({name:`MyApprovalList`},{__name:`my-approval-list`,setup(e){return(e,n)=>(t(),r(i,{"view-route-name":`view-approval`}))}})}))();export{o as default};

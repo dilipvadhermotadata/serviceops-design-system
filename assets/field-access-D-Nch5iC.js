@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";function t(e,t){return e.filter(e=>{if(t&&t.id){let n=[...e.requesterGroups||[]].length===0,r=[...t.requesterGroupId||[]].reduce((t,n)=>((e.requesterGroups||[]).indexOf(n)>=0&&t.push(n),t),[]).length>0;return n||r}else return[...e.requesterGroups||[]].length===0})}var n=e((()=>{}));export{n,t};

@@ -1,0 +1,42 @@
+{
+  "components": {
+    "app-components-pickers-priority-picker": {
+      "id": "app-components-pickers-priority-picker",
+      "name": "FlotoPriorityPicker",
+      "path": "./stories/product/pickers/PriorityPicker.stories.js",
+      "stories": {
+        "app-components-pickers-priority-picker--default": {
+          "id": "app-components-pickers-priority-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-priority-picker--preselected": {
+          "id": "app-components-pickers-priority-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-priority-picker--multiple": {
+          "id": "app-components-pickers-priority-picker--multiple",
+          "name": "Multiple"
+        },
+        "app-components-pickers-priority-picker--mandatory": {
+          "id": "app-components-pickers-priority-picker--mandatory",
+          "name": "Mandatory"
+        },
+        "app-components-pickers-priority-picker--empty": {
+          "id": "app-components-pickers-priority-picker--empty",
+          "name": "Empty",
+          "description": "Server returned nothing: the picker renders with no options."
+        },
+        "app-components-pickers-priority-picker--open-and-select": {
+          "id": "app-components-pickers-priority-picker--open-and-select",
+          "name": "Open And Select"
+        },
+        "app-components-pickers-priority-picker--all-variants": {
+          "id": "app-components-pickers-priority-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

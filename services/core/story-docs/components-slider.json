@@ -1,0 +1,58 @@
+{
+  "components": {
+    "components-slider": {
+      "id": "components-slider",
+      "name": "MSlider",
+      "path": "./stories/components/data-entry/Slider.stories.js",
+      "stories": {
+        "components-slider--playground": {
+          "id": "components-slider--playground",
+          "name": "Playground"
+        },
+        "components-slider--marks": {
+          "id": "components-slider--marks",
+          "name": "Marks",
+          "description": "AI suggestion confidence threshold with marks (as in AI Management)."
+        },
+        "components-slider--steps-with-dots": {
+          "id": "components-slider--steps-with-dots",
+          "name": "Steps With Dots"
+        },
+        "components-slider--range": {
+          "id": "components-slider--range",
+          "name": "Range",
+          "description": "`range` gives two handles, e.g. an SLA-breach window in hours."
+        },
+        "components-slider--disabled": {
+          "id": "components-slider--disabled",
+          "name": "Disabled"
+        },
+        "components-slider--vertical": {
+          "id": "components-slider--vertical",
+          "name": "Vertical"
+        },
+        "components-slider--with-input-number": {
+          "id": "components-slider--with-input-number",
+          "name": "With Input Number",
+          "description": "Slider paired with Input Number for exact entry."
+        },
+        "components-slider--keyboard-behaviour": {
+          "id": "components-slider--keyboard-behaviour",
+          "name": "Keyboard Behaviour",
+          "description": "Interaction test: keyboard on the handle moves by `step` and updates `v-model`."
+        },
+        "components-slider--click-track": {
+          "id": "components-slider--click-track",
+          "name": "Click Track",
+          "description": "Interaction test: clicking the track jumps the handle to that position."
+        },
+        "components-slider--all-variants": {
+          "id": "components-slider--all-variants",
+          "name": "All Variants",
+          "description": "MSlider options, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

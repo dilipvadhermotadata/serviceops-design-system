@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";function t(e){let t=(e||``).toLowerCase();return t.includes(`mac`)||t.includes(`darwin`)?`macosIcon`:t.includes(`linux`)||t.includes(`ubuntu`)||t.includes(`centos`)||t.includes(`rhel`)?`linuxIcon`:t.includes(`windows`)?`windowsIcon`:`otherIcon`}var n=e((()=>{}));export{t as n,n as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";var t,n=e((()=>{t=Symbol(`floto-fixed-view`)}));export{n,t};

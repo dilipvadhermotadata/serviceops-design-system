@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-overlays-popover": {
+      "id": "suggested-design-system-overlays-popover",
+      "name": "Popover",
+      "path": "./stories/suggested/Popover.stories.js",
+      "stories": {
+        "suggested-design-system-overlays-popover--spec": {
+          "id": "suggested-design-system-overlays-popover--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

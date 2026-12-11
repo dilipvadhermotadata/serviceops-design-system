@@ -1,0 +1,48 @@
+{
+  "components": {
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "MTooltip",
+      "path": "./stories/components/data-display/Tooltip.stories.js",
+      "stories": {
+        "components-tooltip--playground": {
+          "id": "components-tooltip--playground",
+          "name": "Playground"
+        },
+        "components-tooltip--placements": {
+          "id": "components-tooltip--placements",
+          "name": "Placements"
+        },
+        "components-tooltip--long-text": {
+          "id": "components-tooltip--long-text",
+          "name": "Long Text",
+          "description": "Truncated ticket subject with the full text in a tooltip."
+        },
+        "components-tooltip--on-disabled-button": {
+          "id": "components-tooltip--on-disabled-button",
+          "name": "On Disabled Button",
+          "description": "Disabled buttons don't fire mouse events, so wrap them in a `span` and attach\nthe tooltip to the wrapper to explain *why* the action is unavailable."
+        },
+        "components-tooltip--disabled": {
+          "id": "components-tooltip--disabled",
+          "name": "Disabled"
+        },
+        "components-tooltip--click-trigger": {
+          "id": "components-tooltip--click-trigger",
+          "name": "Click Trigger"
+        },
+        "components-tooltip--hover-behaviour": {
+          "id": "components-tooltip--hover-behaviour",
+          "name": "Hover Behaviour",
+          "description": "Interaction: hovering the icon button shows the tooltip; leaving hides it."
+        },
+        "components-tooltip--all-variants": {
+          "id": "components-tooltip--all-variants",
+          "name": "All Variants",
+          "description": "Every placement (opened) and trigger, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

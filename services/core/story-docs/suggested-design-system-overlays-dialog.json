@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-overlays-dialog": {
+      "id": "suggested-design-system-overlays-dialog",
+      "name": "Dialog",
+      "path": "./stories/suggested/Dialog.stories.js",
+      "stories": {
+        "suggested-design-system-overlays-dialog--spec": {
+          "id": "suggested-design-system-overlays-dialog--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

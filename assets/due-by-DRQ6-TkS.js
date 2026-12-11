@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{n as t,t as n}from"./moment-CACYR4l-.js";function r(e){return e?e>0&&i(e)<0:!1}var i,a=e((()=>{t(),i=(e,t=`millisecond`)=>{if(e===0)return 0;let r=n.unix(Math.abs(e)/1e3),i=n();return r.diff(i,t)}}));export{a as n,r,i as t};

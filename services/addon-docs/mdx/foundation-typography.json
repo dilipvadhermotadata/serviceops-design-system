@@ -1,0 +1,18 @@
+{
+  "components": {
+    "foundation-typography": {
+      "id": "foundation-typography",
+      "name": "foundation-typography",
+      "docs": {
+        "foundation-typography--docs": {
+          "id": "foundation-typography--docs",
+          "name": "Docs",
+          "path": "./stories/foundations/Typography.mdx",
+          "title": "Foundation/Typography",
+          "content": "import { Meta, Story } from '@storybook/addon-docs/blocks'\nimport { DocTable, CheckList, Callout } from '../_docs/DocTable'\nimport * as TypeStories from './Typography.stories'\n\n<Meta of={TypeStories} />\n\n# Typography\n\nServiceOps is a dense, data-heavy product: most text is **12–13px**, and hierarchy comes from weight and\ncolour more than from size. All values below are measured from the live DOM.\n\n**Sources:** `src/design/variable.less` (`--text-*` tiers), `src/design/text.less` (h1–h6, colour classes),\n`src/design/index.less` (`@font-family`), `src/style.css` (Tailwind tier utilities).\n\n## Font family\n\nThe UI font is `var(--app-font-family, 'Inter', sans-serif)`. `--app-font-family` is set at runtime by\n`applyFontFamily()` (`@utils/font-family-map`) when an admin picks another font in *Branding*; the bundled\nfamilies live in `src/design/fonts/` (Inter, Roboto, Open Sans, Noto Sans, Cairo for Arabic, and more).\nNumbers in timers, charts and IDs use `--numeric-font-family` (JetBrains Mono) so digits line up.\n\n<Story of={TypeStories.FontFamily} />\n\n## Type scale\n\n> \"Never hardcode a font-size — snap to the nearest tier rather than adding a near-duplicate.\"\n> — `variable.less`\n\nUse the token (`font-size: var(--text-body)`) in LESS, or the utility class in templates.\n\n<Story of={TypeStories.TypeScale} />\n\n## Headings & body\n\nGlobal element styles from `text.less`. In product screens, headings are mostly `h4`–`h6` — page titles in\n`FlotoPageHeader` are rendered with the `.h3-div` class and `font-semibold`, not with an `h1`.\n\n<Story of={TypeStories.Headings} />\n\n## Text colour classes\n\nPlain (un-layered) classes from `text.less`. Use these rather than Tailwind `text-[color]` utilities on `span`s:\nthe global `span { color: inherit }` rule in `style.css` outranks layered Tailwind utilities.\n\n<Story of={TypeStories.TextClasses} />\n\n## Weights & utilities\n\n<Story of={TypeStories.WeightsAndUtilities} />\n\n## Guidelines\n\n<DocTable rows={[\n  [\"Do\",\"Don't\"],\n  [\"Use `--text-sm` (12px) for form fields, tables and menus — it is the component base size.\",\"Introduce 11.5px / 13.5px one-offs. Pick the nearest tier.\"],\n  [\"Make labels `font-500` and values regular; titles `font-600`.\",\"Use bold (700) for UI text — it is reserved for rich-text content.\"],\n  [\"Use `.text-neutral-light` / `.text-helper` for meta text (timestamps, hints).\",\"Lower opacity to make text \\\"lighter\\\" — it breaks contrast in dark mode.\"],\n  [\"Truncate single-line titles with `.text-ellipsis` + a tooltip with the full text (see `FlotoPageHeader`).\",\"Let long subjects wrap inside table cells and cards.\"],\n  [\"Use the numeric font for IDs, durations and metrics.\",\"Use the numeric font for prose.\"]\n]} />\n",
+          "summary": "# Typography ServiceOps is a dense, data-heavy product: most text is **12–13px**, and hier..."
+        }
+      }
+    }
+  }
+}

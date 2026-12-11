@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-placeholder": {
+      "id": "components-placeholder",
+      "name": "MPlaceholder",
+      "path": "./stories/components/feedback/Placeholder.stories.js",
+      "stories": {
+        "components-placeholder--playground": {
+          "id": "components-placeholder--playground",
+          "name": "Playground"
+        },
+        "components-placeholder--lines": {
+          "id": "components-placeholder--lines",
+          "name": "Lines"
+        },
+        "components-placeholder--list": {
+          "id": "components-placeholder--list",
+          "name": "List"
+        },
+        "components-placeholder--bullets": {
+          "id": "components-placeholder--bullets",
+          "name": "Bullets"
+        },
+        "components-placeholder--ticket-row-skeleton": {
+          "id": "components-placeholder--ticket-row-skeleton",
+          "name": "Ticket Row Skeleton",
+          "description": "Custom shapes: a ticket-list row skeleton (avatar, subject, meta)."
+        },
+        "components-placeholder--static-colors": {
+          "id": "components-placeholder--static-colors",
+          "name": "Static Colors"
+        },
+        "components-placeholder--rules": {
+          "id": "components-placeholder--rules",
+          "name": "Rules",
+          "description": "Loader shapes and line counts, with product usage."
+        },
+        "components-placeholder--all-variants": {
+          "id": "components-placeholder--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

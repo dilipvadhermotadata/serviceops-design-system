@@ -1,0 +1,42 @@
+{
+  "components": {
+    "app-components-pickers-tags-input": {
+      "id": "app-components-pickers-tags-input",
+      "name": "FlotoTagsInput",
+      "path": "./stories/product/pickers/TagsInput.stories.js",
+      "stories": {
+        "app-components-pickers-tags-input--default": {
+          "id": "app-components-pickers-tags-input--default",
+          "name": "Default"
+        },
+        "app-components-pickers-tags-input--empty": {
+          "id": "app-components-pickers-tags-input--empty",
+          "name": "Empty"
+        },
+        "app-components-pickers-tags-input--compact": {
+          "id": "app-components-pickers-tags-input--compact",
+          "name": "Compact"
+        },
+        "app-components-pickers-tags-input--max-items": {
+          "id": "app-components-pickers-tags-input--max-items",
+          "name": "Limit (maxItems 3)"
+        },
+        "app-components-pickers-tags-input--disabled": {
+          "id": "app-components-pickers-tags-input--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-tags-input--type-and-add": {
+          "id": "app-components-pickers-tags-input--type-and-add",
+          "name": "Type And Add",
+          "description": "Typing suggests existing tags; Enter adds a chip."
+        },
+        "app-components-pickers-tags-input--all-variants": {
+          "id": "app-components-pickers-tags-input--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

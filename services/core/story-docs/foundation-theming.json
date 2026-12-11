@@ -1,0 +1,27 @@
+{
+  "components": {
+    "foundation-theming": {
+      "id": "foundation-theming",
+      "name": "Theming",
+      "path": "./stories/foundations/Theming.stories.js",
+      "stories": {
+        "foundation-theming--theme-scopes": {
+          "id": "foundation-theming--theme-scopes",
+          "name": "Light & dark side by side",
+          "description": "Current toolbar theme next to a wrapper forced to `data-theme=\"dark-theme\"`."
+        },
+        "foundation-theming--ant-token-bridge": {
+          "id": "foundation-theming--ant-token-bridge",
+          "name": "Ant Design token bridge",
+          "description": "Ant Design tokens that App.vue (and this Storybook) map onto CSS variables."
+        },
+        "foundation-theming--rtl-preview": {
+          "id": "foundation-theming--rtl-preview",
+          "name": "RTL preview",
+          "description": "A form header and fields inside `dir=\"rtl\"` + Ant ConfigProvider direction."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

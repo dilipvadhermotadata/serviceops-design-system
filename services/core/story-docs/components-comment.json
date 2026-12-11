@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-comment": {
+      "id": "components-comment",
+      "name": "MComment",
+      "path": "./stories/components/data-display/Comment.stories.js",
+      "stories": {
+        "components-comment--playground": {
+          "id": "components-comment--playground",
+          "name": "Playground"
+        },
+        "components-comment--minimal": {
+          "id": "components-comment--minimal",
+          "name": "Minimal"
+        },
+        "components-comment--initials-avatar": {
+          "id": "components-comment--initials-avatar",
+          "name": "Initials Avatar"
+        },
+        "components-comment--email-thread": {
+          "id": "components-comment--email-thread",
+          "name": "Email Thread",
+          "description": "Product pattern: the ticket conversation as a normal email thread (the product's new conversation view).\nOne flat list in time order under date dividers; older activity folds behind \"N activities\".\nHover an email for Reply / Forward: the reply is written under that email and says which email it answers."
+        },
+        "components-comment--post-reply": {
+          "id": "components-comment--post-reply",
+          "name": "Post Reply",
+          "description": "Interaction: typing a reply and posting it adds it as the next message in the list (never inside the first one, as in the product)."
+        },
+        "components-comment--ticket-conversation-thread": {
+          "id": "components-comment--ticket-conversation-thread",
+          "name": "Ticket Conversation Thread (not in the design system)",
+          "description": "NOT PART OF THE DESIGN SYSTEM (checked in the product code 2026-12-11): no screen nests one MComment inside another.\nThe ticket conversation is the flat v2 list (components/conversation/v2/conversation-container-v2.vue): see Email Thread."
+        },
+        "components-comment--long-thread": {
+          "id": "components-comment--long-thread",
+          "name": "Long Thread (not in the design system)",
+          "description": "NOT PART OF THE DESIGN SYSTEM (user decision 2026-12-11): the product's conversation has no long reply chains,\nso this pattern is switched off. Kept only as a record: greyed out, not clickable, hidden from keyboard and screen readers."
+        },
+        "components-comment--rules": {
+          "id": "components-comment--rules",
+          "name": "Rules",
+          "description": "Comment has no style props: only content shapes."
+        },
+        "components-comment--all-variants": {
+          "id": "components-comment--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

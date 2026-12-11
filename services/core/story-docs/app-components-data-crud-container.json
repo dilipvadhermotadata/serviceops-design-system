@@ -1,0 +1,65 @@
+{
+  "components": {
+    "app-components-data-crud-container": {
+      "id": "app-components-data-crud-container",
+      "name": "FlotoCrudContainer",
+      "path": "./stories/product/data/CrudContainer.stories.js",
+      "stories": {
+        "app-components-data-crud-container--playground": {
+          "id": "app-components-data-crud-container--playground",
+          "name": "Playground"
+        },
+        "app-components-data-crud-container--sorting": {
+          "id": "app-components-data-crud-container--sorting",
+          "name": "Sorting",
+          "description": "Clicking a sortable header re-fetches with `sort_by` and toggles direction."
+        },
+        "app-components-data-crud-container--paging": {
+          "id": "app-components-data-crud-container--paging",
+          "name": "Paging",
+          "description": "Page 2 requests offset=10; the footer shows \"11-20 of 42\"."
+        },
+        "app-components-data-crud-container--search": {
+          "id": "app-components-data-crud-container--search",
+          "name": "Search",
+          "description": "Keyword search through `FlotoSearchBar` → re-fetch with a `keywordSet` qualification."
+        },
+        "app-components-data-crud-container--selectable": {
+          "id": "app-components-data-crud-container--selectable",
+          "name": "Selectable"
+        },
+        "app-components-data-crud-container--empty": {
+          "id": "app-components-data-crud-container--empty",
+          "name": "Empty",
+          "description": "Server returned no rows — the container renders `FlotoNoData`."
+        },
+        "app-components-data-crud-container--loading": {
+          "id": "app-components-data-crud-container--loading",
+          "name": "Loading",
+          "description": "Request never resolves — skeleton loader stays up."
+        },
+        "app-components-data-crud-container--load-error": {
+          "id": "app-components-data-crud-container--load-error",
+          "name": "Error",
+          "description": "500 from the server — `FlotoLoadError` with a Reload button."
+        },
+        "app-components-data-crud-container--create-and-edit": {
+          "id": "app-components-data-crud-container--create-and-edit",
+          "name": "Create And Edit",
+          "description": "Full flow: Add Request → validate → fill → submit → new row prepended; then edit it."
+        },
+        "app-components-data-crud-container--card-list": {
+          "id": "app-components-data-crud-container--card-list",
+          "name": "Card List",
+          "description": "Without `as-table` each row comes from the `#item` slot (card list)."
+        },
+        "app-components-data-crud-container--all-variants": {
+          "id": "app-components-data-crud-container--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

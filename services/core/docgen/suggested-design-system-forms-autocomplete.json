@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-forms-autocomplete": {
+      "id": "suggested-design-system-forms-autocomplete",
+      "name": "AutoComplete",
+      "path": "./stories/suggested/AutoComplete.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/AutoComplete.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/AutoComplete.stories.js:\nimport spec from '../_proposed/specs/AutoComplete'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Forms/AutoComplete',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

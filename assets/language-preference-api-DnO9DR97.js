@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{Gs as t,Hs as n,Lo as r,Ro as i}from"./modulesStore-C-GhMfZ8.js";function a(){return r.get(`/supported/languages`).then(e=>({items:e.map(e=>({key:e.key,text:e.value}))}))}function o(){return r.get(`${t()}/enabled/languages`)}var s=e((()=>{i(),n()}));export{a as n,s as r,o as t};

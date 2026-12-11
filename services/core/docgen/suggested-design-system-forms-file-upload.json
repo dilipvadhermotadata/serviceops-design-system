@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-forms-file-upload": {
+      "id": "suggested-design-system-forms-file-upload",
+      "name": "Fileupload",
+      "path": "./stories/suggested/FileUpload.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/FileUpload.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/FileUpload.stories.js:\nimport spec from '../_proposed/specs/FileUpload'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Forms/File upload',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-approval-status-picker": {
+      "id": "app-components-pickers-approval-status-picker",
+      "name": "FlotoApprovalStatusPicker",
+      "path": "./stories/product/pickers/ApprovalStatusPicker.stories.js",
+      "description": "Picks an approval status from a fixed list (Not Requested, Pending, Approved, Rejected, Ignored, Pre-approved, Referred Back). No API call. Use `excludedStatus` to hide states that do not apply.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/ApprovalStatusPicker.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/pickers/ApprovalStatusPicker.stories.js:\nimport FlotoApprovalStatusPicker from '@components/data-picker/_base-approval-status-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks an approval status from a fixed list (Not Requested, Pending, Approved, Rejected, Ignored, Pre-approved, Referred Back). No API call. Use `excludedStatus` to hide states that do not apply.\n */\nconst meta = {\n  title: 'App Components/Pickers/Approval Status Picker',\n  component: FlotoApprovalStatusPicker,\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\n    placeholder: { control: 'text' },\n    excludedStatus: {\n      control: 'object',\n      description: 'Lower-case keys to hide, e.g. [\"ignored\"].',\n    },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: { asInput: true },\n  render: renderPicker(FlotoApprovalStatusPicker),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 'approved' } }\nexport const Multiple = { args: { multiple: true, modelValue: ['pending', 'rejected'] } }\nexport const Disabled = { args: { disabled: true, modelValue: 'approved' } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('Referred Back') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoApprovalStatusPicker')\n"
+      }
+    }
+  }
+}

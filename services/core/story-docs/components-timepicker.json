@@ -1,0 +1,52 @@
+{
+  "components": {
+    "components-timepicker": {
+      "id": "components-timepicker",
+      "name": "MTimePicker",
+      "path": "./stories/components/data-entry/TimePicker.stories.js",
+      "stories": {
+        "components-timepicker--playground": {
+          "id": "components-timepicker--playground",
+          "name": "Playground"
+        },
+        "components-timepicker--twenty-four-hour": {
+          "id": "components-timepicker--twenty-four-hour",
+          "name": "Twenty Four Hour",
+          "description": "MTimePicker formats and states, with product usage."
+        },
+        "components-timepicker--with-seconds": {
+          "id": "components-timepicker--with-seconds",
+          "name": "With Seconds"
+        },
+        "components-timepicker--empty": {
+          "id": "components-timepicker--empty",
+          "name": "Empty"
+        },
+        "components-timepicker--disabled": {
+          "id": "components-timepicker--disabled",
+          "name": "Disabled"
+        },
+        "components-timepicker--business-hours-only": {
+          "id": "components-timepicker--business-hours-only",
+          "name": "Business Hours Only",
+          "description": "Business hours only: hours before 9 and after 18 are disabled."
+        },
+        "components-timepicker--typed-input": {
+          "id": "components-timepicker--typed-input",
+          "name": "Typed Input",
+          "description": "Typed entry: digits fill the hour and minute sections, Enter commits."
+        },
+        "components-timepicker--open-and-pick": {
+          "id": "components-timepicker--open-and-pick",
+          "name": "Open And Pick",
+          "description": "Opening the panel and clicking an hour emits `change`."
+        },
+        "components-timepicker--all-variants": {
+          "id": "components-timepicker--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

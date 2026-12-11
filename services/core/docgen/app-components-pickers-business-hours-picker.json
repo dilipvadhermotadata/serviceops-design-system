@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-business-hours-picker": {
+      "id": "app-components-pickers-business-hours-picker",
+      "name": "FlotoBusinessHourPicker",
+      "path": "./stories/product/pickers/BusinessHoursPicker.stories.js",
+      "description": "Picks an SLA business-hours calendar. Loads enabled calendars from `GET /bizHour`. Renders as an input and is searchable by default.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/BusinessHoursPicker.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/pickers/BusinessHoursPicker.stories.js:\nimport FlotoBusinessHourPicker from '@components/data-picker/_base-business-hours-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks an SLA business-hours calendar. Loads enabled calendars from `GET /bizHour`. Renders as an input and is searchable by default.\n */\nconst meta = {\n  title: 'App Components/Pickers/Business Hours Picker',\n  component: FlotoBusinessHourPicker,\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    placeholder: { control: 'text' },\n    asInput: { control: 'boolean' },\n    searchable: { control: 'boolean' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: {},\n  render: renderPicker(FlotoBusinessHourPicker),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 2 } }\nexport const Multiple = { args: { multiple: true, modelValue: [1, 2] } }\nexport const Disabled = { args: { disabled: true, modelValue: 2 } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('India Office Hours') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoBusinessHourPicker')\n"
+      }
+    }
+  }
+}

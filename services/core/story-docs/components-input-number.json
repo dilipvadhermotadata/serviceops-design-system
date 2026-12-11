@@ -1,0 +1,47 @@
+{
+  "components": {
+    "components-input-number": {
+      "id": "components-input-number",
+      "name": "MInputNumber",
+      "path": "./stories/components/data-entry/InputNumber.stories.js",
+      "stories": {
+        "components-input-number--playground": {
+          "id": "components-input-number--playground",
+          "name": "Playground"
+        },
+        "components-input-number--sizes": {
+          "id": "components-input-number--sizes",
+          "name": "Sizes",
+          "description": "Sizes, precision and states of MInputNumber, with product usage."
+        },
+        "components-input-number--min-max-step": {
+          "id": "components-input-number--min-max-step",
+          "name": "Min / Max / Step"
+        },
+        "components-input-number--precision": {
+          "id": "components-input-number--precision",
+          "name": "Precision"
+        },
+        "components-input-number--formatter": {
+          "id": "components-input-number--formatter",
+          "name": "Formatter",
+          "description": "`formatter` + `parser` add currency / percent decorations while keeping the numeric value."
+        },
+        "components-input-number--states": {
+          "id": "components-input-number--states",
+          "name": "States"
+        },
+        "components-input-number--step-and-clamp": {
+          "id": "components-input-number--step-and-clamp",
+          "name": "Step And Clamp",
+          "description": "Interaction test: the step-up handler increments by `step`, ArrowUp too, and `max` clamps the value."
+        },
+        "components-input-number--all-variants": {
+          "id": "components-input-number--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

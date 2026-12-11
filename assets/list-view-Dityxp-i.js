@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{Ht as t,M as n,Q as r,t as i,x as a}from"./vue.esm-bundler-DNBgFaE9.js";import{n as o,t as s}from"./list-CY__SFBm.js";var c;e((()=>{i(),o(),c={__name:`list-view`,setup(e){return(e,i)=>(r(),a(s,t(n(e.$attrs)),null,16))}}}))();export{c as default};

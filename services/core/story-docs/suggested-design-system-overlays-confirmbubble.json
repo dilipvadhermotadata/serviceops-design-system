@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-overlays-confirmbubble": {
+      "id": "suggested-design-system-overlays-confirmbubble",
+      "name": "ConfirmBubble",
+      "path": "./stories/suggested/ConfirmBubble.stories.js",
+      "stories": {
+        "suggested-design-system-overlays-confirmbubble--spec": {
+          "id": "suggested-design-system-overlays-confirmbubble--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

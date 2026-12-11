@@ -1,0 +1,54 @@
+{
+  "components": {
+    "app-components-navigation-module-tabs": {
+      "id": "app-components-navigation-module-tabs",
+      "name": "FlotoModuleTabs",
+      "path": "./stories/product/navigation/ModuleTabs.stories.js",
+      "stories": {
+        "app-components-navigation-module-tabs--playground": {
+          "id": "app-components-navigation-module-tabs--playground",
+          "name": "Playground"
+        },
+        "app-components-navigation-module-tabs--switch-module": {
+          "id": "app-components-navigation-module-tabs--switch-module",
+          "name": "Switch Module",
+          "description": "Click a tab: `update:modelValue` + `change` fire with the module name."
+        },
+        "app-components-navigation-module-tabs--with-service-catalog": {
+          "id": "app-components-navigation-module-tabs--with-service-catalog",
+          "name": "With Service Catalog",
+          "description": "With `service_catalog` available, Request becomes **Incident** + **Service Request**."
+        },
+        "app-components-navigation-module-tabs--all-licensed-modules": {
+          "id": "app-components-navigation-module-tabs--all-licensed-modules",
+          "name": "All Licensed Modules",
+          "description": "Every licensed module (default exclusions only)."
+        },
+        "app-components-navigation-module-tabs--additional-modules": {
+          "id": "app-components-navigation-module-tabs--additional-modules",
+          "name": "Additional Modules"
+        },
+        "app-components-navigation-module-tabs--renamed-asset": {
+          "id": "app-components-navigation-module-tabs--renamed-asset",
+          "name": "Renamed Asset",
+          "description": "`moduleConfigMap` renames a module tab."
+        },
+        "app-components-navigation-module-tabs--invalid-value-falls-back": {
+          "id": "app-components-navigation-module-tabs--invalid-value-falls-back",
+          "name": "Invalid Value Falls Back",
+          "description": "Value not available → the first tab is selected automatically."
+        },
+        "app-components-navigation-module-tabs--read-only": {
+          "id": "app-components-navigation-module-tabs--read-only",
+          "name": "Read Only"
+        },
+        "app-components-navigation-module-tabs--all-variants": {
+          "id": "app-components-navigation-module-tabs--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

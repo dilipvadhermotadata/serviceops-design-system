@@ -1,0 +1,52 @@
+{
+  "components": {
+    "components-menu": {
+      "id": "components-menu",
+      "name": "MMenu",
+      "path": "./stories/components/navigation/Menu.stories.js",
+      "stories": {
+        "components-menu--playground": {
+          "id": "components-menu--playground",
+          "name": "Playground"
+        },
+        "components-menu--vertical": {
+          "id": "components-menu--vertical",
+          "name": "Vertical"
+        },
+        "components-menu--horizontal": {
+          "id": "components-menu--horizontal",
+          "name": "Horizontal"
+        },
+        "components-menu--inline-collapsed": {
+          "id": "components-menu--inline-collapsed",
+          "name": "Inline Collapsed"
+        },
+        "components-menu--dark-theme": {
+          "id": "components-menu--dark-theme",
+          "name": "Dark Theme"
+        },
+        "components-menu--groups-and-dividers": {
+          "id": "components-menu--groups-and-dividers",
+          "name": "Groups And Dividers",
+          "description": "Item groups and dividers, as in a \"More actions\" menu."
+        },
+        "components-menu--item-states": {
+          "id": "components-menu--item-states",
+          "name": "Item States",
+          "description": "Selected, disabled and danger items side by side."
+        },
+        "components-menu--select-item": {
+          "id": "components-menu--select-item",
+          "name": "Select Item",
+          "description": "Interaction test: opening a sub-menu and selecting an item emits `click` with its key."
+        },
+        "components-menu--all-variants": {
+          "id": "components-menu--all-variants",
+          "name": "All Variants",
+          "description": "Every option, with how often the product uses each one (usage.json)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

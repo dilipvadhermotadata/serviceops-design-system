@@ -1,0 +1,32 @@
+{
+  "components": {
+    "foundation-typography": {
+      "id": "foundation-typography",
+      "name": "Typography",
+      "path": "./stories/foundations/Typography.stories.js",
+      "stories": {
+        "foundation-typography--font-family": {
+          "id": "foundation-typography--font-family",
+          "name": "Font Family"
+        },
+        "foundation-typography--type-scale": {
+          "id": "foundation-typography--type-scale",
+          "name": "Type Scale"
+        },
+        "foundation-typography--headings": {
+          "id": "foundation-typography--headings",
+          "name": "Headings"
+        },
+        "foundation-typography--text-classes": {
+          "id": "foundation-typography--text-classes",
+          "name": "Text Classes"
+        },
+        "foundation-typography--weights-and-utilities": {
+          "id": "foundation-typography--weights-and-utilities",
+          "name": "Weights & utilities"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

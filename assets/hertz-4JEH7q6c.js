@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{Hc as t,Wc as n}from"./modulesStore-C-GhMfZ8.js";function r(e,t=`ghz`){let n=parseFloat(e);if(n&&!isNaN(n)){let e=i(t);if(t===`ghz`)return`${(n/1e9).toFixed(2)} ${e}`;if(t===`mhz`)return`${(n/1e6).toFixed(2)} ${e}`}return`---`}var i,a=e((()=>{n(),i=t()}));export{a as n,r as t};

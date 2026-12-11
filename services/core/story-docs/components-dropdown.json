@@ -1,0 +1,57 @@
+{
+  "components": {
+    "components-dropdown": {
+      "id": "components-dropdown",
+      "name": "MDropdown",
+      "path": "./stories/components/navigation/Dropdown.stories.js",
+      "stories": {
+        "components-dropdown--playground": {
+          "id": "components-dropdown--playground",
+          "name": "Playground"
+        },
+        "components-dropdown--action-menu": {
+          "id": "components-dropdown--action-menu",
+          "name": "Action Menu",
+          "description": "The product's action menu: custom trigger + `MMenu` in the `#menu` slot."
+        },
+        "components-dropdown--triggers": {
+          "id": "components-dropdown--triggers",
+          "name": "Triggers"
+        },
+        "components-dropdown--placements": {
+          "id": "components-dropdown--placements",
+          "name": "Placements"
+        },
+        "components-dropdown--open": {
+          "id": "components-dropdown--open",
+          "name": "Open",
+          "description": "Opened on load (`defaultOpen` is not a prop here — the story clicks the trigger)."
+        },
+        "components-dropdown--disabled": {
+          "id": "components-dropdown--disabled",
+          "name": "Disabled"
+        },
+        "components-dropdown--custom-content": {
+          "id": "components-dropdown--custom-content",
+          "name": "Custom Content",
+          "description": "`before-content` / `after-content` add non-selectable rows; `menu-item` customises each option."
+        },
+        "components-dropdown--pick-option": {
+          "id": "components-dropdown--pick-option",
+          "name": "Pick Option",
+          "description": "Interaction test: open the menu, pick an option → `change` fires with it and the menu closes."
+        },
+        "components-dropdown--rules": {
+          "id": "components-dropdown--rules",
+          "name": "Rules"
+        },
+        "components-dropdown--all-variants": {
+          "id": "components-dropdown--all-variants",
+          "name": "All Variants",
+          "description": "Every option, with how often the product uses each one (usage.json). Click a trigger to open it."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

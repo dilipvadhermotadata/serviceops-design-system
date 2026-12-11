@@ -1,0 +1,40 @@
+{
+  "components": {
+    "app-components-search-search-bar": {
+      "id": "app-components-search-search-bar",
+      "name": "FlotoSearchBar",
+      "path": "./stories/product/search/SearchBar.stories.js",
+      "stories": {
+        "app-components-search-search-bar--playground": {
+          "id": "app-components-search-search-bar--playground",
+          "name": "Playground"
+        },
+        "app-components-search-search-bar--with-field-sources": {
+          "id": "app-components-search-search-bar--with-field-sources",
+          "name": "With Field Sources",
+          "description": "Full source list (fields from the request form) — focus to see them."
+        },
+        "app-components-search-search-bar--custom-placeholder": {
+          "id": "app-components-search-search-bar--custom-placeholder",
+          "name": "Custom Placeholder"
+        },
+        "app-components-search-search-bar--type-keyword-and-enter": {
+          "id": "app-components-search-search-bar--type-keyword-and-enter",
+          "name": "Type Keyword And Enter",
+          "description": "Typing alone emits nothing; Enter commits a keyword and emits the qualification."
+        },
+        "app-components-search-search-bar--clear-search": {
+          "id": "app-components-search-search-bar--clear-search",
+          "name": "Clear Search",
+          "description": "Two keywords, then the clear (×) button asks to confirm and resets the criteria."
+        },
+        "app-components-search-search-bar--all-variants": {
+          "id": "app-components-search-search-bar--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,16 @@
+{
+  "components": {
+    "design-system-audit-overview": {
+      "id": "design-system-audit-overview",
+      "name": "Overview",
+      "path": "./stories/audit/Overview.stories.js",
+      "stories": {
+        "design-system-audit-overview--overview": {
+          "id": "design-system-audit-overview--overview",
+          "name": "Overview"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

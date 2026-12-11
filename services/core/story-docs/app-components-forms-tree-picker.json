@@ -1,0 +1,76 @@
+{
+  "components": {
+    "app-components-forms-tree-picker": {
+      "id": "app-components-forms-tree-picker",
+      "name": "FlotoTreePicker",
+      "path": "./stories/product/data-entry/TreePicker.stories.js",
+      "stories": {
+        "app-components-forms-tree-picker--playground": {
+          "id": "app-components-forms-tree-picker--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-tree-picker--preselected": {
+          "id": "app-components-forms-tree-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-forms-tree-picker--with-full-path": {
+          "id": "app-components-forms-tree-picker--with-full-path",
+          "name": "With Full Path"
+        },
+        "app-components-forms-tree-picker--multiple": {
+          "id": "app-components-forms-tree-picker--multiple",
+          "name": "Multiple"
+        },
+        "app-components-forms-tree-picker--pill-trigger": {
+          "id": "app-components-forms-tree-picker--pill-trigger",
+          "name": "Pill Trigger"
+        },
+        "app-components-forms-tree-picker--text-only": {
+          "id": "app-components-forms-tree-picker--text-only",
+          "name": "Text Only"
+        },
+        "app-components-forms-tree-picker--disabled": {
+          "id": "app-components-forms-tree-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-forms-tree-picker--coloured-nodes": {
+          "id": "app-components-forms-tree-picker--coloured-nodes",
+          "name": "Coloured Nodes"
+        },
+        "app-components-forms-tree-picker--leaf-only": {
+          "id": "app-components-forms-tree-picker--leaf-only",
+          "name": "Leaf Only"
+        },
+        "app-components-forms-tree-picker--empty": {
+          "id": "app-components-forms-tree-picker--empty",
+          "name": "Empty"
+        },
+        "app-components-forms-tree-picker--large-tree": {
+          "id": "app-components-forms-tree-picker--large-tree",
+          "name": "Large Tree"
+        },
+        "app-components-forms-tree-picker--simple-list": {
+          "id": "app-components-forms-tree-picker--simple-list",
+          "name": "Simple List",
+          "description": "Non-virtualised nested list (small option sets)."
+        },
+        "app-components-forms-tree-picker--open-and-select": {
+          "id": "app-components-forms-tree-picker--open-and-select",
+          "name": "Open And Select",
+          "description": "Open → pick a top-level leaf → value + `selected` emitted, popover closes."
+        },
+        "app-components-forms-tree-picker--search-in-tree": {
+          "id": "app-components-forms-tree-picker--search-in-tree",
+          "name": "Search In Tree",
+          "description": "Search box filters the tree after its 300ms debounce, revealing nested matches."
+        },
+        "app-components-forms-tree-picker--all-variants": {
+          "id": "app-components-forms-tree-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

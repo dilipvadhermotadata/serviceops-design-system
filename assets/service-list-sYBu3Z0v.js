@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{Q as t,t as n,x as r}from"./vue.esm-bundler-DNBgFaE9.js";import i,{t as a}from"./list-CoofSZKo.js";var o;e((()=>{n(),a(),o={__name:`service-list`,setup(e){return(e,n)=>(t(),r(i))}}}))();export{o as default};

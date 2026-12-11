@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-forms-checkbox": {
+      "id": "suggested-design-system-forms-checkbox",
+      "name": "Checkbox",
+      "path": "./stories/suggested/Checkbox.stories.js",
+      "stories": {
+        "suggested-design-system-forms-checkbox--spec": {
+          "id": "suggested-design-system-forms-checkbox--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

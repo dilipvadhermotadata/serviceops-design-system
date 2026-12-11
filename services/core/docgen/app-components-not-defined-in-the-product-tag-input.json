@@ -1,0 +1,14 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-tag-input": {
+      "id": "app-components-not-defined-in-the-product-tag-input",
+      "name": "TagInput",
+      "path": "./stories/product/not-defined/FlotoTagInput.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/product/not-defined/FlotoTagInput.stories.js: (24:0)\n> 24 | export default { ...nd.meta, title: 'App Components/Not Defined in the Product/Tag Input' }\n     | ^\n\n./stories/product/not-defined/FlotoTagInput.stories.js:\n/**\n * <FlotoTagInput>: used in the product but NOT DEFINED anywhere, so it renders nothing.\n * Free-text tags on a ticket created by a workflow. FlotoTagsInput (note the s) is the existing tags input.\n * Page built by ./_not-defined.js. Matched in the catalogue by its tag name: FlotoTagInput\n */\nimport { h, resolveComponent } from 'vue'\nimport DsSelect from '../../_proposed/DsSelect.vue'\nimport { notDefinedStories } from './_not-defined'\n\nconst nd = notDefinedStories({\n  tag: 'FlotoTagInput',\n  title: 'App Components/Not Defined in the Product/Tag Input',\n  intent: \"Free-text tags on a ticket created by a workflow. FlotoTagsInput (note the s) is the existing tags input.\",\n  snippet: \"<FlotoTagInput\\n  v-model=\\\"formData.tags\\\"\\n  :available-keywords=\\\"availableKeywords\\\"\\n  :module-name=\\\"moduleName\\\"\\n  :sub-module-name=\\\"subModuleName\\\"\\n  :keyword-placement=\\\"keywordPlacement\\\"\\n/>\",\n  where: \"components/workflow/nodes/action/create-ticket-action/create-ticket-action-input.vue:119\",\n  args: { modelValue: ['vpn', 'laptop'], availableKeywords: [], moduleName: 'request', subModuleName: undefined, keywordPlacement: 'bottom' },\n  argTypes: { modelValue: { control: 'object' } },\n  \n  closest: { name: 'FlotoTagsInput', render: (a) => h(resolveComponent('FlotoTagsInput'), { modelValue: a.modelValue }) },\n  suggested: (a) => h(DsSelect, { modelValue: a.modelValue, multiple: true, searchable: true, placeholder: 'Add tags', options: ['vpn', 'laptop', 'finance', 'outage'].map((v) => ({ label: v, value: v })) }),\n  \n})\n\nexport default { ...nd.meta, title: 'App Components/Not Defined in the Product/Tag Input' }\nexport const Playground = nd.Playground\nexport const InTheProduct = nd.InTheProduct\nexport const AllVariants = nd.AllVariants\n"
+      }
+    }
+  }
+}

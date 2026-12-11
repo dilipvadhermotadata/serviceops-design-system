@@ -1,0 +1,61 @@
+{
+  "components": {
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "MTab",
+      "path": "./stories/components/navigation/Tabs.stories.js",
+      "stories": {
+        "components-tabs--playground": {
+          "id": "components-tabs--playground",
+          "name": "Playground"
+        },
+        "components-tabs--card": {
+          "id": "components-tabs--card",
+          "name": "Card"
+        },
+        "components-tabs--small": {
+          "id": "components-tabs--small",
+          "name": "Small"
+        },
+        "components-tabs--position-left": {
+          "id": "components-tabs--position-left",
+          "name": "Position Left"
+        },
+        "components-tabs--position-bottom": {
+          "id": "components-tabs--position-bottom",
+          "name": "Position Bottom"
+        },
+        "components-tabs--with-icons-and-counts": {
+          "id": "components-tabs--with-icons-and-counts",
+          "name": "With Icons And Counts",
+          "description": "`#tab` slot for icons and counts (as in the technician/agent picker)."
+        },
+        "components-tabs--disabled-tab": {
+          "id": "components-tabs--disabled-tab",
+          "name": "Disabled Tab"
+        },
+        "components-tabs--many-tabs-overflow": {
+          "id": "components-tabs--many-tabs-overflow",
+          "name": "Many Tabs Overflow",
+          "description": "Many tabs: the bar scrolls and collapses the overflow into a \"more\" menu."
+        },
+        "components-tabs--editable-card": {
+          "id": "components-tabs--editable-card",
+          "name": "Editable Card",
+          "description": "`type=\"editable-card\"`: closable tabs with an add button; handle `@edit`."
+        },
+        "components-tabs--switch-tab": {
+          "id": "components-tabs--switch-tab",
+          "name": "Switch Tab",
+          "description": "Interaction test: clicking a tab updates `v-model:activeKey`, fires `change` and shows its pane."
+        },
+        "components-tabs--all-variants": {
+          "id": "components-tabs--all-variants",
+          "name": "All Variants",
+          "description": "Every option, with how often the product uses each one (usage.json)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

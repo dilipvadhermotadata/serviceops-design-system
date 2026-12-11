@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-navigation-page-header": {
+      "id": "suggested-design-system-navigation-page-header",
+      "name": "Pageheader",
+      "path": "./stories/suggested/PageHeader.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/PageHeader.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/PageHeader.stories.js:\nimport spec from '../_proposed/specs/PageHeader'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Navigation/Page header',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

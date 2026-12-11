@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-data-display-card": {
+      "id": "suggested-design-system-data-display-card",
+      "name": "Card",
+      "path": "./stories/suggested/Card.stories.js",
+      "stories": {
+        "suggested-design-system-data-display-card--spec": {
+          "id": "suggested-design-system-data-display-card--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{At as t,pt as n,t as r}from"./vue.esm-bundler-DNBgFaE9.js";function i(e){let r=t(e.value),i=t(!1);return n(e,t=>{t!==r.value&&(i.value=!0,requestAnimationFrame(()=>requestAnimationFrame(()=>{r.value=e.value,i.value=!1})))}),{renderedMode:r,switchingView:i}}var a=e((()=>{r()}));export{i as n,a as t};

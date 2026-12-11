@@ -1,0 +1,51 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "name": "MButton",
+      "path": "./stories/components/general/Button.stories.js",
+      "stories": {
+        "components-button--playground": {
+          "id": "components-button--playground",
+          "name": "Playground"
+        },
+        "components-button--variants": {
+          "id": "components-button--variants",
+          "name": "Variants",
+          "description": "Every variant, size and shape, with how often the product uses each one."
+        },
+        "components-button--sizes": {
+          "id": "components-button--sizes",
+          "name": "Sizes"
+        },
+        "components-button--states": {
+          "id": "components-button--states",
+          "name": "States"
+        },
+        "components-button--with-icon": {
+          "id": "components-button--with-icon",
+          "name": "With Icon"
+        },
+        "components-button--block": {
+          "id": "components-button--block",
+          "name": "Block"
+        },
+        "components-button--click-behaviour": {
+          "id": "components-button--click-behaviour",
+          "name": "Click Behaviour",
+          "description": "Interaction test: clicking fires `click` once; a disabled button does not."
+        },
+        "components-button--rules": {
+          "id": "components-button--rules",
+          "name": "Rules",
+          "description": "Last on the page: which variant for which use case (CODE SUGGESTED; DEV SUGGESTED has its own page)."
+        },
+        "components-button--all-variants": {
+          "id": "components-button--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,16 @@
+{
+  "components": {
+    "app-components-pickers-all-pickers": {
+      "id": "app-components-pickers-all-pickers",
+      "name": "AllPickers",
+      "path": "./stories/product/pickers/AllPickers.stories.js",
+      "stories": {
+        "app-components-pickers-all-pickers--overview": {
+          "id": "app-components-pickers-all-pickers--overview",
+          "name": "Overview"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

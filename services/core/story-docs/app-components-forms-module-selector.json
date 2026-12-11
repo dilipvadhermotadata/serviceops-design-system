@@ -1,0 +1,48 @@
+{
+  "components": {
+    "app-components-forms-module-selector": {
+      "id": "app-components-forms-module-selector",
+      "name": "FlotoModuleSelector",
+      "path": "./stories/product/data-entry/ModuleSelector.stories.js",
+      "stories": {
+        "app-components-forms-module-selector--playground": {
+          "id": "app-components-forms-module-selector--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-module-selector--select-module": {
+          "id": "app-components-forms-module-selector--select-module",
+          "name": "Select Module",
+          "description": "Click a radio button to switch module."
+        },
+        "app-components-forms-module-selector--as-dropdown": {
+          "id": "app-components-forms-module-selector--as-dropdown",
+          "name": "As Dropdown"
+        },
+        "app-components-forms-module-selector--with-confirmation": {
+          "id": "app-components-forms-module-selector--with-confirmation",
+          "name": "With Confirmation",
+          "description": "`confirm`: changing opens a confirmation modal; Cancel keeps the old value."
+        },
+        "app-components-forms-module-selector--with-all-option": {
+          "id": "app-components-forms-module-selector--with-all-option",
+          "name": "With All Option"
+        },
+        "app-components-forms-module-selector--disabled": {
+          "id": "app-components-forms-module-selector--disabled",
+          "name": "Disabled"
+        },
+        "app-components-forms-module-selector--custom-options": {
+          "id": "app-components-forms-module-selector--custom-options",
+          "name": "Custom Options",
+          "description": "Explicit options, as the approval form passes for asset sub-types."
+        },
+        "app-components-forms-module-selector--all-variants": {
+          "id": "app-components-forms-module-selector--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,56 @@
+{
+  "components": {
+    "app-components-overlays-user-drawer": {
+      "id": "app-components-overlays-user-drawer",
+      "name": "FlotoUserDrawer",
+      "path": "./stories/product/overlays/UserDrawer.stories.js",
+      "stories": {
+        "app-components-overlays-user-drawer--playground": {
+          "id": "app-components-overlays-user-drawer--playground",
+          "name": "Playground"
+        },
+        "app-components-overlays-user-drawer--name-only": {
+          "id": "app-components-overlays-user-drawer--name-only",
+          "name": "Name Only"
+        },
+        "app-components-overlays-user-drawer--large-avatar": {
+          "id": "app-components-overlays-user-drawer--large-avatar",
+          "name": "Large Avatar"
+        },
+        "app-components-overlays-user-drawer--disabled": {
+          "id": "app-components-overlays-user-drawer--disabled",
+          "name": "Disabled"
+        },
+        "app-components-overlays-user-drawer--system-user": {
+          "id": "app-components-overlays-user-drawer--system-user",
+          "name": "System User"
+        },
+        "app-components-overlays-user-drawer--from-user-object": {
+          "id": "app-components-overlays-user-drawer--from-user-object",
+          "name": "From User Object",
+          "description": "Trigger from known data (no lookup on setup) — fetch happens on open."
+        },
+        "app-components-overlays-user-drawer--open-profile": {
+          "id": "app-components-overlays-user-drawer--open-profile",
+          "name": "Open Profile",
+          "description": "Click the name → drawer opens with the profile (VIP technician)."
+        },
+        "app-components-overlays-user-drawer--requester-profile": {
+          "id": "app-components-overlays-user-drawer--requester-profile",
+          "name": "Requester Profile"
+        },
+        "app-components-overlays-user-drawer--custom-trigger": {
+          "id": "app-components-overlays-user-drawer--custom-trigger",
+          "name": "Custom Trigger",
+          "description": "Custom trigger via the default slot."
+        },
+        "app-components-overlays-user-drawer--all-variants": {
+          "id": "app-components-overlays-user-drawer--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

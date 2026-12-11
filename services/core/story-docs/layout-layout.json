@@ -1,0 +1,40 @@
+{
+  "components": {
+    "layout-layout": {
+      "id": "layout-layout",
+      "name": "MLayoutSider",
+      "path": "./stories/components/layout/Layout.stories.js",
+      "stories": {
+        "layout-layout--app-shell": {
+          "id": "layout-layout--app-shell",
+          "name": "App Shell",
+          "description": "The app shell: header, collapsible left nav and content."
+        },
+        "layout-layout--dark-sider": {
+          "id": "layout-layout--dark-sider",
+          "name": "Dark Sider"
+        },
+        "layout-layout--collapsed-sider": {
+          "id": "layout-layout--collapsed-sider",
+          "name": "Collapsed Sider"
+        },
+        "layout-layout--header-content-footer": {
+          "id": "layout-layout--header-content-footer",
+          "name": "Header Content Footer",
+          "description": "Header + content + footer, no sider (e.g. the support-portal and login layouts)."
+        },
+        "layout-layout--toggle-sider": {
+          "id": "layout-layout--toggle-sider",
+          "name": "Toggle Sider",
+          "description": "Interaction test: the header toggle collapses the sider to its 54px rail."
+        },
+        "layout-layout--all-variants": {
+          "id": "layout-layout--all-variants",
+          "name": "All Variants",
+          "description": "Every sider option and layout part, with how often the product uses each one (usage.json)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

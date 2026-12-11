@@ -1,0 +1,38 @@
+{
+  "components": {
+    "app-components-pickers-risk-type-picker": {
+      "id": "app-components-pickers-risk-type-picker",
+      "name": "FlotoRiskTypePicker",
+      "path": "./stories/product/pickers/RiskTypePicker.stories.js",
+      "stories": {
+        "app-components-pickers-risk-type-picker--default": {
+          "id": "app-components-pickers-risk-type-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-risk-type-picker--preselected": {
+          "id": "app-components-pickers-risk-type-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-risk-type-picker--multiple": {
+          "id": "app-components-pickers-risk-type-picker--multiple",
+          "name": "Multiple"
+        },
+        "app-components-pickers-risk-type-picker--disabled": {
+          "id": "app-components-pickers-risk-type-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-risk-type-picker--open-and-see-options": {
+          "id": "app-components-pickers-risk-type-picker--open-and-see-options",
+          "name": "Open And See Options",
+          "description": "Opens the picker and checks the mocked options are listed."
+        },
+        "app-components-pickers-risk-type-picker--all-variants": {
+          "id": "app-components-pickers-risk-type-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

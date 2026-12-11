@@ -1,0 +1,22 @@
+{
+  "components": {
+    "patterns-form-page": {
+      "id": "patterns-form-page",
+      "name": "FlotoForm",
+      "path": "./stories/patterns/FormPage.stories.js",
+      "stories": {
+        "patterns-form-page--create-incident": {
+          "id": "patterns-form-page--create-incident",
+          "name": "Create Incident",
+          "description": "The complete page, empty — ready to fill in."
+        },
+        "patterns-form-page--prefilled": {
+          "id": "patterns-form-page--prefilled",
+          "name": "Prefilled",
+          "description": "Editing an existing ticket: the same form, pre-filled."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

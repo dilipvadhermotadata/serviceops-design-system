@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-requester-group-picker": {
+      "id": "app-components-pickers-requester-group-picker",
+      "name": "FlotoRequesterGroupPicker",
+      "path": "./stories/product/pickers/RequesterGroupPicker.stories.js",
+      "description": "Picks a requester group. Options come from the user-group store (`GET /requester/group/list`). For technician groups use the Technician Group Picker.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/RequesterGroupPicker.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/pickers/RequesterGroupPicker.stories.js:\nimport FlotoRequesterGroupPicker from '@components/data-picker/_base-requester-group-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks a requester group. Options come from the user-group store (`GET /requester/group/list`). For technician groups use the Technician Group Picker.\n */\nconst meta = {\n  title: 'App Components/Pickers/Requester Group Picker',\n  component: FlotoRequesterGroupPicker,\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\n    placeholder: { control: 'text' },\n    searchable: { control: 'boolean' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: { asInput: true },\n  render: renderPicker(FlotoRequesterGroupPicker),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 2 } }\nexport const Multiple = { args: { multiple: true, modelValue: [1, 3] } }\nexport const Disabled = { args: { disabled: true, modelValue: 2 } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('VIP Users') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoRequesterGroupPicker')\n"
+      }
+    }
+  }
+}

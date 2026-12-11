@@ -1,0 +1,32 @@
+{
+  "components": {
+    "patterns-confirmation-feedback": {
+      "id": "patterns-confirmation-feedback",
+      "name": "MAlert",
+      "path": "./stories/patterns/Feedback.stories.js",
+      "stories": {
+        "patterns-confirmation-feedback--toasts": {
+          "id": "patterns-confirmation-feedback--toasts",
+          "name": "Toasts",
+          "description": "Short, transient confirmation of something the user just did."
+        },
+        "patterns-confirmation-feedback--notifications": {
+          "id": "patterns-confirmation-feedback--notifications",
+          "name": "Notifications",
+          "description": "Richer, longer-lived messages with a title and description (top-right)."
+        },
+        "patterns-confirmation-feedback--confirm": {
+          "id": "patterns-confirmation-feedback--confirm",
+          "name": "Confirm",
+          "description": "Ask before destructive or irreversible actions. `confirm()` returns a promise."
+        },
+        "patterns-confirmation-feedback--inline-alerts": {
+          "id": "patterns-confirmation-feedback--inline-alerts",
+          "name": "Inline alerts",
+          "description": "Persistent, contextual messages that belong to a part of the page."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

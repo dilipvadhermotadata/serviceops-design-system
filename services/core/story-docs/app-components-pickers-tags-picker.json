@@ -1,0 +1,42 @@
+{
+  "components": {
+    "app-components-pickers-tags-picker": {
+      "id": "app-components-pickers-tags-picker",
+      "name": "FlotoTagsPicker",
+      "path": "./stories/product/pickers/TagsPicker.stories.js",
+      "stories": {
+        "app-components-pickers-tags-picker--default": {
+          "id": "app-components-pickers-tags-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-tags-picker--empty": {
+          "id": "app-components-pickers-tags-picker--empty",
+          "name": "Empty"
+        },
+        "app-components-pickers-tags-picker--collapsed": {
+          "id": "app-components-pickers-tags-picker--collapsed",
+          "name": "Many tags (maxVisible 3)"
+        },
+        "app-components-pickers-tags-picker--link-add-button": {
+          "id": "app-components-pickers-tags-picker--link-add-button",
+          "name": "Link Add Button"
+        },
+        "app-components-pickers-tags-picker--disabled": {
+          "id": "app-components-pickers-tags-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-tags-picker--add-with-suggestions": {
+          "id": "app-components-pickers-tags-picker--add-with-suggestions",
+          "name": "Add With Suggestions",
+          "description": "\"+\" opens the input; typing suggests existing tags."
+        },
+        "app-components-pickers-tags-picker--all-variants": {
+          "id": "app-components-pickers-tags-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

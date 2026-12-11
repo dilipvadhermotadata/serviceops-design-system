@@ -1,0 +1,25 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{n as t,t as n}from"./runtime-DMGRmVmg.js";import{fn as r,n as i,pn as a,t as o}from"./iframe-Be0r8N0f.js";import{n as s,t as c}from"./pickers-G7y9fAry.js";import{r as l,t as u}from"./AutoVariants-CdN6_Ohk.js";import{a as d,n as f,t as p}from"./_helpers-B_7--SD9.js";var m,h=e((()=>{a(),o(),a(),m=i(r)})),g,_,v,y,b,x,S,C,w,T;e((()=>{n(),h(),s(),f(),l(),t(),{userEvent:g,within:_}=__STORYBOOK_MODULE_TEST__,v={title:`App Components/Pickers/Requester Email`,component:m,parameters:{mockApi:c,docs:{description:{component:"`FlotoRequesterEmail` is the requester field on the create-ticket form: type a\nname or email and pick a match (`POST /requester/search/email`, 2+ characters).\nAn unknown value is kept as typed and, with `showHint`, offers to create the\nrequester. The funnel button opens the advanced user-selection drawer.\nUse the Requester Picker when only existing requesters may be chosen."}}},argTypes:{modelValue:{control:`text`,description:"Requester name (or email when `isEmail`)."},requesterId:{control:`number`,description:`Resolve the requester by id on edit.`},isEmail:{control:`boolean`,description:`Value is the email address instead of the name.`},showHint:{control:`boolean`,description:`Show the resolved requester / "will be created" hint.`},showFullDetails:{control:`boolean`,description:`Options show "name (email)".`},advancedSearchable:{control:`boolean`,description:`Show the advanced-search drawer button.`},disabled:{control:`boolean`},autoFocus:{control:`boolean`},placeholder:{control:`text`},filterData:{control:`object`},getPopupContainer:{control:!1},"onUpdate:modelValue":{action:`update:modelValue`,table:{category:`Events`}},onRequesterSelected:{action:`requesterSelected`,table:{category:`Events`}}},args:{showHint:!0,advancedSearchable:!0,placeholder:`Type a name or email`},render:d(m,320)},y={},b={args:{modelValue:`Emma Wilson`}},x={args:{isEmail:!0,modelValue:`omar.haddad@example.com`,showFullDetails:!0}},S={args:{disabled:!0,modelValue:`Emma Wilson`}},C={play:async({canvasElement:e})=>{let t=_(e);await t.findAllByPlaceholderText(`Type a name or email`),await new Promise(e=>setTimeout(e,1e3));let n=()=>{let e=t.getAllByPlaceholderText(`Type a name or email`);return e.find(e=>e.offsetParent!==null)||e[0]};n().focus(),await g.keyboard(`lu`),await new Promise(e=>setTimeout(e,1500)),n().focus(),await g.keyboard(`c`),await p(/Lucia Gomez/,6e3)}},w=u(v,`FlotoRequesterEmail`),T=[`Default`,`Preselected`,`EmailMode`,`Disabled`,`SearchAndSee`,`AllVariants`],y.parameters={...y.parameters,docs:{...y.parameters?.docs,source:{originalSource:`{}`,...y.parameters?.docs?.source}}},b.parameters={...b.parameters,docs:{...b.parameters?.docs,source:{originalSource:`{ args: { modelValue: 'Emma Wilson' } }`,...b.parameters?.docs?.source}}},x.parameters={...x.parameters,docs:{...x.parameters?.docs,source:{originalSource:`{
+  args: { isEmail: true, modelValue: 'omar.haddad@example.com', showFullDetails: true },
+}`,...x.parameters?.docs?.source}}},S.parameters={...S.parameters,docs:{...S.parameters?.docs,source:{originalSource:`{ args: { disabled: true, modelValue: 'Emma Wilson' } }`,...S.parameters?.docs?.source}}},C.parameters={...C.parameters,docs:{...C.parameters?.docs,source:{originalSource:`{
+  play: async ({ canvasElement }) => {
+    // The component swaps its input while it finishes loading; let it settle and
+    // always type into the current, visible one.
+    const canvas = within(canvasElement)
+    await canvas.findAllByPlaceholderText('Type a name or email')
+    await new Promise((r) => setTimeout(r, 1000))
+    const input = () => {
+      const all = canvas.getAllByPlaceholderText('Type a name or email')
+      return all.find((n) => n.offsetParent !== null) || all[0]
+    }
+    // The product throttles the search (650 ms), so a burst of keys searches a
+    // stale term. Pause before the last key, like a person.
+    // userEvent.type() clicks first, and the click toggles the popover, which
+    // takes focus; focus the field and type with the keyboard instead.
+    input().focus()
+    await userEvent.keyboard('lu')
+    await new Promise((r) => setTimeout(r, 1500))
+    input().focus()
+    await userEvent.keyboard('c')
+    await expectOption(/Lucia Gomez/, 6000)
+  },
+}`,...C.parameters?.docs?.source},description:{story:`Typing two or more characters searches requesters and lists matches.`,...C.parameters?.docs?.description}}},w.parameters={...w.parameters,docs:{...w.parameters?.docs,source:{originalSource:`autoVariants(meta, 'FlotoRequesterEmail')`,...w.parameters?.docs?.source},description:{story:`Every variant this component offers, with how often the product uses each one.`,...w.parameters?.docs?.description}}}}))();export{w as AllVariants,y as Default,S as Disabled,x as EmailMode,b as Preselected,C as SearchAndSee,T as __namedExportsOrder,v as default};

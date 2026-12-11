@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";function t(e){return e?`${n} ${e}`:n}var n,r=e((()=>{n=`m-overlay`}));export{t as n,r as t};

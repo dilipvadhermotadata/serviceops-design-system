@@ -1,0 +1,50 @@
+{
+  "components": {
+    "app-components-forms-time-range-picker": {
+      "id": "app-components-forms-time-range-picker",
+      "name": "FlotoTimeRangePicker",
+      "path": "./stories/product/data-entry/TimeRangePicker.stories.js",
+      "stories": {
+        "app-components-forms-time-range-picker--playground": {
+          "id": "app-components-forms-time-range-picker--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-time-range-picker--pick-quick-range": {
+          "id": "app-components-forms-time-range-picker--pick-quick-range",
+          "name": "Pick Quick Range",
+          "description": "Open the panel and pick a quick range: `change` fires with `timeType` + resolved dates."
+        },
+        "app-components-forms-time-range-picker--search-quick-ranges": {
+          "id": "app-components-forms-time-range-picker--search-quick-ranges",
+          "name": "Search Quick Ranges",
+          "description": "Typing in the search box filters the quick ranges."
+        },
+        "app-components-forms-time-range-picker--custom-range": {
+          "id": "app-components-forms-time-range-picker--custom-range",
+          "name": "Custom Range",
+          "description": "A custom range has no name, so the pill shows the resolved dates."
+        },
+        "app-components-forms-time-range-picker--today": {
+          "id": "app-components-forms-time-range-picker--today",
+          "name": "Today"
+        },
+        "app-components-forms-time-range-picker--apply-absolute-range": {
+          "id": "app-components-forms-time-range-picker--apply-absolute-range",
+          "name": "Apply Absolute Range",
+          "description": "Apply an absolute range seeded from the current window."
+        },
+        "app-components-forms-time-range-picker--custom-trigger": {
+          "id": "app-components-forms-time-range-picker--custom-trigger",
+          "name": "Custom Trigger",
+          "description": "Custom trigger via the `trigger` slot."
+        },
+        "app-components-forms-time-range-picker--all-variants": {
+          "id": "app-components-forms-time-range-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

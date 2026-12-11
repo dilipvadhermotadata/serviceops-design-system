@@ -1,0 +1,41 @@
+{
+  "components": {
+    "app-components-actions-export-popover": {
+      "id": "app-components-actions-export-popover",
+      "name": "FlotoExportPopover",
+      "path": "./stories/product/actions/ExportPopover.stories.js",
+      "stories": {
+        "app-components-actions-export-popover--playground": {
+          "id": "app-components-actions-export-popover--playground",
+          "name": "Playground"
+        },
+        "app-components-actions-export-popover--custom-formats": {
+          "id": "app-components-actions-export-popover--custom-formats",
+          "name": "Custom formats",
+          "description": "Spreadsheet-style formats instead of Image/PDF."
+        },
+        "app-components-actions-export-popover--download-pdf": {
+          "id": "app-components-actions-export-popover--download-pdf",
+          "name": "Download PDF",
+          "description": "Opens on click; default format is PDF and Download calls `downloadFn`."
+        },
+        "app-components-actions-export-popover--download-image": {
+          "id": "app-components-actions-export-popover--download-image",
+          "name": "Download image",
+          "description": "Picking Image hands back to the caller via `download-image`."
+        },
+        "app-components-actions-export-popover--export-requires-recipients": {
+          "id": "app-components-actions-export-popover--export-requires-recipients",
+          "name": "Export requires recipients",
+          "description": "Export tab requires at least one recipient: submitting empty fails validation."
+        },
+        "app-components-actions-export-popover--all-variants": {
+          "id": "app-components-actions-export-popover--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

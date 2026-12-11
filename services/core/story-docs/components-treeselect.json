@@ -1,0 +1,57 @@
+{
+  "components": {
+    "components-treeselect": {
+      "id": "components-treeselect",
+      "name": "MTreeSelect",
+      "path": "./stories/components/data-entry/TreeSelect.stories.js",
+      "stories": {
+        "components-treeselect--playground": {
+          "id": "components-treeselect--playground",
+          "name": "Playground"
+        },
+        "components-treeselect--preselected": {
+          "id": "components-treeselect--preselected",
+          "name": "Preselected",
+          "description": "MTreeSelect modes and states. Not used directly in the product (pickers use FlotoTreePicker)."
+        },
+        "components-treeselect--multiple": {
+          "id": "components-treeselect--multiple",
+          "name": "Multiple"
+        },
+        "components-treeselect--checkable": {
+          "id": "components-treeselect--checkable",
+          "name": "Checkable",
+          "description": "`treeCheckable`: checking a parent checks all children; ideal for scope / filter pickers."
+        },
+        "components-treeselect--collapsed": {
+          "id": "components-treeselect--collapsed",
+          "name": "Collapsed"
+        },
+        "components-treeselect--states": {
+          "id": "components-treeselect--states",
+          "name": "States"
+        },
+        "components-treeselect--lazy-load": {
+          "id": "components-treeselect--lazy-load",
+          "name": "Lazy Load",
+          "description": "Lazy children via `loadData` (e.g. location tree fetched level by level)."
+        },
+        "components-treeselect--open-and-select": {
+          "id": "components-treeselect--open-and-select",
+          "name": "Open And Select",
+          "description": "Interaction test: open, pick a nested category, value + `change` update."
+        },
+        "components-treeselect--search-and-select": {
+          "id": "components-treeselect--search-and-select",
+          "name": "Search And Select",
+          "description": "Interaction test: type to filter the tree, then choose the match."
+        },
+        "components-treeselect--all-variants": {
+          "id": "components-treeselect--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

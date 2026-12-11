@@ -1,0 +1,73 @@
+{
+  "components": {
+    "components-datepicker": {
+      "id": "components-datepicker",
+      "name": "MDatePicker",
+      "path": "./stories/components/data-entry/DatePicker.stories.js",
+      "stories": {
+        "components-datepicker--playground": {
+          "id": "components-datepicker--playground",
+          "name": "Playground"
+        },
+        "components-datepicker--date-only": {
+          "id": "components-datepicker--date-only",
+          "name": "Date Only",
+          "description": "MDatePicker modes and states. The product renders it in one place; screens use FlotoDatePicker."
+        },
+        "components-datepicker--date-time": {
+          "id": "components-datepicker--date-time",
+          "name": "Date Time"
+        },
+        "components-datepicker--formats": {
+          "id": "components-datepicker--formats",
+          "name": "Formats"
+        },
+        "components-datepicker--min-max-dates": {
+          "id": "components-datepicker--min-max-dates",
+          "name": "Min Max Dates",
+          "description": "Due-by date: only the next 14 days can be picked."
+        },
+        "components-datepicker--typed-input": {
+          "id": "components-datepicker--typed-input",
+          "name": "Typed Input",
+          "description": "Typed entry: focus shows the format as a mask; digits fill day, month, year."
+        },
+        "components-datepicker--clearable": {
+          "id": "components-datepicker--clearable",
+          "name": "Clearable"
+        },
+        "components-datepicker--not-clearable": {
+          "id": "components-datepicker--not-clearable",
+          "name": "Not Clearable"
+        },
+        "components-datepicker--disabled": {
+          "id": "components-datepicker--disabled",
+          "name": "Disabled"
+        },
+        "components-datepicker--empty": {
+          "id": "components-datepicker--empty",
+          "name": "Empty"
+        },
+        "components-datepicker--pick-and-confirm": {
+          "id": "components-datepicker--pick-and-confirm",
+          "name": "Pick And Confirm",
+          "description": "Pick a day, confirm with OK: the field shows the date and `change` fires."
+        },
+        "components-datepicker--open-date-time-panel": {
+          "id": "components-datepicker--open-date-time-panel",
+          "name": "Open Date Time Panel",
+          "description": "Date-time: the footer offers **Select Time** to switch to the hour/minute panel."
+        },
+        "components-datepicker--rules": {
+          "id": "components-datepicker--rules",
+          "name": "Rules"
+        },
+        "components-datepicker--all-variants": {
+          "id": "components-datepicker--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

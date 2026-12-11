@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-data-display-badge": {
+      "id": "suggested-design-system-data-display-badge",
+      "name": "Badge",
+      "path": "./stories/suggested/Badge.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/Badge.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/Badge.stories.js:\nimport spec from '../_proposed/specs/Badge'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Data display/Badge',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}
