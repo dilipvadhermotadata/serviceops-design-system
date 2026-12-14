@@ -1,0 +1,110 @@
+{
+  "components": {
+    "app-components-feedback-loading-skeletons": {
+      "id": "app-components-feedback-loading-skeletons",
+      "name": "FlotoDefaultSkeleton",
+      "path": "./stories/product/feedback/Skeletons.stories.js",
+      "stories": {
+        "app-components-feedback-loading-skeletons--default": {
+          "id": "app-components-feedback-loading-skeletons--default",
+          "name": "Default",
+          "description": "Fallback used by `FlotoContentLoader` when no `skeleton` name is given. Prop: `rows` (4)."
+        },
+        "app-components-feedback-loading-skeletons--admin-shell": {
+          "id": "app-components-feedback-loading-skeletons--admin-shell",
+          "name": "Admin shell",
+          "description": "Content pane of the Admin hub (title, description, grid of 9 tiles). No props."
+        },
+        "app-components-feedback-loading-skeletons--ai": {
+          "id": "app-components-feedback-loading-skeletons--ai",
+          "name": "AI",
+          "description": "AI assistant answer placeholder. Prop: `bars` (2)."
+        },
+        "app-components-feedback-loading-skeletons--audit": {
+          "id": "app-components-feedback-loading-skeletons--audit",
+          "name": "Audit",
+          "description": "Audit trail / activity timeline. Prop: `rows` (5)."
+        },
+        "app-components-feedback-loading-skeletons--card": {
+          "id": "app-components-feedback-loading-skeletons--card",
+          "name": "Card",
+          "description": "Card grid (asset/endpoint cards). Props: `cardCount` (9), `colSize` (4 of 12)."
+        },
+        "app-components-feedback-loading-skeletons--card-list": {
+          "id": "app-components-feedback-loading-skeletons--card-list",
+          "name": "Card (stacked list)",
+          "description": "Stacked full-width cards — what `skeleton=\"card-list\"` renders."
+        },
+        "app-components-feedback-loading-skeletons--chart": {
+          "id": "app-components-feedback-loading-skeletons--chart",
+          "name": "Chart",
+          "description": "Dashboard chart widget. Prop: `bars` (6)."
+        },
+        "app-components-feedback-loading-skeletons--detail": {
+          "id": "app-components-feedback-loading-skeletons--detail",
+          "name": "Detail",
+          "description": "Classic ticket detail page (header, tabs, fields, right sidebar)."
+        },
+        "app-components-feedback-loading-skeletons--detail-v-2": {
+          "id": "app-components-feedback-loading-skeletons--detail-v-2",
+          "name": "Detail v2",
+          "description": "Redesigned detail page. `body` is `'cards'` (overview tabs) or `'conversation'` (tickets)."
+        },
+        "app-components-feedback-loading-skeletons--form": {
+          "id": "app-components-feedback-loading-skeletons--form",
+          "name": "Form",
+          "description": "Create/edit form. Props: `showLinkFields`, `showRightPanel`."
+        },
+        "app-components-feedback-loading-skeletons--graph": {
+          "id": "app-components-feedback-loading-skeletons--graph",
+          "name": "Graph",
+          "description": "Relationship graph. `variant`: `'tree'` (superseded chain) or `'radial'` (CMDB relations)."
+        },
+        "app-components-feedback-loading-skeletons--graph-radial": {
+          "id": "app-components-feedback-loading-skeletons--graph-radial",
+          "name": "Graph (radial)"
+        },
+        "app-components-feedback-loading-skeletons--kpi": {
+          "id": "app-components-feedback-loading-skeletons--kpi",
+          "name": "KPI",
+          "description": "KPI tile row on dashboards. No props."
+        },
+        "app-components-feedback-loading-skeletons--list": {
+          "id": "app-components-feedback-loading-skeletons--list",
+          "name": "List",
+          "description": "Simple list rows. Prop: `rows` (4)."
+        },
+        "app-components-feedback-loading-skeletons--overview": {
+          "id": "app-components-feedback-loading-skeletons--overview",
+          "name": "Overview",
+          "description": "Overview tab: sections of `stat` / `card` / `text` / `fields` / `preview` / `deployment` tiles."
+        },
+        "app-components-feedback-loading-skeletons--profile-form": {
+          "id": "app-components-feedback-loading-skeletons--profile-form",
+          "name": "Profile form",
+          "description": "My Profile form. Props: `fullWidthCount` (2), `twoColRows` (4), `bottomRows` (2)."
+        },
+        "app-components-feedback-loading-skeletons--table": {
+          "id": "app-components-feedback-loading-skeletons--table",
+          "name": "Table",
+          "description": "List-page table. `rows: 0` measures the container and fills it."
+        },
+        "app-components-feedback-loading-skeletons--workflow": {
+          "id": "app-components-feedback-loading-skeletons--workflow",
+          "name": "Workflow",
+          "description": "Workflow / automation canvas. No props."
+        },
+        "app-components-feedback-loading-skeletons--all-skeletons": {
+          "id": "app-components-feedback-loading-skeletons--all-skeletons",
+          "name": "All skeletons",
+          "description": "Every skeleton side by side, labelled with the `skeleton` name used by `FlotoContentLoader`."
+        },
+        "app-components-feedback-loading-skeletons--all-variants": {
+          "id": "app-components-feedback-loading-skeletons--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

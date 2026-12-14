@@ -1,0 +1,38 @@
+{
+  "components": {
+    "app-components-pickers-user-group-picker": {
+      "id": "app-components-pickers-user-group-picker",
+      "name": "FlotoUserGroupPicker",
+      "path": "./stories/product/pickers/UserGroupPicker.stories.js",
+      "stories": {
+        "app-components-pickers-user-group-picker--default": {
+          "id": "app-components-pickers-user-group-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-user-group-picker--preselected": {
+          "id": "app-components-pickers-user-group-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-user-group-picker--multiple": {
+          "id": "app-components-pickers-user-group-picker--multiple",
+          "name": "Multiple"
+        },
+        "app-components-pickers-user-group-picker--disabled": {
+          "id": "app-components-pickers-user-group-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-user-group-picker--open-and-see-options": {
+          "id": "app-components-pickers-user-group-picker--open-and-see-options",
+          "name": "Open And See Options",
+          "description": "Opens the picker and checks the mocked options are listed."
+        },
+        "app-components-pickers-user-group-picker--all-variants": {
+          "id": "app-components-pickers-user-group-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

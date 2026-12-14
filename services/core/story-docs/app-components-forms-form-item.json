@@ -1,0 +1,56 @@
+{
+  "components": {
+    "app-components-forms-form-item": {
+      "id": "app-components-forms-form-item",
+      "name": "FlotoFormItem",
+      "path": "./stories/product/data-entry/FormItem.stories.js",
+      "stories": {
+        "app-components-forms-form-item--playground": {
+          "id": "app-components-forms-form-item--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-form-item--filled": {
+          "id": "app-components-forms-form-item--filled",
+          "name": "Filled"
+        },
+        "app-components-forms-form-item--invalid-on-mount": {
+          "id": "app-components-forms-form-item--invalid-on-mount",
+          "name": "Invalid on mount",
+          "description": "`immediate` validates on mount, so the error shows right away."
+        },
+        "app-components-forms-form-item--hidden-message": {
+          "id": "app-components-forms-form-item--hidden-message",
+          "name": "Hidden message"
+        },
+        "app-components-forms-form-item--textarea": {
+          "id": "app-components-forms-form-item--textarea",
+          "name": "Textarea"
+        },
+        "app-components-forms-form-item--disabled": {
+          "id": "app-components-forms-form-item--disabled",
+          "name": "Disabled"
+        },
+        "app-components-forms-form-item--with-prefix": {
+          "id": "app-components-forms-form-item--with-prefix",
+          "name": "With prefix icon"
+        },
+        "app-components-forms-form-item--custom-control": {
+          "id": "app-components-forms-form-item--custom-control",
+          "name": "Custom control (picker)",
+          "description": "Any control can go in the default slot; validation still applies."
+        },
+        "app-components-forms-form-item--validates-while-typing": {
+          "id": "app-components-forms-form-item--validates-while-typing",
+          "name": "Validates while typing",
+          "description": "Typing past the max length shows the error; fixing it clears the error."
+        },
+        "app-components-forms-form-item--all-variants": {
+          "id": "app-components-forms-form-item--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

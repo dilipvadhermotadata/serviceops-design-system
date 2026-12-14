@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-department-picker": {
+      "id": "app-components-pickers-department-picker",
+      "name": "FlotoDepartmentPicker",
+      "path": "./stories/product/pickers/DepartmentPicker.stories.js",
+      "description": "Picks a department from the organisation tree (`GET /department`). Only leaf departments are selectable unless the hierarchy config (`GET /department/hierarchyManagement`) allows parents.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/DepartmentPicker.stories.js: (10:0)\n> 10 | const meta = {\n     | ^\n\n./stories/product/pickers/DepartmentPicker.stories.js:\nimport FlotoDepartmentPicker from '@components/data-picker/_base-department-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { withPickerStores } from '@sb/picker-stores'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks a department from the organisation tree (`GET /department`). Only leaf departments are selectable unless the hierarchy config (`GET /department/hierarchyManagement`) allows parents.\n */\nconst meta = {\n  title: 'App Components/Pickers/Department Picker',\n  component: FlotoDepartmentPicker,\n  decorators: [withPickerStores],\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected node id (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    placeholder: { control: 'text' },\n    unassignedValue: { control: 'number' },\n    onlyLeafNodeSelectable: { control: 'boolean' },\n    fullPath: { control: 'boolean' },\n    validateArchivedValue: { control: 'boolean' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: {},\n  render: renderPicker(FlotoDepartmentPicker, 300),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 1019 } }\nexport const Multiple = { args: { multiple: true, modelValue: [1017, 1019] } }\nexport const Disabled = { args: { disabled: true, modelValue: 1019 } }\nexport const WithFullPath = { args: { modelValue: 1017, fullPath: true } }\n\n/** Opens the tree and checks the mocked nodes are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('Human Resources') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoDepartmentPicker')\n"
+      }
+    }
+  }
+}

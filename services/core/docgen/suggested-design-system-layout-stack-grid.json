@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-layout-stack-grid": {
+      "id": "suggested-design-system-layout-stack-grid",
+      "name": "Stack&Grid",
+      "path": "./stories/suggested/StackGrid.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/StackGrid.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/StackGrid.stories.js:\nimport spec from '../_proposed/specs/StackGrid'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Layout/Stack & Grid',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

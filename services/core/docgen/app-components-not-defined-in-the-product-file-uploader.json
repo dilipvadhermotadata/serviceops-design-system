@@ -1,0 +1,14 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-file-uploader": {
+      "id": "app-components-not-defined-in-the-product-file-uploader",
+      "name": "FileUploader",
+      "path": "./stories/product/not-defined/FlotoFileUploader.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/product/not-defined/FlotoFileUploader.stories.js: (31:0)\n> 31 | export default { ...nd.meta, title: 'App Components/Not Defined in the Product/File Uploader' }\n     | ^\n\n./stories/product/not-defined/FlotoFileUploader.stories.js:\n/**\n * <FlotoFileUploader>: used in the product but NOT DEFINED anywhere, so it renders nothing.\n * Attachments added by a workflow action (multiple files). FlotoAttachment is the existing attachment field.\n * Page built by ./_not-defined.js. Matched in the catalogue by its tag name: FlotoFileUploader\n */\nimport { h, resolveComponent } from 'vue'\nimport DsFileUpload from '../../_proposed/DsFileUpload.vue'\nimport { usePreferenceStore } from '@state/preference/preferenceStore'\nimport { notDefinedStories } from './_not-defined'\n\n/** The tenant's max upload size normally comes from /preference (as in FilePicker.stories.js). */\nconst withTenantPreferences = (story) => {\n  usePreferenceStore().$patch((s) => { s.preference.tenantPreferences = { ...s.preference.tenantPreferences, maxFileSize: { value: 25 } } })\n  return story()\n}\n\nconst nd = notDefinedStories({\n  tag: 'FlotoFileUploader',\n  title: 'App Components/Not Defined in the Product/File Uploader',\n  intent: \"Attachments added by a workflow action (multiple files). FlotoAttachment is the existing attachment field.\",\n  snippet: \"<FlotoFileUploader\\n  v-model=\\\"formData.attachments\\\"\\n  multiple\\n  :available-keywords=\\\"availableKeywords\\\"\\n  :module-name=\\\"moduleName\\\"\\n  :sub-module-name=\\\"subModuleName\\\"\\n  :keyword-placement=\\\"keywordPlacement\\\"\\n/>\",\n  where: \"components/workflow/nodes/action/conversation-action/conversation-action-input.vue:60\",\n  args: { modelValue: [], multiple: true, availableKeywords: [], moduleName: 'request', subModuleName: undefined, keywordPlacement: 'bottom' },\n  argTypes: { multiple: { control: 'boolean' } },\n  \n  closest: { name: 'FlotoAttachment', render: (a) => h(resolveComponent('FlotoAttachment'), { modelValue: a.modelValue, dragDrop: true, localOnly: true }) },\n  suggested: (a) => h(DsFileUpload, { variant: 'dropzone', multiple: a.multiple, label: 'Attachments' }),\n  decorators: [withTenantPreferences],\n})\n\nexport default { ...nd.meta, title: 'App Components/Not Defined in the Product/File Uploader' }\nexport const Playground = nd.Playground\nexport const InTheProduct = nd.InTheProduct\nexport const AllVariants = nd.AllVariants\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "components": {
+    "app-components-display-paginated-list": {
+      "id": "app-components-display-paginated-list",
+      "name": "FlotoPaginatedList",
+      "path": "./stories/product/data-display/PaginatedList.stories.js",
+      "stories": {
+        "app-components-display-paginated-list--playground": {
+          "id": "app-components-display-paginated-list--playground",
+          "name": "Playground"
+        },
+        "app-components-display-paginated-list--paging": {
+          "id": "app-components-display-paginated-list--paging",
+          "name": "Paging",
+          "description": "Go to page 2 via the pagination: `pageChange` fires and the next five tickets render."
+        },
+        "app-components-display-paginated-list--load-more": {
+          "id": "app-components-display-paginated-list--load-more",
+          "name": "Load More",
+          "description": "`paging: false` — \"Load more\" appends the next page under the current rows."
+        },
+        "app-components-display-paginated-list--sorting": {
+          "id": "app-components-display-paginated-list--sorting",
+          "name": "Sorting",
+          "description": "Click a header to sort; click again to reverse (`-subject`)."
+        },
+        "app-components-display-paginated-list--selection": {
+          "id": "app-components-display-paginated-list--selection",
+          "name": "Selection",
+          "description": "Selecting rows emits `selection-change`; `maxAllowedSelection: 2` drops the oldest pick."
+        },
+        "app-components-display-paginated-list--from-mock-api": {
+          "id": "app-components-display-paginated-list--from-mock-api",
+          "name": "From Mock Api",
+          "description": "Fetching through the product API client — answered by `parameters.mockApi`."
+        },
+        "app-components-display-paginated-list--loading": {
+          "id": "app-components-display-paginated-list--loading",
+          "name": "Loading"
+        },
+        "app-components-display-paginated-list--empty": {
+          "id": "app-components-display-paginated-list--empty",
+          "name": "Empty"
+        },
+        "app-components-display-paginated-list--error-state": {
+          "id": "app-components-display-paginated-list--error-state",
+          "name": "Error State"
+        },
+        "app-components-display-paginated-list--all-variants": {
+          "id": "app-components-display-paginated-list--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

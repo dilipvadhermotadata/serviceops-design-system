@@ -1,0 +1,47 @@
+{
+  "components": {
+    "app-components-feedback-loading-content-loader": {
+      "id": "app-components-feedback-loading-content-loader",
+      "name": "FlotoContentLoader",
+      "path": "./stories/product/feedback/ContentLoader.stories.js",
+      "stories": {
+        "app-components-feedback-loading-content-loader--playground": {
+          "id": "app-components-feedback-loading-content-loader--playground",
+          "name": "Playground"
+        },
+        "app-components-feedback-loading-content-loader--loaded": {
+          "id": "app-components-feedback-loading-content-loader--loaded",
+          "name": "Loaded"
+        },
+        "app-components-feedback-loading-content-loader--table-skeleton": {
+          "id": "app-components-feedback-loading-content-loader--table-skeleton",
+          "name": "Table skeleton"
+        },
+        "app-components-feedback-loading-content-loader--form-skeleton": {
+          "id": "app-components-feedback-loading-content-loader--form-skeleton",
+          "name": "Form skeleton"
+        },
+        "app-components-feedback-loading-content-loader--default-skeleton": {
+          "id": "app-components-feedback-loading-content-loader--default-skeleton",
+          "name": "Default skeleton"
+        },
+        "app-components-feedback-loading-content-loader--custom-waiting-slot": {
+          "id": "app-components-feedback-loading-content-loader--custom-waiting-slot",
+          "name": "Custom #waiting slot",
+          "description": "`#waiting` slot replaces the skeleton with your own placeholder."
+        },
+        "app-components-feedback-loading-content-loader--toggle-loading": {
+          "id": "app-components-feedback-loading-content-loader--toggle-loading",
+          "name": "Toggle loading",
+          "description": "Simulates a fetch: skeleton first, content when the button is clicked."
+        },
+        "app-components-feedback-loading-content-loader--all-variants": {
+          "id": "app-components-feedback-loading-content-loader--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

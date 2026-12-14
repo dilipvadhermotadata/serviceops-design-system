@@ -1,0 +1,14 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-spin": {
+      "id": "app-components-not-defined-in-the-product-spin",
+      "name": "Spin",
+      "path": "./stories/product/not-defined/MSpin.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/product/not-defined/MSpin.stories.js: (24:0)\n> 24 | export default { ...nd.meta, title: 'App Components/Not Defined in the Product/Spin' }\n     | ^\n\n./stories/product/not-defined/MSpin.stories.js:\n/**\n * <MSpin>: used in the product but NOT DEFINED anywhere, so it renders nothing.\n * A loading spinner was meant here (the UI library has no Spin). FlotoContentLoader is the product loader.\n * Page built by ./_not-defined.js. Matched in the catalogue by its tag name: MSpin\n */\nimport { h, resolveComponent } from 'vue'\nimport DsSpinner from '../../_proposed/DsSpinner.vue'\nimport { notDefinedStories } from './_not-defined'\n\nconst nd = notDefinedStories({\n  tag: 'MSpin',\n  title: 'App Components/Not Defined in the Product/Spin',\n  intent: \"A loading spinner was meant here (the UI library has no Spin). FlotoContentLoader is the product loader.\",\n  snippet: \"<MSpin size=\\\"large\\\" />\",\n  where: \"components/restricted-topics/predefined-pii-tab.vue:15\",\n  args: { size: 'large' },\n  argTypes: { size: { control: 'inline-radio', options: [undefined, 'large'], description: 'As written in the product.' } },\n  \n  closest: { name: 'FlotoContentLoader', render: () => h(resolveComponent('FlotoContentLoader'), { loading: true, height: 120 }) },\n  suggested: (a) => h(DsSpinner, { size: a.size === 'large' ? 'lg' : 'md', showLabel: true }),\n  \n})\n\nexport default { ...nd.meta, title: 'App Components/Not Defined in the Product/Spin' }\nexport const Playground = nd.Playground\nexport const InTheProduct = nd.InTheProduct\nexport const AllVariants = nd.AllVariants\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-overlays-tooltip": {
+      "id": "suggested-design-system-overlays-tooltip",
+      "name": "Tooltip",
+      "path": "./stories/suggested/Tooltip.stories.js",
+      "stories": {
+        "suggested-design-system-overlays-tooltip--spec": {
+          "id": "suggested-design-system-overlays-tooltip--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

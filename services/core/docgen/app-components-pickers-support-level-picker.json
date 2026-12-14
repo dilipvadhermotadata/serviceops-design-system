@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-support-level-picker": {
+      "id": "app-components-pickers-support-level-picker",
+      "name": "FlotoSupportLevelPicker",
+      "path": "./stories/product/pickers/SupportLevelPicker.stories.js",
+      "description": "Picks a support tier (Tier 0–4) from a fixed list. No API call.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/SupportLevelPicker.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/pickers/SupportLevelPicker.stories.js:\nimport FlotoSupportLevelPicker from '@components/data-picker/_base-support-level-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks a support tier (Tier 0–4) from a fixed list. No API call.\n */\nconst meta = {\n  title: 'App Components/Pickers/Support Level Picker',\n  component: FlotoSupportLevelPicker,\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\n    placeholder: { control: 'text' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: { asInput: true },\n  render: renderPicker(FlotoSupportLevelPicker),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 'tier2' } }\nexport const Multiple = { args: { multiple: true, modelValue: ['tier1', 'tier3'] } }\nexport const Disabled = { args: { disabled: true, modelValue: 'tier2' } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('Tier 4') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoSupportLevelPicker')\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-spin": {
+      "id": "app-components-not-defined-in-the-product-spin",
+      "name": "Spin",
+      "path": "./stories/product/not-defined/MSpin.stories.js",
+      "stories": {
+        "app-components-not-defined-in-the-product-spin--playground": {
+          "id": "app-components-not-defined-in-the-product-spin--playground",
+          "name": "Playground"
+        },
+        "app-components-not-defined-in-the-product-spin--in-the-product": {
+          "id": "app-components-not-defined-in-the-product-spin--in-the-product",
+          "name": "In The Product"
+        },
+        "app-components-not-defined-in-the-product-spin--all-variants": {
+          "id": "app-components-not-defined-in-the-product-spin--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,16 @@
+{
+  "components": {
+    "design-system-audit-all-components": {
+      "id": "design-system-audit-all-components",
+      "name": "Allcomponents",
+      "path": "./stories/audit/AllComponents.stories.js",
+      "stories": {
+        "design-system-audit-all-components--catalogue": {
+          "id": "design-system-audit-all-components--catalogue",
+          "name": "All components"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

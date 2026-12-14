@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-overlays-drawer": {
+      "id": "suggested-design-system-overlays-drawer",
+      "name": "Drawer",
+      "path": "./stories/suggested/Drawer.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/Drawer.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/Drawer.stories.js:\nimport spec from '../_proposed/specs/Drawer'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Overlays/Drawer',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

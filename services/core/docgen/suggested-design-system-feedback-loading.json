@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-feedback-loading": {
+      "id": "suggested-design-system-feedback-loading",
+      "name": "Loading",
+      "path": "./stories/suggested/Loading.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/Loading.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/Loading.stories.js:\nimport spec from '../_proposed/specs/Loading'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Feedback/Loading',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

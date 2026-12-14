@@ -1,0 +1,42 @@
+{
+  "components": {
+    "app-components-pickers-department-picker": {
+      "id": "app-components-pickers-department-picker",
+      "name": "FlotoDepartmentPicker",
+      "path": "./stories/product/pickers/DepartmentPicker.stories.js",
+      "stories": {
+        "app-components-pickers-department-picker--default": {
+          "id": "app-components-pickers-department-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-department-picker--preselected": {
+          "id": "app-components-pickers-department-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-department-picker--multiple": {
+          "id": "app-components-pickers-department-picker--multiple",
+          "name": "Multiple"
+        },
+        "app-components-pickers-department-picker--disabled": {
+          "id": "app-components-pickers-department-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-department-picker--with-full-path": {
+          "id": "app-components-pickers-department-picker--with-full-path",
+          "name": "With Full Path"
+        },
+        "app-components-pickers-department-picker--open-and-see-options": {
+          "id": "app-components-pickers-department-picker--open-and-see-options",
+          "name": "Open And See Options",
+          "description": "Opens the tree and checks the mocked nodes are listed."
+        },
+        "app-components-pickers-department-picker--all-variants": {
+          "id": "app-components-pickers-department-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

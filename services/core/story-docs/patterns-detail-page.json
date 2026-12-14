@@ -1,0 +1,16 @@
+{
+  "components": {
+    "patterns-detail-page": {
+      "id": "patterns-detail-page",
+      "name": "FlotoFormItemReadOnly",
+      "path": "./stories/patterns/DetailPage.stories.js",
+      "stories": {
+        "patterns-detail-page--ticket-detail": {
+          "id": "patterns-detail-page--ticket-detail",
+          "name": "Ticket detail"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

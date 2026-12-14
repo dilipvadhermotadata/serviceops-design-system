@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-forms-radio-segmentedcontrol": {
+      "id": "suggested-design-system-forms-radio-segmentedcontrol",
+      "name": "Radio&SegmentedControl",
+      "path": "./stories/suggested/Radio.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/Radio.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/Radio.stories.js:\nimport spec from '../_proposed/specs/Radio'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Forms/Radio & SegmentedControl',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "components": {
+    "components-popover": {
+      "id": "components-popover",
+      "name": "MPopover",
+      "path": "./stories/components/data-display/Popover.stories.js",
+      "stories": {
+        "components-popover--playground": {
+          "id": "components-popover--playground",
+          "name": "Playground"
+        },
+        "components-popover--hover-trigger": {
+          "id": "components-popover--hover-trigger",
+          "name": "Hover Trigger"
+        },
+        "components-popover--placements": {
+          "id": "components-popover--placements",
+          "name": "Placements"
+        },
+        "components-popover--user-card": {
+          "id": "components-popover--user-card",
+          "name": "User Card",
+          "description": "Product pattern: user contact card that can close itself via the `hide` slot prop."
+        },
+        "components-popover--click-to-open": {
+          "id": "components-popover--click-to-open",
+          "name": "Click To Open",
+          "description": "Interaction: click opens the popover in document.body; the slot `hide()` closes it."
+        },
+        "components-popover--all-variants": {
+          "id": "components-popover--all-variants",
+          "name": "All Variants",
+          "description": "Every placement (opened) and trigger, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

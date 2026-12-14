@@ -1,0 +1,30 @@
+{
+  "components": {
+    "app-components-layout-expandable-view": {
+      "id": "app-components-layout-expandable-view",
+      "name": "FlotoExpandableView",
+      "path": "./stories/product/layout/ExpandableView.stories.js",
+      "stories": {
+        "app-components-layout-expandable-view--playground": {
+          "id": "app-components-layout-expandable-view--playground",
+          "name": "Playground"
+        },
+        "app-components-layout-expandable-view--expanded": {
+          "id": "app-components-layout-expandable-view--expanded",
+          "name": "Expanded"
+        },
+        "app-components-layout-expandable-view--toggle-interaction": {
+          "id": "app-components-layout-expandable-view--toggle-interaction",
+          "name": "Toggle interaction",
+          "description": "Click the header to open, again to close; `change` reports each state."
+        },
+        "app-components-layout-expandable-view--all-variants": {
+          "id": "app-components-layout-expandable-view--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

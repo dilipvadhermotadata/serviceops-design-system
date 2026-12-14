@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-project-type-picker": {
+      "id": "app-components-pickers-project-type-picker",
+      "name": "FlotoProjectTypePicker",
+      "path": "./stories/product/pickers/ProjectTypePicker.stories.js",
+      "description": "Picks a project type. Options come from the project-type store (`POST /project/projecttype/search/byqual`).",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/ProjectTypePicker.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/pickers/ProjectTypePicker.stories.js:\nimport FlotoProjectTypePicker from '@components/data-picker/_base-project-type-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks a project type. Options come from the project-type store (`POST /project/projecttype/search/byqual`).\n */\nconst meta = {\n  title: 'App Components/Pickers/Project Type Picker',\n  component: FlotoProjectTypePicker,\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\n    placeholder: { control: 'text' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: { asInput: true },\n  render: renderPicker(FlotoProjectTypePicker),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 3 } }\nexport const Multiple = { args: { multiple: true, modelValue: [1, 2] } }\nexport const Disabled = { args: { disabled: true, modelValue: 3 } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('Office Move') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoProjectTypePicker')\n"
+      }
+    }
+  }
+}

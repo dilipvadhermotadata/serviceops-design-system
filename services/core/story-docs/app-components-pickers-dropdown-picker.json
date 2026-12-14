@@ -1,0 +1,84 @@
+{
+  "components": {
+    "app-components-pickers-dropdown-picker": {
+      "id": "app-components-pickers-dropdown-picker",
+      "name": "FlotoDropdownPicker",
+      "path": "./stories/product/pickers/DropdownPicker.stories.js",
+      "stories": {
+        "app-components-pickers-dropdown-picker--playground": {
+          "id": "app-components-pickers-dropdown-picker--playground",
+          "name": "Playground"
+        },
+        "app-components-pickers-dropdown-picker--default": {
+          "id": "app-components-pickers-dropdown-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-dropdown-picker--preselected": {
+          "id": "app-components-pickers-dropdown-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-dropdown-picker--multiple": {
+          "id": "app-components-pickers-dropdown-picker--multiple",
+          "name": "Multiple"
+        },
+        "app-components-pickers-dropdown-picker--multiple-with-checkboxes": {
+          "id": "app-components-pickers-dropdown-picker--multiple-with-checkboxes",
+          "name": "Multiple With Checkboxes"
+        },
+        "app-components-pickers-dropdown-picker--searchable": {
+          "id": "app-components-pickers-dropdown-picker--searchable",
+          "name": "Searchable"
+        },
+        "app-components-pickers-dropdown-picker--disabled": {
+          "id": "app-components-pickers-dropdown-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-dropdown-picker--pill-trigger": {
+          "id": "app-components-pickers-dropdown-picker--pill-trigger",
+          "name": "Pill trigger (not as input)"
+        },
+        "app-components-pickers-dropdown-picker--long-content": {
+          "id": "app-components-pickers-dropdown-picker--long-content",
+          "name": "Long Content"
+        },
+        "app-components-pickers-dropdown-picker--large-list": {
+          "id": "app-components-pickers-dropdown-picker--large-list",
+          "name": "Large List"
+        },
+        "app-components-pickers-dropdown-picker--empty": {
+          "id": "app-components-pickers-dropdown-picker--empty",
+          "name": "Empty",
+          "description": "No options: the list shows the shared empty state."
+        },
+        "app-components-pickers-dropdown-picker--server-search": {
+          "id": "app-components-pickers-dropdown-picker--server-search",
+          "name": "Server Search",
+          "description": "Server-side search via `searchFn` (here a fake 400 ms lookup)."
+        },
+        "app-components-pickers-dropdown-picker--custom-trigger": {
+          "id": "app-components-pickers-dropdown-picker--custom-trigger",
+          "name": "Custom Trigger",
+          "description": "Any element can be the trigger: the slot receives `toggle` and `currentItem`."
+        },
+        "app-components-pickers-dropdown-picker--open-and-select": {
+          "id": "app-components-pickers-dropdown-picker--open-and-select",
+          "name": "Open And Select"
+        },
+        "app-components-pickers-dropdown-picker--search-filters": {
+          "id": "app-components-pickers-dropdown-picker--search-filters",
+          "name": "Search Filters"
+        },
+        "app-components-pickers-dropdown-picker--keyboard-select": {
+          "id": "app-components-pickers-dropdown-picker--keyboard-select",
+          "name": "Keyboard (↓ ↓ Enter)"
+        },
+        "app-components-pickers-dropdown-picker--all-variants": {
+          "id": "app-components-pickers-dropdown-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

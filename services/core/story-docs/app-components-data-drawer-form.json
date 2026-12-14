@@ -1,0 +1,39 @@
+{
+  "components": {
+    "app-components-data-drawer-form": {
+      "id": "app-components-data-drawer-form",
+      "name": "FlotoDrawerForm",
+      "path": "./stories/product/data/DrawerForm.stories.js",
+      "stories": {
+        "app-components-data-drawer-form--playground": {
+          "id": "app-components-data-drawer-form--playground",
+          "name": "Playground"
+        },
+        "app-components-data-drawer-form--open-by-prop": {
+          "id": "app-components-data-drawer-form--open-by-prop",
+          "name": "Open By Prop",
+          "description": "Opened through the `open` prop instead of the trigger."
+        },
+        "app-components-data-drawer-form--wide": {
+          "id": "app-components-data-drawer-form--wide",
+          "name": "Wide"
+        },
+        "app-components-data-drawer-form--validate-and-submit": {
+          "id": "app-components-data-drawer-form--validate-and-submit",
+          "name": "Validate And Submit",
+          "description": "Empty submit is blocked by validation; a valid form emits `submit`."
+        },
+        "app-components-data-drawer-form--cancel-closes": {
+          "id": "app-components-data-drawer-form--cancel-closes",
+          "name": "Cancel Closes"
+        },
+        "app-components-data-drawer-form--all-variants": {
+          "id": "app-components-data-drawer-form--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

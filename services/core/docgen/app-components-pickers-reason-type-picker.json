@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-reason-type-picker": {
+      "id": "app-components-pickers-reason-type-picker",
+      "name": "FlotoReasonTypePicker",
+      "path": "./stories/product/pickers/ReasonTypePicker.stories.js",
+      "description": "Picks the reason for a change. Options come from the reason-type store (`POST /change/reasontype/search/byqual`).",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/ReasonTypePicker.stories.js: (9:0)\n> 9 | const meta = {\n    | ^\n\n./stories/product/pickers/ReasonTypePicker.stories.js:\nimport FlotoReasonTypePicker from '@components/data-picker/_base-reason-type-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks the reason for a change. Options come from the reason-type store (`POST /change/reasontype/search/byqual`).\n */\nconst meta = {\n  title: 'App Components/Pickers/Reason Type Picker',\n  component: FlotoReasonTypePicker,\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\n    placeholder: { control: 'text' },\n    searchable: { control: 'boolean' },\n    validateArchivedValue: { control: 'boolean' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: { asInput: true },\n  render: renderPicker(FlotoReasonTypePicker),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 3 } }\nexport const Multiple = { args: { multiple: true, modelValue: [1, 2] } }\nexport const Disabled = { args: { disabled: true, modelValue: 3 } }\n\n/** Opens the picker and checks the mocked options are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('Security Patch') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoReasonTypePicker')\n"
+      }
+    }
+  }
+}

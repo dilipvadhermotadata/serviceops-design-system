@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-actions-button": {
+      "id": "suggested-design-system-actions-button",
+      "name": "Button",
+      "path": "./stories/suggested/Button.stories.js",
+      "stories": {
+        "suggested-design-system-actions-button--spec": {
+          "id": "suggested-design-system-actions-button--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

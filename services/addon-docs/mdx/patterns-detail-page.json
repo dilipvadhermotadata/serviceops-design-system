@@ -1,0 +1,18 @@
+{
+  "components": {
+    "patterns-detail-page": {
+      "id": "patterns-detail-page",
+      "name": "patterns-detail-page",
+      "docs": {
+        "patterns-detail-page--docs": {
+          "id": "patterns-detail-page--docs",
+          "name": "Docs",
+          "path": "./stories/patterns/DetailPage.mdx",
+          "title": "Patterns/Detail Page",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks'\nimport { DocTable } from '../_docs/DocTable'\nimport * as DetailStories from './DetailPage.stories'\n\n<Meta of={DetailStories} />\n\n# Detail Page\n\nThe record view for a ticket (incident, service request, problem, change). It answers three questions at a\nglance: **what is it** (header), **what happened** (description, conversation, activity) and **where does it\nstand** (properties panel).\n\n<Canvas of={DetailStories.TicketDetail} sourceState=\"none\" />\n\n## Anatomy\n\n<DocTable rows={[\n  ['Region', 'Component', 'Notes'],\n  ['Header', '`FlotoPageHeader` (`back-link`, `use-divider`)', 'Ticket ID in the `#resource-name` slot as a tinted pill; title truncates with a tooltip. Meta row (requester, created, SLA chip) in the default slot.'],\n  ['Actions', '`#after-title` slot', 'One primary action for the current stage (*Resolve*, *Approve*), secondary as `variant=\"default\"`, the rest in the overflow menu.'],\n  ['Description', 'plain text / rich text + attachments', '`text-detail` colour, `--text-body` size, 1.6 line height.'],\n  ['Conversation', '`MComment` list in an `MTab`', 'Public replies on `--conversation-bubble-public-bg`, internal notes on `--conversation-bubble-internal-bg` with an \"Internal note\" badge.'],\n  ['Activity', '`MTimeline mode=\"left\"` + `MTimelineItem :color`', 'Newest last; colour by event type (green created, blue change, orange escalation, gray system).'],\n  ['Properties', '`FlotoFormItemReadOnly` in an `MCol :size=\"3\"` panel', 'Label above value; status/priority with a `FlotoDot` in the configured colour. In the product the panel swaps fields to inline editors on click.'],\n]} />\n\n```vue\n<MCol :size=\"3\" class=\"px-4\" style=\"border-inline-start:1px solid var(--border-color)\">\n  <FlotoFormItemReadOnly label=\"Priority\">\n    <span class=\"flex items-center gap-2\"><FlotoDot :bg=\"priority.color\" />{{ priority.name }}</span>\n  </FlotoFormItemReadOnly>\n</MCol>\n```\n\n## Guidelines\n\n- **Colour from configuration.** Status and priority colours come from the admin-configured `colourCode`\n  of each lookup — render them with `FlotoDot`, never hard-code.\n- **Read-only first.** Show values as text; switch one field to an editor when clicked. Don't render a whole\n  form on the detail page.\n- **Order properties** by importance: status, priority, urgency/impact, assignment, then organisation fields\n  and dates.\n- **Long values** (categories with a path, long names) truncate with `text-ellipsis`; the full value is in the\n  tooltip.\n- **Loading** the page: `FlotoContentLoader skeleton=\"detail-v2\"` mirrors this layout.\n- **RTL:** the side panel uses `border-inline-start`, so it flips correctly — check with the Direction toolbar.\n",
+          "summary": "# Detail Page The record view for a ticket (incident, service request, problem, change). I..."
+        }
+      }
+    }
+  }
+}

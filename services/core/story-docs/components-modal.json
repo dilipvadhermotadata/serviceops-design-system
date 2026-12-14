@@ -1,0 +1,73 @@
+{
+  "components": {
+    "components-modal": {
+      "id": "components-modal",
+      "name": "MModal",
+      "path": "./stories/components/feedback/Modal.stories.js",
+      "stories": {
+        "components-modal--playground": {
+          "id": "components-modal--playground",
+          "name": "Playground"
+        },
+        "components-modal--opened": {
+          "id": "components-modal--opened",
+          "name": "Opened",
+          "description": "Open via the button: dialog with title, body and Ant's default Cancel / OK footer."
+        },
+        "components-modal--trigger-slot": {
+          "id": "components-modal--trigger-slot",
+          "name": "Trigger Slot",
+          "description": "Uncontrolled: the `#trigger` slot receives `open` and the modal manages its own state."
+        },
+        "components-modal--size-small": {
+          "id": "components-modal--size-small",
+          "name": "Size Small"
+        },
+        "components-modal--size-large": {
+          "id": "components-modal--size-large",
+          "name": "Size Large"
+        },
+        "components-modal--size-extra-large": {
+          "id": "components-modal--size-extra-large",
+          "name": "Size Extra Large"
+        },
+        "components-modal--custom-footer": {
+          "id": "components-modal--custom-footer",
+          "name": "Custom Footer",
+          "description": "Custom footer through the `#footer` slot (`{ cancel, success }`)."
+        },
+        "components-modal--no-footer": {
+          "id": "components-modal--no-footer",
+          "name": "No Footer",
+          "description": "No footer at all: pass an empty `#footer` slot."
+        },
+        "components-modal--confirm-loading": {
+          "id": "components-modal--confirm-loading",
+          "name": "Confirm Loading",
+          "description": "Saving: `preventAutoCloseOnConfirm` keeps the dialog open and `confirmLoading`\nspins the OK button until the (fake) save finishes."
+        },
+        "components-modal--not-closable": {
+          "id": "components-modal--not-closable",
+          "name": "Not Closable",
+          "description": "Without `closable` there is no ×; only the footer buttons close it."
+        },
+        "components-modal--open-and-close": {
+          "id": "components-modal--open-and-close",
+          "name": "Open And Close",
+          "description": "Open → Cancel: `cancel` fires and the dialog goes away."
+        },
+        "components-modal--close-with-x": {
+          "id": "components-modal--close-with-x",
+          "name": "Close With X",
+          "description": "Open → × close icon."
+        },
+        "components-modal--all-variants": {
+          "id": "components-modal--all-variants",
+          "name": "All Variants",
+          "description": "Options and widths, with product usage. Click Open to see each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,38 @@
+{
+  "components": {
+    "app-components-pickers-requester-email": {
+      "id": "app-components-pickers-requester-email",
+      "name": "FlotoRequesterEmail",
+      "path": "./stories/product/pickers/RequesterEmail.stories.js",
+      "stories": {
+        "app-components-pickers-requester-email--default": {
+          "id": "app-components-pickers-requester-email--default",
+          "name": "Default"
+        },
+        "app-components-pickers-requester-email--preselected": {
+          "id": "app-components-pickers-requester-email--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-requester-email--email-mode": {
+          "id": "app-components-pickers-requester-email--email-mode",
+          "name": "Email Mode"
+        },
+        "app-components-pickers-requester-email--disabled": {
+          "id": "app-components-pickers-requester-email--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-requester-email--search-and-see": {
+          "id": "app-components-pickers-requester-email--search-and-see",
+          "name": "Search And See",
+          "description": "Typing two or more characters searches requesters and lists matches."
+        },
+        "app-components-pickers-requester-email--all-variants": {
+          "id": "app-components-pickers-requester-email--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,24 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-file-uploader": {
+      "id": "app-components-not-defined-in-the-product-file-uploader",
+      "name": "FileUploader",
+      "path": "./stories/product/not-defined/FlotoFileUploader.stories.js",
+      "stories": {
+        "app-components-not-defined-in-the-product-file-uploader--playground": {
+          "id": "app-components-not-defined-in-the-product-file-uploader--playground",
+          "name": "Playground"
+        },
+        "app-components-not-defined-in-the-product-file-uploader--in-the-product": {
+          "id": "app-components-not-defined-in-the-product-file-uploader--in-the-product",
+          "name": "In The Product"
+        },
+        "app-components-not-defined-in-the-product-file-uploader--all-variants": {
+          "id": "app-components-not-defined-in-the-product-file-uploader--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

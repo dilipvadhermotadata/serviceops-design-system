@@ -1,0 +1,42 @@
+{
+  "components": {
+    "app-components-pickers-date-picker": {
+      "id": "app-components-pickers-date-picker",
+      "name": "FlotoDatePicker",
+      "path": "./stories/product/pickers/DatePicker.stories.js",
+      "stories": {
+        "app-components-pickers-date-picker--default": {
+          "id": "app-components-pickers-date-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-date-picker--preselected": {
+          "id": "app-components-pickers-date-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-date-picker--date-only": {
+          "id": "app-components-pickers-date-picker--date-only",
+          "name": "Date Only"
+        },
+        "app-components-pickers-date-picker--disabled": {
+          "id": "app-components-pickers-date-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-date-picker--min-max-range": {
+          "id": "app-components-pickers-date-picker--min-max-range",
+          "name": "Bounded range (next 7 days)"
+        },
+        "app-components-pickers-date-picker--open-calendar": {
+          "id": "app-components-pickers-date-picker--open-calendar",
+          "name": "Open Calendar",
+          "description": "Clicking the field opens the calendar popup (rendered in document.body)."
+        },
+        "app-components-pickers-date-picker--all-variants": {
+          "id": "app-components-pickers-date-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

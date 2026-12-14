@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";function t(e){return i.test(String(e??``).trim())}function n(e){let n=String(e??``).trim();return n&&(t(n)?n:`https://${n}`)}function r(e){let t=n(e);return a.test(t)?t:``}var i,a,o=e((()=>{i=/^[a-zA-Z][a-zA-Z0-9+.-]*:(?!\d)/,a=/^https?:\/\//i}));export{n,r,o as t};

@@ -1,0 +1,24 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-switch": {
+      "id": "app-components-not-defined-in-the-product-switch",
+      "name": "Switch",
+      "path": "./stories/product/not-defined/FlotoSwitch.stories.js",
+      "stories": {
+        "app-components-not-defined-in-the-product-switch--playground": {
+          "id": "app-components-not-defined-in-the-product-switch--playground",
+          "name": "Playground"
+        },
+        "app-components-not-defined-in-the-product-switch--in-the-product": {
+          "id": "app-components-not-defined-in-the-product-switch--in-the-product",
+          "name": "In The Product"
+        },
+        "app-components-not-defined-in-the-product-switch--all-variants": {
+          "id": "app-components-not-defined-in-the-product-switch--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

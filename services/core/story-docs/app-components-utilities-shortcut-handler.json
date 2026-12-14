@@ -1,0 +1,31 @@
+{
+  "components": {
+    "app-components-utilities-shortcut-handler": {
+      "id": "app-components-utilities-shortcut-handler",
+      "name": "FlotoShortcutHandler",
+      "path": "./stories/product/utilities/ShortcutHandler.stories.js",
+      "stories": {
+        "app-components-utilities-shortcut-handler--key-press-emits-command": {
+          "id": "app-components-utilities-shortcut-handler--key-press-emits-command",
+          "name": "Key Press Emits Command",
+          "description": "A bound key press becomes an emitter command."
+        },
+        "app-components-utilities-shortcut-handler--shortcuts-popover": {
+          "id": "app-components-utilities-shortcut-handler--shortcuts-popover",
+          "name": "Shortcuts Popover",
+          "description": "The help popover lists the shortcuts this user actually has."
+        },
+        "app-components-utilities-shortcut-handler--support-portal": {
+          "id": "app-components-utilities-shortcut-handler--support-portal",
+          "name": "Support Portal"
+        },
+        "app-components-utilities-shortcut-handler--all-variants": {
+          "id": "app-components-utilities-shortcut-handler--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

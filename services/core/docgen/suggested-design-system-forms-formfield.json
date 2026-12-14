@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-forms-formfield": {
+      "id": "suggested-design-system-forms-formfield",
+      "name": "FormField",
+      "path": "./stories/suggested/FormField.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/FormField.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/FormField.stories.js:\nimport spec from '../_proposed/specs/FormField'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Forms/FormField',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

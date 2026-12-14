@@ -1,0 +1,14 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-anchor-links": {
+      "id": "app-components-not-defined-in-the-product-anchor-links",
+      "name": "AnchorLinks",
+      "path": "./stories/product/not-defined/FlotoAnchorLinks.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/product/not-defined/FlotoAnchorLinks.stories.js: (24:0)\n> 24 | export default { ...nd.meta, title: 'App Components/Not Defined in the Product/Anchor Links' }\n     | ^\n\n./stories/product/not-defined/FlotoAnchorLinks.stories.js:\n/**\n * <FlotoAnchorLinks>: used in the product but NOT DEFINED anywhere, so it renders nothing.\n * A typo for FlotoAnchorLink (362 uses): the rule name in the Discovery preference rule list should be a clickable link that opens the rule, but today nothing is shown.\n * Page built by ./_not-defined.js. Matched in the catalogue by its tag name: FlotoAnchorLinks\n */\nimport { h, resolveComponent } from 'vue'\nimport DsButton from '../../_proposed/DsButton.vue'\nimport { notDefinedStories } from './_not-defined'\n\nconst nd = notDefinedStories({\n  tag: 'FlotoAnchorLinks',\n  title: 'App Components/Not Defined in the Product/Anchor Links',\n  intent: \"A typo for FlotoAnchorLink (362 uses): the rule name in the Discovery preference rule list should be a clickable link that opens the rule, but today nothing is shown.\",\n  snippet: \"<FlotoAnchorLinks @click=\\\"edit\\\">\\n  {{ item.name }}\\n</FlotoAnchorLinks>\",\n  where: \"modules/asset-management/components/discovery-preference-rule/discovery-preference-rule-container.vue:57\",\n  args: { label: 'Laptops in Pune office' },\n  argTypes: { label: { control: 'text', description: 'Slot text (item.name in the product).' } },\n  attrs: (a) => ({}),\n  closest: { name: 'FlotoAnchorLink', render: (a) => h(resolveComponent('FlotoAnchorLink'), null, { default: () => a.label }) },\n  suggested: (a) => h(DsButton, { variant: 'link' }, () => a.label),\n  \n})\n\nexport default { ...nd.meta, title: 'App Components/Not Defined in the Product/Anchor Links' }\nexport const Playground = nd.Playground\nexport const InTheProduct = nd.InTheProduct\nexport const AllVariants = nd.AllVariants\n"
+      }
+    }
+  }
+}

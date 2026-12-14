@@ -1,0 +1,54 @@
+{
+  "components": {
+    "components-alert": {
+      "id": "components-alert",
+      "name": "MAlert",
+      "path": "./stories/components/feedback/Alert.stories.js",
+      "stories": {
+        "components-alert--playground": {
+          "id": "components-alert--playground",
+          "name": "Playground"
+        },
+        "components-alert--types": {
+          "id": "components-alert--types",
+          "name": "Types",
+          "description": "The four types where the product really shows them: the SSL certificate \"Apply Status\" dialog (520 px)."
+        },
+        "components-alert--banner": {
+          "id": "components-alert--banner",
+          "name": "Banner",
+          "description": "Full-width banners as the product shows them: above a list, on the dashboard, in a change."
+        },
+        "components-alert--without-icon": {
+          "id": "components-alert--without-icon",
+          "name": "Without Icon",
+          "description": "Without the icon (showIcon off), as the product does on the bulk-operation errors above lists (35 places).\nCODE: today the text touches the left edge (the product banner has no left padding without its icon).\nCODE SUGGESTED: a 16 px inset left and right, in line with the list cells below; keep this for banners directly above a list."
+        },
+        "components-alert--custom-icon": {
+          "id": "components-alert--custom-icon",
+          "name": "Custom Icon"
+        },
+        "components-alert--long-content": {
+          "id": "components-alert--long-content",
+          "name": "Long Content"
+        },
+        "components-alert--closable": {
+          "id": "components-alert--closable",
+          "name": "Closable",
+          "description": "Clicking × removes the alert and fires `close`."
+        },
+        "components-alert--rules": {
+          "id": "components-alert--rules",
+          "name": "Rules",
+          "description": "Last on the page: which variant for which use case (CODE SUGGESTED; DEV SUGGESTED has its own page)."
+        },
+        "components-alert--all-variants": {
+          "id": "components-alert--all-variants",
+          "name": "All Variants",
+          "description": "Every type and option, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,52 @@
+{
+  "components": {
+    "components-rate": {
+      "id": "components-rate",
+      "name": "MRate",
+      "path": "./stories/components/data-entry/Rate.stories.js",
+      "stories": {
+        "components-rate--playground": {
+          "id": "components-rate--playground",
+          "name": "Playground"
+        },
+        "components-rate--half-stars": {
+          "id": "components-rate--half-stars",
+          "name": "Half Stars",
+          "description": "MRate options. Not used anywhere in the product."
+        },
+        "components-rate--whole-stars": {
+          "id": "components-rate--whole-stars",
+          "name": "Whole Stars"
+        },
+        "components-rate--read-only": {
+          "id": "components-rate--read-only",
+          "name": "Read Only",
+          "description": "Read-only display of an average score (e.g. technician CSAT on a profile card)."
+        },
+        "components-rate--count": {
+          "id": "components-rate--count",
+          "name": "Count"
+        },
+        "components-rate--custom-character": {
+          "id": "components-rate--custom-character",
+          "name": "Custom Character"
+        },
+        "components-rate--csat-example": {
+          "id": "components-rate--csat-example",
+          "name": "CSAT Example",
+          "description": "CSAT survey card shown to the requester after a request is resolved."
+        },
+        "components-rate--rate-behaviour": {
+          "id": "components-rate--rate-behaviour",
+          "name": "Rate Behaviour",
+          "description": "Interaction test: clicking the 5th star sets 5; clicking it again clears (allowClear)."
+        },
+        "components-rate--all-variants": {
+          "id": "components-rate--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

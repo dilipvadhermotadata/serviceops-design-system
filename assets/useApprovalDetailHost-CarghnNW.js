@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{I as t,et as n,t as r}from"./vue.esm-bundler-DNBgFaE9.js";function i(){n(o,!0)}function a(){return t(o,!1)}var o,s=e((()=>{r(),o=Symbol(`approvalDetailHost`)}));export{i as n,a as r,s as t};

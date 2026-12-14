@@ -1,0 +1,69 @@
+{
+  "components": {
+    "components-input": {
+      "id": "components-input",
+      "name": "MInput",
+      "path": "./stories/components/data-entry/Input.stories.js",
+      "stories": {
+        "components-input--playground": {
+          "id": "components-input--playground",
+          "name": "Playground"
+        },
+        "components-input--sizes": {
+          "id": "components-input--sizes",
+          "name": "Sizes",
+          "description": "Every type, size and state of MInput, with how often the product uses each."
+        },
+        "components-input--prefix-and-suffix": {
+          "id": "components-input--prefix-and-suffix",
+          "name": "Prefix / Suffix"
+        },
+        "components-input--addons": {
+          "id": "components-input--addons",
+          "name": "Addons"
+        },
+        "components-input--states": {
+          "id": "components-input--states",
+          "name": "States"
+        },
+        "components-input--invalid": {
+          "id": "components-input--invalid",
+          "name": "Invalid",
+          "description": "Validation error: `status=\"error\"` colours the border; the message lives below the field."
+        },
+        "components-input--max-length-with-count": {
+          "id": "components-input--max-length-with-count",
+          "name": "Max Length With Count"
+        },
+        "components-input--password": {
+          "id": "components-input--password",
+          "name": "Password"
+        },
+        "components-input--textarea": {
+          "id": "components-input--textarea",
+          "name": "Textarea",
+          "description": "`type=\"textarea\"` renders ant `Input.TextArea` (rows / autoSize pass through)."
+        },
+        "components-input--long-content": {
+          "id": "components-input--long-content",
+          "name": "Long Content"
+        },
+        "components-input--typing-behaviour": {
+          "id": "components-input--typing-behaviour",
+          "name": "Typing Behaviour",
+          "description": "Interaction test: typing updates `v-model` and fires `change` per keystroke; Enter fires `enterKey`."
+        },
+        "components-input--clear-behaviour": {
+          "id": "components-input--clear-behaviour",
+          "name": "Clear Behaviour",
+          "description": "Interaction test: the clear icon empties the field."
+        },
+        "components-input--all-variants": {
+          "id": "components-input--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

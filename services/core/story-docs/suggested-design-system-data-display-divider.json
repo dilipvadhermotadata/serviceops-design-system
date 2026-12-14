@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-data-display-divider": {
+      "id": "suggested-design-system-data-display-divider",
+      "name": "Divider",
+      "path": "./stories/suggested/Divider.stories.js",
+      "stories": {
+        "suggested-design-system-data-display-divider--spec": {
+          "id": "suggested-design-system-data-display-divider--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

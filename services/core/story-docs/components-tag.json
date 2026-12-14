@@ -1,0 +1,57 @@
+{
+  "components": {
+    "components-tag": {
+      "id": "components-tag",
+      "name": "MTag",
+      "path": "./stories/components/data-display/Tag.stories.js",
+      "stories": {
+        "components-tag--playground": {
+          "id": "components-tag--playground",
+          "name": "Playground"
+        },
+        "components-tag--variants": {
+          "id": "components-tag--variants",
+          "name": "Variants"
+        },
+        "components-tag--preset-and-custom-colors": {
+          "id": "components-tag--preset-and-custom-colors",
+          "name": "Preset And Custom Colors"
+        },
+        "components-tag--status-tags": {
+          "id": "components-tag--status-tags",
+          "name": "Status Tags",
+          "description": "Ticket status chips as shown in request lists and details."
+        },
+        "components-tag--long-label": {
+          "id": "components-tag--long-label",
+          "name": "Long Label"
+        },
+        "components-tag--closable-behaviour": {
+          "id": "components-tag--closable-behaviour",
+          "name": "Closable Behaviour",
+          "description": "Interaction: closing a tag emits `close`; the parent list removes it."
+        },
+        "components-tag--confirm-before-close": {
+          "id": "components-tag--confirm-before-close",
+          "name": "Confirm Before Close",
+          "description": "Interaction: `confirmable` asks before emitting `close`."
+        },
+        "components-tag--checkable-tags": {
+          "id": "components-tag--checkable-tags",
+          "name": "Checkable Tags"
+        },
+        "components-tag--checkable-filter-behaviour": {
+          "id": "components-tag--checkable-filter-behaviour",
+          "name": "Checkable Filter Behaviour",
+          "description": "Interaction: toggling filter chips updates the selection."
+        },
+        "components-tag--all-variants": {
+          "id": "components-tag--all-variants",
+          "name": "All Variants",
+          "description": "Every variant, colour and option, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

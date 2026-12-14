@@ -1,0 +1,44 @@
+{
+  "components": {
+    "app-components-overlays-task-drawer": {
+      "id": "app-components-overlays-task-drawer",
+      "name": "FlotoTaskDrawer",
+      "path": "./stories/product/overlays/TaskDrawer.stories.js",
+      "stories": {
+        "app-components-overlays-task-drawer--playground": {
+          "id": "app-components-overlays-task-drawer--playground",
+          "name": "Playground"
+        },
+        "app-components-overlays-task-drawer--open-and-load": {
+          "id": "app-components-overlays-task-drawer--open-and-load",
+          "name": "Open And Load",
+          "description": "Click the trigger → task fetched from `/request/<id>/task/77` → drawer shows it."
+        },
+        "app-components-overlays-task-drawer--with-default-task": {
+          "id": "app-components-overlays-task-drawer--with-default-task",
+          "name": "With Default Task",
+          "description": "Pre-loaded row (My Tasks list): no task fetch, only the parent ticket lookup."
+        },
+        "app-components-overlays-task-drawer--read-only": {
+          "id": "app-components-overlays-task-drawer--read-only",
+          "name": "Read Only"
+        },
+        "app-components-overlays-task-drawer--without-comments-and-worklog": {
+          "id": "app-components-overlays-task-drawer--without-comments-and-worklog",
+          "name": "Without Comments And Worklog"
+        },
+        "app-components-overlays-task-drawer--tabs-and-close": {
+          "id": "app-components-overlays-task-drawer--tabs-and-close",
+          "name": "Tabs And Close",
+          "description": "Switch to the Work Log tab, then close with Cancel → `close`."
+        },
+        "app-components-overlays-task-drawer--all-variants": {
+          "id": "app-components-overlays-task-drawer--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

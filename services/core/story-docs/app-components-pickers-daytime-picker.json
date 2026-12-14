@@ -1,0 +1,38 @@
+{
+  "components": {
+    "app-components-pickers-daytime-picker": {
+      "id": "app-components-pickers-daytime-picker",
+      "name": "FlotoDaytimePicker",
+      "path": "./stories/product/pickers/DaytimePicker.stories.js",
+      "stories": {
+        "app-components-pickers-daytime-picker--default": {
+          "id": "app-components-pickers-daytime-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-daytime-picker--preselected": {
+          "id": "app-components-pickers-daytime-picker--preselected",
+          "name": "Preselected (8 hours)"
+        },
+        "app-components-pickers-daytime-picker--days-only": {
+          "id": "app-components-pickers-daytime-picker--days-only",
+          "name": "Days Only"
+        },
+        "app-components-pickers-daytime-picker--disabled": {
+          "id": "app-components-pickers-daytime-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-daytime-picker--open-units": {
+          "id": "app-components-pickers-daytime-picker--open-units",
+          "name": "Open Units",
+          "description": "The unit dropdown lists the available units."
+        },
+        "app-components-pickers-daytime-picker--all-variants": {
+          "id": "app-components-pickers-daytime-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

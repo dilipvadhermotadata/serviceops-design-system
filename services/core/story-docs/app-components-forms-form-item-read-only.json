@@ -1,0 +1,34 @@
+{
+  "components": {
+    "app-components-forms-form-item-read-only": {
+      "id": "app-components-forms-form-item-read-only",
+      "name": "FlotoFormItemReadOnly",
+      "path": "./stories/product/data-entry/FormItemReadOnly.stories.js",
+      "stories": {
+        "app-components-forms-form-item-read-only--playground": {
+          "id": "app-components-forms-form-item-read-only--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-form-item-read-only--detail-row": {
+          "id": "app-components-forms-form-item-read-only--detail-row",
+          "name": "Detail row",
+          "description": "Execution log header row, as in the advanced workflow module."
+        },
+        "app-components-forms-form-item-read-only--long-value": {
+          "id": "app-components-forms-form-item-read-only--long-value",
+          "name": "Long value"
+        },
+        "app-components-forms-form-item-read-only--custom-label": {
+          "id": "app-components-forms-form-item-read-only--custom-label",
+          "name": "Custom label slot"
+        },
+        "app-components-forms-form-item-read-only--all-variants": {
+          "id": "app-components-forms-form-item-read-only--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

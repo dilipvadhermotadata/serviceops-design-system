@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-data-display-avatar": {
+      "id": "suggested-design-system-data-display-avatar",
+      "name": "Avatar",
+      "path": "./stories/suggested/Avatar.stories.js",
+      "stories": {
+        "suggested-design-system-data-display-avatar--spec": {
+          "id": "suggested-design-system-data-display-avatar--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-overlays-tooltip": {
+      "id": "suggested-design-system-overlays-tooltip",
+      "name": "Tooltip",
+      "path": "./stories/suggested/Tooltip.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/Tooltip.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/Tooltip.stories.js:\nimport spec from '../_proposed/specs/Tooltip'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Overlays/Tooltip',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

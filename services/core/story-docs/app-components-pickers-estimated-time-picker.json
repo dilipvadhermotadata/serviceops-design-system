@@ -1,0 +1,42 @@
+{
+  "components": {
+    "app-components-pickers-estimated-time-picker": {
+      "id": "app-components-pickers-estimated-time-picker",
+      "name": "FlotoEstimatedTimePicker",
+      "path": "./stories/product/pickers/EstimatedTimePicker.stories.js",
+      "stories": {
+        "app-components-pickers-estimated-time-picker--default": {
+          "id": "app-components-pickers-estimated-time-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-estimated-time-picker--preselected": {
+          "id": "app-components-pickers-estimated-time-picker--preselected",
+          "name": "Preselected (6 hours)"
+        },
+        "app-components-pickers-estimated-time-picker--as-input": {
+          "id": "app-components-pickers-estimated-time-picker--as-input",
+          "name": "As Input"
+        },
+        "app-components-pickers-estimated-time-picker--multiple-units": {
+          "id": "app-components-pickers-estimated-time-picker--multiple-units",
+          "name": "Multiple Units"
+        },
+        "app-components-pickers-estimated-time-picker--disabled": {
+          "id": "app-components-pickers-estimated-time-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-estimated-time-picker--click-to-edit": {
+          "id": "app-components-pickers-estimated-time-picker--click-to-edit",
+          "name": "Click To Edit",
+          "description": "Clicking the read view switches to the editable input."
+        },
+        "app-components-pickers-estimated-time-picker--all-variants": {
+          "id": "app-components-pickers-estimated-time-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,48 @@
+{
+  "components": {
+    "components-toast-notification": {
+      "id": "components-toast-notification",
+      "name": "Toast&Notification",
+      "path": "./stories/components/feedback/ToastNotification.stories.js",
+      "stories": {
+        "components-toast-notification--playground": {
+          "id": "components-toast-notification--playground",
+          "name": "Playground"
+        },
+        "components-toast-notification--toasts": {
+          "id": "components-toast-notification--toasts",
+          "name": "Toasts"
+        },
+        "components-toast-notification--toast-is-announced": {
+          "id": "components-toast-notification--toast-is-announced",
+          "name": "Toast Is Announced",
+          "description": "Toast text gets `role=\"alert\"` so screen readers announce it."
+        },
+        "components-toast-notification--loading-then-success": {
+          "id": "components-toast-notification--loading-then-success",
+          "name": "Loading Then Success",
+          "description": "Loading toast stays (duration 0) until replaced; here it resolves to success."
+        },
+        "components-toast-notification--notifications": {
+          "id": "components-toast-notification--notifications",
+          "name": "Notifications"
+        },
+        "components-toast-notification--update-by-key": {
+          "id": "components-toast-notification--update-by-key",
+          "name": "Update By Key",
+          "description": "Same `key` updates the notification in place instead of stacking a second one."
+        },
+        "components-toast-notification--placements": {
+          "id": "components-toast-notification--placements",
+          "name": "Placements"
+        },
+        "components-toast-notification--all-variants": {
+          "id": "components-toast-notification--all-variants",
+          "name": "All Variants",
+          "description": "One button per toast and notification type, with product call counts."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

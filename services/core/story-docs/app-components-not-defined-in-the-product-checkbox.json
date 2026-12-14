@@ -1,0 +1,24 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-checkbox": {
+      "id": "app-components-not-defined-in-the-product-checkbox",
+      "name": "Checkbox",
+      "path": "./stories/product/not-defined/FlotoCheckbox.stories.js",
+      "stories": {
+        "app-components-not-defined-in-the-product-checkbox--playground": {
+          "id": "app-components-not-defined-in-the-product-checkbox--playground",
+          "name": "Playground"
+        },
+        "app-components-not-defined-in-the-product-checkbox--in-the-product": {
+          "id": "app-components-not-defined-in-the-product-checkbox--in-the-product",
+          "name": "In The Product"
+        },
+        "app-components-not-defined-in-the-product-checkbox--all-variants": {
+          "id": "app-components-not-defined-in-the-product-checkbox--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

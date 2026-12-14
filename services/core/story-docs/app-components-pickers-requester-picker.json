@@ -1,0 +1,30 @@
+{
+  "components": {
+    "app-components-pickers-requester-picker": {
+      "id": "app-components-pickers-requester-picker",
+      "name": "FlotoRequesterPicker",
+      "path": "./stories/product/pickers/RequesterPicker.stories.js",
+      "stories": {
+        "app-components-pickers-requester-picker--default": {
+          "id": "app-components-pickers-requester-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-requester-picker--disabled": {
+          "id": "app-components-pickers-requester-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-requester-picker--open-and-see-options": {
+          "id": "app-components-pickers-requester-picker--open-and-see-options",
+          "name": "Open And See Options",
+          "description": "Opens the picker and checks the mocked options are listed."
+        },
+        "app-components-pickers-requester-picker--all-variants": {
+          "id": "app-components-pickers-requester-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

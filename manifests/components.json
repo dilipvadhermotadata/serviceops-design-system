@@ -1,0 +1,2481 @@
+{
+  "v": 1,
+  "components": {
+    "design-system-audit-overview": {
+      "id": "design-system-audit-overview",
+      "name": "Overview",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-audit-overview.json#/components/design-system-audit-overview"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-audit-overview.json#/components/design-system-audit-overview"
+      }
+    },
+    "design-system-audit-all-components": {
+      "id": "design-system-audit-all-components",
+      "name": "Allcomponents",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-audit-all-components.json#/components/design-system-audit-all-components"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-audit-all-components.json#/components/design-system-audit-all-components"
+      }
+    },
+    "design-system-audit-colours": {
+      "id": "design-system-audit-colours",
+      "name": "Colours",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-audit-colours.json#/components/design-system-audit-colours"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-audit-colours.json#/components/design-system-audit-colours"
+      }
+    },
+    "suggested-design-system-overview": {
+      "id": "suggested-design-system-overview",
+      "name": "Overview",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-overview.json#/components/suggested-design-system-overview"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-overview.json#/components/suggested-design-system-overview"
+      }
+    },
+    "suggested-design-system-change-log": {
+      "id": "suggested-design-system-change-log",
+      "name": "Changelog",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-change-log.json#/components/suggested-design-system-change-log"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-change-log.json#/components/suggested-design-system-change-log"
+      }
+    },
+    "suggested-design-system-foundations": {
+      "id": "suggested-design-system-foundations",
+      "name": "Foundations",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-foundations.json#/components/suggested-design-system-foundations"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-foundations.json#/components/suggested-design-system-foundations"
+      }
+    },
+    "suggested-design-system-actions-button": {
+      "id": "suggested-design-system-actions-button",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-actions-button.json#/components/suggested-design-system-actions-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-actions-button.json#/components/suggested-design-system-actions-button"
+      }
+    },
+    "suggested-design-system-forms-autocomplete": {
+      "id": "suggested-design-system-forms-autocomplete",
+      "name": "AutoComplete",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-autocomplete.json#/components/suggested-design-system-forms-autocomplete"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-autocomplete.json#/components/suggested-design-system-forms-autocomplete"
+      }
+    },
+    "suggested-design-system-forms-checkbox": {
+      "id": "suggested-design-system-forms-checkbox",
+      "name": "Checkbox",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-checkbox.json#/components/suggested-design-system-forms-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-checkbox.json#/components/suggested-design-system-forms-checkbox"
+      }
+    },
+    "suggested-design-system-forms-datepicker": {
+      "id": "suggested-design-system-forms-datepicker",
+      "name": "DatePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-datepicker.json#/components/suggested-design-system-forms-datepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-datepicker.json#/components/suggested-design-system-forms-datepicker"
+      }
+    },
+    "suggested-design-system-forms-file-upload": {
+      "id": "suggested-design-system-forms-file-upload",
+      "name": "Fileupload",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-file-upload.json#/components/suggested-design-system-forms-file-upload"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-file-upload.json#/components/suggested-design-system-forms-file-upload"
+      }
+    },
+    "suggested-design-system-forms-formfield": {
+      "id": "suggested-design-system-forms-formfield",
+      "name": "FormField",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-formfield.json#/components/suggested-design-system-forms-formfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-formfield.json#/components/suggested-design-system-forms-formfield"
+      }
+    },
+    "suggested-design-system-forms-radio-segmentedcontrol": {
+      "id": "suggested-design-system-forms-radio-segmentedcontrol",
+      "name": "Radio&SegmentedControl",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-radio-segmentedcontrol.json#/components/suggested-design-system-forms-radio-segmentedcontrol"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-radio-segmentedcontrol.json#/components/suggested-design-system-forms-radio-segmentedcontrol"
+      }
+    },
+    "suggested-design-system-forms-rich-text-editor": {
+      "id": "suggested-design-system-forms-rich-text-editor",
+      "name": "Richtexteditor",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-rich-text-editor.json#/components/suggested-design-system-forms-rich-text-editor"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-rich-text-editor.json#/components/suggested-design-system-forms-rich-text-editor"
+      }
+    },
+    "suggested-design-system-forms-select": {
+      "id": "suggested-design-system-forms-select",
+      "name": "Select",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-select.json#/components/suggested-design-system-forms-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-select.json#/components/suggested-design-system-forms-select"
+      }
+    },
+    "suggested-design-system-forms-slider": {
+      "id": "suggested-design-system-forms-slider",
+      "name": "Slider",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-slider.json#/components/suggested-design-system-forms-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-slider.json#/components/suggested-design-system-forms-slider"
+      }
+    },
+    "suggested-design-system-forms-switch": {
+      "id": "suggested-design-system-forms-switch",
+      "name": "Switch",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-switch.json#/components/suggested-design-system-forms-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-switch.json#/components/suggested-design-system-forms-switch"
+      }
+    },
+    "suggested-design-system-forms-textfield": {
+      "id": "suggested-design-system-forms-textfield",
+      "name": "TextField",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-forms-textfield.json#/components/suggested-design-system-forms-textfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-forms-textfield.json#/components/suggested-design-system-forms-textfield"
+      }
+    },
+    "suggested-design-system-feedback-alert": {
+      "id": "suggested-design-system-feedback-alert",
+      "name": "Alert",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-feedback-alert.json#/components/suggested-design-system-feedback-alert"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-feedback-alert.json#/components/suggested-design-system-feedback-alert"
+      }
+    },
+    "suggested-design-system-feedback-empty-state": {
+      "id": "suggested-design-system-feedback-empty-state",
+      "name": "Emptystate",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-feedback-empty-state.json#/components/suggested-design-system-feedback-empty-state"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-feedback-empty-state.json#/components/suggested-design-system-feedback-empty-state"
+      }
+    },
+    "suggested-design-system-feedback-loading": {
+      "id": "suggested-design-system-feedback-loading",
+      "name": "Loading",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-feedback-loading.json#/components/suggested-design-system-feedback-loading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-feedback-loading.json#/components/suggested-design-system-feedback-loading"
+      }
+    },
+    "suggested-design-system-feedback-progress": {
+      "id": "suggested-design-system-feedback-progress",
+      "name": "Progress",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-feedback-progress.json#/components/suggested-design-system-feedback-progress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-feedback-progress.json#/components/suggested-design-system-feedback-progress"
+      }
+    },
+    "suggested-design-system-feedback-toast": {
+      "id": "suggested-design-system-feedback-toast",
+      "name": "Toast",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-feedback-toast.json#/components/suggested-design-system-feedback-toast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-feedback-toast.json#/components/suggested-design-system-feedback-toast"
+      }
+    },
+    "suggested-design-system-overlays-confirmbubble": {
+      "id": "suggested-design-system-overlays-confirmbubble",
+      "name": "ConfirmBubble",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-overlays-confirmbubble.json#/components/suggested-design-system-overlays-confirmbubble"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-overlays-confirmbubble.json#/components/suggested-design-system-overlays-confirmbubble"
+      }
+    },
+    "suggested-design-system-overlays-dialog": {
+      "id": "suggested-design-system-overlays-dialog",
+      "name": "Dialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-overlays-dialog.json#/components/suggested-design-system-overlays-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-overlays-dialog.json#/components/suggested-design-system-overlays-dialog"
+      }
+    },
+    "suggested-design-system-overlays-drawer": {
+      "id": "suggested-design-system-overlays-drawer",
+      "name": "Drawer",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-overlays-drawer.json#/components/suggested-design-system-overlays-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-overlays-drawer.json#/components/suggested-design-system-overlays-drawer"
+      }
+    },
+    "suggested-design-system-overlays-popover": {
+      "id": "suggested-design-system-overlays-popover",
+      "name": "Popover",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-overlays-popover.json#/components/suggested-design-system-overlays-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-overlays-popover.json#/components/suggested-design-system-overlays-popover"
+      }
+    },
+    "suggested-design-system-overlays-tooltip": {
+      "id": "suggested-design-system-overlays-tooltip",
+      "name": "Tooltip",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-overlays-tooltip.json#/components/suggested-design-system-overlays-tooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-overlays-tooltip.json#/components/suggested-design-system-overlays-tooltip"
+      }
+    },
+    "suggested-design-system-data-display-accordion": {
+      "id": "suggested-design-system-data-display-accordion",
+      "name": "Accordion",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-data-display-accordion.json#/components/suggested-design-system-data-display-accordion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-data-display-accordion.json#/components/suggested-design-system-data-display-accordion"
+      }
+    },
+    "suggested-design-system-data-display-avatar": {
+      "id": "suggested-design-system-data-display-avatar",
+      "name": "Avatar",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-data-display-avatar.json#/components/suggested-design-system-data-display-avatar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-data-display-avatar.json#/components/suggested-design-system-data-display-avatar"
+      }
+    },
+    "suggested-design-system-data-display-badge": {
+      "id": "suggested-design-system-data-display-badge",
+      "name": "Badge",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-data-display-badge.json#/components/suggested-design-system-data-display-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-data-display-badge.json#/components/suggested-design-system-data-display-badge"
+      }
+    },
+    "suggested-design-system-data-display-card": {
+      "id": "suggested-design-system-data-display-card",
+      "name": "Card",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-data-display-card.json#/components/suggested-design-system-data-display-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-data-display-card.json#/components/suggested-design-system-data-display-card"
+      }
+    },
+    "suggested-design-system-data-display-data-table": {
+      "id": "suggested-design-system-data-display-data-table",
+      "name": "Datatable",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-data-display-data-table.json#/components/suggested-design-system-data-display-data-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-data-display-data-table.json#/components/suggested-design-system-data-display-data-table"
+      }
+    },
+    "suggested-design-system-data-display-divider": {
+      "id": "suggested-design-system-data-display-divider",
+      "name": "Divider",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-data-display-divider.json#/components/suggested-design-system-data-display-divider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-data-display-divider.json#/components/suggested-design-system-data-display-divider"
+      }
+    },
+    "suggested-design-system-data-display-icon": {
+      "id": "suggested-design-system-data-display-icon",
+      "name": "Icon",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-data-display-icon.json#/components/suggested-design-system-data-display-icon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-data-display-icon.json#/components/suggested-design-system-data-display-icon"
+      }
+    },
+    "suggested-design-system-data-display-text": {
+      "id": "suggested-design-system-data-display-text",
+      "name": "Text",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-data-display-text.json#/components/suggested-design-system-data-display-text"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-data-display-text.json#/components/suggested-design-system-data-display-text"
+      }
+    },
+    "suggested-design-system-data-display-timeline": {
+      "id": "suggested-design-system-data-display-timeline",
+      "name": "Timeline",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-data-display-timeline.json#/components/suggested-design-system-data-display-timeline"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-data-display-timeline.json#/components/suggested-design-system-data-display-timeline"
+      }
+    },
+    "suggested-design-system-navigation-link": {
+      "id": "suggested-design-system-navigation-link",
+      "name": "Link",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-navigation-link.json#/components/suggested-design-system-navigation-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-navigation-link.json#/components/suggested-design-system-navigation-link"
+      }
+    },
+    "suggested-design-system-navigation-menu": {
+      "id": "suggested-design-system-navigation-menu",
+      "name": "Menu",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-navigation-menu.json#/components/suggested-design-system-navigation-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-navigation-menu.json#/components/suggested-design-system-navigation-menu"
+      }
+    },
+    "suggested-design-system-navigation-page-header": {
+      "id": "suggested-design-system-navigation-page-header",
+      "name": "Pageheader",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-navigation-page-header.json#/components/suggested-design-system-navigation-page-header"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-navigation-page-header.json#/components/suggested-design-system-navigation-page-header"
+      }
+    },
+    "suggested-design-system-navigation-search-filter": {
+      "id": "suggested-design-system-navigation-search-filter",
+      "name": "Search&filter",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-navigation-search-filter.json#/components/suggested-design-system-navigation-search-filter"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-navigation-search-filter.json#/components/suggested-design-system-navigation-search-filter"
+      }
+    },
+    "suggested-design-system-navigation-steps": {
+      "id": "suggested-design-system-navigation-steps",
+      "name": "Steps",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-navigation-steps.json#/components/suggested-design-system-navigation-steps"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-navigation-steps.json#/components/suggested-design-system-navigation-steps"
+      }
+    },
+    "suggested-design-system-navigation-tabs": {
+      "id": "suggested-design-system-navigation-tabs",
+      "name": "Tabs",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-navigation-tabs.json#/components/suggested-design-system-navigation-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-navigation-tabs.json#/components/suggested-design-system-navigation-tabs"
+      }
+    },
+    "suggested-design-system-layout-app-shell": {
+      "id": "suggested-design-system-layout-app-shell",
+      "name": "Appshell",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-layout-app-shell.json#/components/suggested-design-system-layout-app-shell"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-layout-app-shell.json#/components/suggested-design-system-layout-app-shell"
+      }
+    },
+    "suggested-design-system-layout-stack-grid": {
+      "id": "suggested-design-system-layout-stack-grid",
+      "name": "Stack&Grid",
+      "docgen": {
+        "$ref": "../services/core/docgen/suggested-design-system-layout-stack-grid.json#/components/suggested-design-system-layout-stack-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/suggested-design-system-layout-stack-grid.json#/components/suggested-design-system-layout-stack-grid"
+      }
+    },
+    "foundation-colors": {
+      "id": "foundation-colors",
+      "name": "Colors",
+      "description": "Colour tokens, rendered LIVE from the CSS custom properties in\n`src/design/variable.less` (light `:root`, dark `[data-theme='dark-theme']`).\nSwitch the Theme toolbar to see the dark values. Click a token name to copy\n`var(--token)`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-colors.json#/components/foundation-colors"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-colors.json#/components/foundation-colors"
+      },
+      "docs": {
+        "foundation-colors--docs": {
+          "id": "foundation-colors--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/foundation-colors.json#/components/foundation-colors/docs/foundation-colors--docs"
+          },
+          "summary": "# Colors Every swatch on this page is read **live** from the running stylesheet with `getC..."
+        }
+      }
+    },
+    "foundation-elevation-radius": {
+      "id": "foundation-elevation-radius",
+      "name": "Elevation&Radius",
+      "description": "Shadows, corner radii and borders — measured from the rendered elements so\nthe numbers always match the stylesheet (and the current theme).",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-elevation-radius.json#/components/foundation-elevation-radius"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-elevation-radius.json#/components/foundation-elevation-radius"
+      },
+      "docs": {
+        "foundation-elevation-radius--docs": {
+          "id": "foundation-elevation-radius--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/foundation-elevation-radius.json#/components/foundation-elevation-radius/docs/foundation-elevation-radius--docs"
+          },
+          "summary": "# Elevation & Radius ServiceOps is a **flat** interface. Surfaces are separated by `1px` b..."
+        }
+      }
+    },
+    "foundation-iconography": {
+      "id": "foundation-iconography",
+      "name": "MIcon",
+      "description": "Every icon name registered in the running app — read from the Lucide\nregistry (`MLucideLibrary`) and Font Awesome's library (`MIconLibrary`),\nexactly as `src/assets/icons/*.js` registered them. Click an icon to copy\nits `<MIcon>` snippet.",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-iconography.json#/components/foundation-iconography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-iconography.json#/components/foundation-iconography"
+      },
+      "docs": {
+        "foundation-iconography--docs": {
+          "id": "foundation-iconography--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/foundation-iconography.json#/components/foundation-iconography/docs/foundation-iconography--docs"
+          },
+          "summary": "# Iconography All icons render through one component, **``** (`@ui/components/Icon`). It r..."
+        }
+      }
+    },
+    "foundation-spacing-layout": {
+      "id": "foundation-spacing-layout",
+      "name": "Spacing&Layout",
+      "description": "Spacing scale, the MRow/MCol grid and the standard page frame.",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-spacing-layout.json#/components/foundation-spacing-layout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-spacing-layout.json#/components/foundation-spacing-layout"
+      },
+      "docs": {
+        "foundation-spacing-layout--docs": {
+          "id": "foundation-spacing-layout--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/foundation-spacing-layout.json#/components/foundation-spacing-layout/docs/foundation-spacing-layout--docs"
+          },
+          "summary": "# Spacing & Layout ## Spacing scale ServiceOps uses the **Tailwind v4 spacing scale** (4px..."
+        }
+      }
+    },
+    "foundation-theming": {
+      "id": "foundation-theming",
+      "name": "Theming",
+      "description": "How Light / Dark and RTL work. Panels below render real components inside\nscoped `data-theme` / `dir` wrappers.",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-theming.json#/components/foundation-theming"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-theming.json#/components/foundation-theming"
+      },
+      "docs": {
+        "foundation-theming--docs": {
+          "id": "foundation-theming--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/foundation-theming.json#/components/foundation-theming/docs/foundation-theming--docs"
+          },
+          "summary": "# Theming ServiceOps supports **Light** and **Dark** themes, **customer branding** (a cust..."
+        }
+      }
+    },
+    "foundation-typography": {
+      "id": "foundation-typography",
+      "name": "Typography",
+      "description": "Type tokens and text classes, measured live from the rendered DOM.\nSources: `src/design/variable.less` (--text-* tiers), `src/design/text.less`\n(h1–h6, colour classes), `src/design/index.less` (@font-family).",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-typography.json#/components/foundation-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-typography.json#/components/foundation-typography"
+      },
+      "docs": {
+        "foundation-typography--docs": {
+          "id": "foundation-typography--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/foundation-typography.json#/components/foundation-typography/docs/foundation-typography--docs"
+          },
+          "summary": "# Typography ServiceOps is a dense, data-heavy product: most text is **12–13px**, and hier..."
+        }
+      }
+    },
+    "components-alert": {
+      "id": "components-alert",
+      "name": "MAlert",
+      "description": "An inline, persistent message inside a page or form: SLA breach warnings,\nimport errors, read-only notices. Use a **banner** for a one-line strip at the\ntop of a panel. For transient feedback after an action use a toast; for\nsomething that needs a decision use a modal / `confirm()`.\n\nDefaults to `type=\"success\"`, `closable` and `showIcon` **on**. A non-banner\nalert always renders a description — when you don't pass the `description`\nslot it shows the placeholder text \"Some description about the message\", so\nalways fill it (or use `banner`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-alert.json#/components/components-alert"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-alert.json#/components/components-alert"
+      }
+    },
+    "components-autocomplete": {
+      "id": "components-autocomplete",
+      "name": "MAutoComplete",
+      "description": "Free-text input with suggestions — the typed text is always a valid value, the\nlist only helps (tags, e-mail recipients, mapping keys). Options come from the\n`options` attribute (`{ value, label }`), usually recomputed in `@search`.\nThe wrapper does **not** forward `value` to ant (it is uncontrolled), so\nlisten to `@change` for the current text. When the value **must** be one of\nthe options, use **Select** with `showSearch` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-autocomplete.json#/components/components-autocomplete"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-autocomplete.json#/components/components-autocomplete"
+      }
+    },
+    "components-avatar": {
+      "id": "components-avatar",
+      "name": "MAvatar",
+      "description": "Avatars represent a person or an entity (requester, technician, group).\nShow a photo when one exists, otherwise initials or an icon. In product\nscreens prefer `FlotoUserAvatar`, which resolves the user by id and falls\nback to initials automatically — use `MAvatar` directly only for static content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-avatar.json#/components/components-avatar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-avatar.json#/components/components-avatar"
+      }
+    },
+    "components-badge": {
+      "id": "components-badge",
+      "name": "MBadge",
+      "description": "Badges show a count or status on top of another element — unread\nnotifications, pending approvals — or a standalone status dot with text.\nA `count` of 0 hides the badge entirely unless `showZero` is set.\nFor a labelled status chip (Open, Resolved) use `MTag` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-badge.json#/components/components-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-badge.json#/components/components-badge"
+      }
+    },
+    "components-button": {
+      "id": "components-button",
+      "name": "MButton",
+      "description": "Buttons start an action. Use **one** primary button per view for the main\naction; secondary actions use `default` or `text`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-button.json#/components/components-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-button.json#/components/components-button"
+      }
+    },
+    "components-card": {
+      "id": "components-card",
+      "name": "MCard",
+      "description": "Cards group related content (a ticket summary, a KPI, an asset) in a bordered\ncontainer with an optional header, extra area, cover and action bar.\nUse `MCardGrid` for tile layouts inside one card and `MCardMeta` for an\navatar + title + description block. For collapsible sections use `MCollapse`.\n\nNote: `MCard` reads its props once at mount — changing `loading`/`bordered`\nlater does not update it, so re-key the card when they must change.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-card.json#/components/components-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-card.json#/components/components-card"
+      }
+    },
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "name": "MCheckbox",
+      "description": "Turns an option on/off, or picks any number of options from a short visible\nlist (`MCheckboxGroup`). A standalone checkbox is bound with\n**`:checked` + `@change`** (`change` emits the new boolean); a group uses\n`v-model` (array). For an immediate on/off setting use **Switch**; for exactly\none choice use **Radio**; for long lists use **Select** with `mode=\"multiple\"`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-checkbox.json#/components/components-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-checkbox.json#/components/components-checkbox"
+      }
+    },
+    "components-collapse": {
+      "id": "components-collapse",
+      "name": "MCollapse",
+      "description": "Collapse shows and hides grouped content — ticket detail sections, form\ngroups in a drawer, FAQ answers. It is an **accordion by default** (one panel\nopen at a time); pass `:accordion=\"false\"` to allow several. Every\n`MCollapsePanel` needs a `key`, which `defaultActiveKey` refers to.\nFor tabbed switching between peers use `MTab` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-collapse.json#/components/components-collapse"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collapse.json#/components/components-collapse"
+      }
+    },
+    "components-comment": {
+      "id": "components-comment",
+      "name": "MComment",
+      "description": "A single entry in a conversation — author, avatar, time, content and\nactions. One message per comment: the product never nests comments.\nThe ticket conversation is the flat v2 list (`components/conversation/v2`, see Email Thread);\nMComment shows single messages (conversation drawer, reply box, email notification).\nFor a chronological audit trail use `MTimeline` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-comment.json#/components/components-comment"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-comment.json#/components/components-comment"
+      }
+    },
+    "components-confirm-dialog": {
+      "id": "components-confirm-dialog",
+      "name": "ConfirmDialog",
+      "description": "`confirm(options, type = 'confirm')` from `@ui/services` opens a centred\nyes/no dialog and returns a **Promise** — resolves on OK, rejects with\n`Error('cancelled')` on Cancel. Pass `onOk` / `onCancel` instead to use\ncallbacks (then it resolves immediately with the modal instance). Options:\n`title` (\"Are you sure?\"), `message`, `okText` (\"Yes\"), `okType` (\"danger\"),\n`cancelText` (\"No\"), `okButtonProps`, `cancelButtonProps`, `centered`.\n`type` can be `confirm`, `info`, `success`, `warning` or `error`.\n\nIn components it is also `this.$confirm`. For a lightweight inline question\nnext to a button use `MConfirmBtn`; for a custom form use `MModal`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-confirm-dialog.json#/components/components-confirm-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-confirm-dialog.json#/components/components-confirm-dialog"
+      }
+    },
+    "components-confirmbtn": {
+      "id": "components-confirmbtn",
+      "name": "MConfirmBtn",
+      "description": "A button that asks \"Are you sure?\" in a small popover before a destructive or\nirreversible action (delete a ticket, remove a watcher, discard a draft). Emits\n`confirm` or `cancel`. For a confirmation that needs more explanation, use the\n`confirm()` dialog service instead (Feedback / Confirm dialog). The product's\n`FlotoDeleteBtn` wraps this component.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-confirmbtn.json#/components/components-confirmbtn"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-confirmbtn.json#/components/components-confirmbtn"
+      }
+    },
+    "components-datepicker": {
+      "id": "components-datepicker",
+      "name": "MDatePicker",
+      "description": "Picks a single date, or a date and time (the default — `showTime` is on unless\nset to `false`). Built on `vue-datepicker-next`; the value is a **millisecond\ntimestamp** (`v-model`). The panel commits only on **OK** / **Now**; closing it\nany other way reverts. Range selection is not supported — use two pickers\n(Start / End) with `minDate` / `maxDate`. For time only, use `MTimePicker`.\nIn product screens use `FlotoDatePicker`, which adds the user's timezone and\ndate format on top of this component.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-datepicker.json#/components/components-datepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-datepicker.json#/components/components-datepicker"
+      }
+    },
+    "components-drawer": {
+      "id": "components-drawer",
+      "name": "MDrawer",
+      "description": "A panel that slides in from an edge for side work that keeps the page in view:\nticket quick-view, filters, bulk edit, related assets. Control it with\n**`:open` + `@close`** — the visibility is taken straight from the `open` prop,\nso the built-in \"Open Drawer\" trigger only works if you also flip `open`.\nDefault width is `45%` (right/left) and height `180` (top/bottom); content is\ndestroyed on close and nested drawers don't push their parent (`push: false`).\nFor a short blocking decision use `MModal`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-drawer.json#/components/components-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-drawer.json#/components/components-drawer"
+      }
+    },
+    "components-dropdown": {
+      "id": "components-dropdown",
+      "name": "MDropdown",
+      "description": "Dropdown opens a menu of actions from a trigger. Pass simple `options`\n(`{ key, text }` or strings) for a quick list, or fill the `#menu` slot with\nan `MMenu` for icons, groups and dividers (the product's \"action menu\").\nThe `#trigger` slot replaces the default button and receives\n`{ show, hide, toggle }`. Popups render in `document.body` unless\n`getPopupContainer` is given. To pick a *value* use `MSelect` or\n`FlotoDropdownPicker` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dropdown.json#/components/components-dropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dropdown.json#/components/components-dropdown"
+      }
+    },
+    "components-empty-states": {
+      "id": "components-empty-states",
+      "name": "MNoData",
+      "description": "Empty and error states for lists, tables and widgets. `MNoData` (grey box) says\n\"nothing here yet\"; `MDataError` (red box) says \"we couldn't load this\". The\ndefault slot is the message — add a next step (create, clear filters, retry).\n`size` adds `ant-empty-<size>` (`default`, `small`). In product screens use\n`FlotoNoData` / `FlotoLoadingError`, which wrap these.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-empty-states.json#/components/components-empty-states"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-empty-states.json#/components/components-empty-states"
+      }
+    },
+    "components-floatbutton": {
+      "id": "components-floatbutton",
+      "name": "MFloatButton",
+      "description": "Floating action button pinned to a page corner, for the one global action on\na canvas-like page (e.g. \"Create\" on dashboards). `MFloatButtonGroup` fans out\nrelated actions; `backdrop` dims the page while it is open and `Esc` closes it.\nInside a normal list/form page use a regular `MButton` instead.\n\nBoth wrap Ant Design Vue's `FloatButton` and pass every attribute through.\nA button with a `description` becomes a labelled pill (square shape).\nThe buttons are `position: fixed`; stories place them in a framed area.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-floatbutton.json#/components/components-floatbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-floatbutton.json#/components/components-floatbutton"
+      }
+    },
+    "components-form": {
+      "id": "components-form",
+      "name": "MForm",
+      "description": "`MForm` lays out fields and renders the submit / reset row; `MFormItem` gives\neach field its label, required mark and help / error text. Neither validates\non its own: the product wraps them in **FlotoForm / FlotoFormItem**, which add\nvee-validate (`VForm` / `VField`). Use those in product screens; use `MForm`\ndirectly only for simple, non-validated layouts.\n\nNote: `MFormItem` is **required by default** (`required: true`) — pass\n`:required=\"false\"` for optional fields. `layout` is read once on mount.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-form.json#/components/components-form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-form.json#/components/components-form"
+      }
+    },
+    "components-icon": {
+      "id": "components-icon",
+      "name": "MIcon",
+      "description": "`MIcon` renders every glyph in the product. With the default `type=\"fal\"`\nthe name is first looked up in the **Lucide** registry (`src/assets/icons/lucide.js`)\nand only falls back to Font Awesome Pro Light when Lucide has no match, so\nlegacy names such as `pencil`, `trash-alt` or `cog` render as Lucide glyphs.\n`fas` / `far` / `fad` always render Font Awesome (filled stars, status dots).\nUse it for every icon; do not inline SVGs or size icons with CSS — use `size`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-icon.json#/components/components-icon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-icon.json#/components/components-icon"
+      }
+    },
+    "components-input": {
+      "id": "components-input",
+      "name": "MInput",
+      "description": "Single-line text entry (subjects, names, e-mail addresses). `type` switches the\nrendered control: `textarea` for descriptions, `search` for an input with a\nsearch button (see **Input Search**) and `number` for numeric values (prefer\n**Input Number** directly). Bind with `v-model` — never `v-model:value`.\nFor picking from a known list use **Select**; for free text with suggestions\nuse **AutoComplete**.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-input.json#/components/components-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-input.json#/components/components-input"
+      }
+    },
+    "components-input-group": {
+      "id": "components-input-group",
+      "name": "MInputGroup",
+      "description": "Lays several inputs out as one control, e.g. an operator + value pair in a\nfilter row, or \"country code + phone\". Use `compact` to join the borders.\nFor a single field with a fixed label use the `addonBefore` / `addonAfter`\nslots of **Input** instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-input-group.json#/components/components-input-group"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-input-group.json#/components/components-input-group"
+      }
+    },
+    "components-input-number": {
+      "id": "components-input-number",
+      "name": "MInputNumber",
+      "description": "Numeric entry with stepper buttons and min/max clamping — SLA hours, retry\ncounts, cost, percentages. Bind with `v-model`. Note the defaults: `precision`\nis **2** and `defaultValue` is **0**, so pass `:precision=\"0\"` for whole\nnumbers. For a value picked on a scale use **Slider**.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-input-number.json#/components/components-input-number"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-input-number.json#/components/components-input-number"
+      }
+    },
+    "components-input-search": {
+      "id": "components-input-search",
+      "name": "MInputSearch",
+      "description": "Text box with a search action: emits `search` when the search button is\nclicked or Enter is pressed. Usually reached through `<MInput type=\"search\">`.\nList pages should use the product's `FlotoSearchBar`, which wraps this with\ndebouncing; use this directly for small in-panel searches.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-input-search.json#/components/components-input-search"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-input-search.json#/components/components-input-search"
+      }
+    },
+    "components-list": {
+      "id": "components-list",
+      "name": "MList",
+      "description": "A simple vertical list of homogeneous items — recent tickets, technicians,\nattachments. Rows are rendered through the `#item` slot (`{ item }`) using\n`MListItem` + `MListItemMeta`. For sortable/filterable columns use `MTable`\n(or `FlotoCrudContainer`) instead.\n\nNote: `split` has no default, so rows have **no dividers** unless `split` is set.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-list.json#/components/components-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-list.json#/components/components-list"
+      }
+    },
+    "components-menu": {
+      "id": "components-menu",
+      "name": "MMenu",
+      "description": "Menu lists navigation destinations or actions. In the product it is mostly\nthe body of an `MDropdown` action menu (`class=\"action-menu\"`,\n`:selectable=\"false\"`) and the inline left navigation. All five parts\n(`MMenu`, `MMenuItem`, `MSubMenu`, `MMenuItemGroup`, `MMenuDivider`) are thin\nwrappers that pass every attribute to Ant Design Vue's Menu, so Ant's props\napply: `mode`, `theme`, `v-model:selectedKeys`, `v-model:openKeys`,\n`inlineCollapsed`, `selectable`… Give every item a `key`.\n`MSubMenu` also accepts `menuKey` for a key that must survive re-renders.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-menu.json#/components/components-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-menu.json#/components/components-menu"
+      }
+    },
+    "components-modal": {
+      "id": "components-modal",
+      "name": "MModal",
+      "description": "A dialog over the page for a focused task or decision that must be finished\nbefore going back (edit a field, add a note, confirm a merge). Control it with\n`:open` (or `v-model:visible`), or let it manage itself through the `#trigger`\nslot (`{ open, close, toggle }`). The title and footer are **slots only**.\nThe mask never closes it (`maskClosable` is fixed to `false`) and content is\ndestroyed on close. For a yes/no question use the `confirm()` service; for\nlong forms or side context use `MDrawer`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-modal.json#/components/components-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-modal.json#/components/components-modal"
+      }
+    },
+    "components-pagination": {
+      "id": "components-pagination",
+      "name": "MPagination",
+      "description": "Pagination for list pages and tables. Bind the current page with\n`v-model` and the size with `:page-size` + `@update:page-size`. The bar\nalways shows the size changer and an \"Items per page\" caption; `showTotal`\nrenders a summary on the right. It hides itself when everything fits on one\npage unless `:hide-on-single-page=\"false\"` (the product sets this on lists).\nFor infinite lists use the \"load more\" pattern instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-pagination.json#/components/components-pagination"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-pagination.json#/components/components-pagination"
+      }
+    },
+    "components-placeholder": {
+      "id": "components-placeholder",
+      "name": "MPlaceholder",
+      "description": "Skeleton shimmer shown while content loads, so the layout doesn't jump. Built\non `vue-content-loader`: `type` picks a preset (`list`, `bullets`) or the\ndefault stack of `lines` bars; the default slot takes custom SVG shapes\n(`<rect>`, `<circle>`). Width/height pass through as SVG attributes. In the\nproduct, pass `primary-color=\"var(--loader-primary-color)\"` and\n`secondary-color=\"var(--loader-secondary-color)\"` so it follows the theme. For\nknown-length work use `MProgress`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-placeholder.json#/components/components-placeholder"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-placeholder.json#/components/components-placeholder"
+      }
+    },
+    "components-popover": {
+      "id": "components-popover",
+      "name": "MPopover",
+      "description": "A floating card anchored to a trigger, for richer content than a tooltip —\na user's contact card, a quick action menu, a short form. Opens on **click**\nby default. For plain one-line hints use `MTooltip`; for full forms use a\ndrawer or modal.\n\nSlots `trigger`, `title`, `content` (and `default`) receive `{ hide, show, toggle }`.\nThe popup renders in `.__panel` when present, otherwise `document.body`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-popover.json#/components/components-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-popover.json#/components/components-popover"
+      }
+    },
+    "components-progress": {
+      "id": "components-progress",
+      "name": "MProgress",
+      "description": "Shows how far along something is: SLA time elapsed, import / upload progress,\nsurvey completion. The value is `modelValue` (0–100); any other Ant Progress\nprop (`status`, `strokeColor`, `showInfo`, `steps`, `gapDegree`…) passes\nthrough. Defaults to a **circle** with `size: 10` — always set a size (e.g.\n`80` for a circle, `[300, 8]` or `'small'` for a line). For indeterminate\nwaiting use a spinner or `MPlaceholder` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-progress.json#/components/components-progress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-progress.json#/components/components-progress"
+      }
+    },
+    "components-radio": {
+      "id": "components-radio",
+      "name": "MRadioGroup",
+      "description": "Picks exactly one option from a short, always-visible list (2–5 items).\nUse `MRadioGroup` with `options` or `MRadio` children and bind with\n`v-model` (the group emits `update:modelValue`; this is what the product\nuses). `as-button` renders a segmented button bar, `variant=\"white\"` the\nlight segmented style. For longer lists use **Select**; for on/off use\n**Switch**.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-radio.json#/components/components-radio"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-radio.json#/components/components-radio"
+      }
+    },
+    "components-rate": {
+      "id": "components-rate",
+      "name": "MRate",
+      "description": "Star rating — CSAT feedback on a resolved request, knowledge-article\nusefulness. Pass the score with `:value` and update it from `@change`\n(the wrapper does not emit `update:value`). Note `allowHalf` defaults to\n**true**; pass `:allow-half=\"false\"` for whole stars. Read-only display:\n`disabled`. For numeric entry use **Input Number**.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-rate.json#/components/components-rate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-rate.json#/components/components-rate"
+      }
+    },
+    "components-select": {
+      "id": "components-select",
+      "name": "MSelect",
+      "description": "Picks one or more values from a known list (priority, status, technician …).\nBind with **`v-model:value`** (not `v-model`). Options come from the `options`\nprop (`{ value, label | text | name, disabled }`) or from `MSelectOption` /\n`MSelectOptGroup` children. Note `allowClear` defaults to **true** and\n`showSearch` to **false**. Entity lookups backed by the API should use the\nproduct pickers (`FlotoDropdownPicker`, Priority Picker …) instead; for a\nsmall set of always-visible choices use **Radio**.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-select.json#/components/components-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-select.json#/components/components-select"
+      }
+    },
+    "components-slider": {
+      "id": "components-slider",
+      "name": "MSlider",
+      "description": "Picks a value on a bounded scale where the exact number matters less than\nits position — AI confidence threshold, dashboard refresh, graph depth.\nBind with `v-model`. Defaults: `min` 0, **`max` 10**, `step` 1. `marks`,\n`range`, `tooltipOpen`, `vertical` … fall through to ant `Slider`. When the\nuser needs to type an exact value use **Input Number** (or pair them).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-slider.json#/components/components-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-slider.json#/components/components-slider"
+      }
+    },
+    "components-steps": {
+      "id": "components-steps",
+      "name": "MSteps",
+      "description": "Steps shows progress through a multi-step flow — CSV import, template\nwizards, approval stages. `active` is the zero-based current step and\n`status` the state of that step (`error` when validation fails). Each\n`MStep` takes `title`, `description`, `subTitle`, `disabled` and an optional\nper-step `status`, plus `#title` / `#description` / `#icon` slots.\nOther attrs (`type`, `progressDot`, `labelPlacement`, `@change`) pass through\nto Ant's Steps; `@change` makes steps clickable.\nFor simple page sections use `MTab` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-steps.json#/components/components-steps"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-steps.json#/components/components-steps"
+      }
+    },
+    "components-switch": {
+      "id": "components-switch",
+      "name": "MSwitch",
+      "description": "Turns a setting on or off with immediate effect (enable SLA, activate a\nworkflow). Bind with **`:checked` + `@change`** (`change` emits the new\nboolean; `v-model` / `v-model:checked` also work). `indeterminate` gives a\nthird \"leave as is\" state for bulk edit — the click side picks the value.\nFor an option that is only applied on Save use **Checkbox**.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-switch.json#/components/components-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-switch.json#/components/components-switch"
+      }
+    },
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "MTab",
+      "description": "Tabs switch between views of the same object (request detail sections,\nsettings pages, picker categories). Bind with **`v-model:activeKey`** —\n`v-model` does nothing. Each `MTabPane` needs a `key` and a `tab` label (or a\n`#tab` slot for icons/badges); panes can be empty when the content is\nrendered outside, as most product pages do. Attrs such as `disabled` /\n`closable` on a pane and `@edit` / `hideAdd` on `MTab` pass through to Ant.\nUse `MSteps` for a sequential flow and `MRadioGroup` buttons for a small toggle.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tabs.json#/components/components-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tabs.json#/components/components-tabs"
+      }
+    },
+    "components-tag": {
+      "id": "components-tag",
+      "name": "MTag",
+      "description": "Tags label, categorise or mark status — ticket status, selected filter values,\nkeywords. **`closable` defaults to `true`**: pass `:closable=\"false\"` for\nread-only labels. Closing only emits `close`; the parent removes the tag\n(or sets `:visible=\"false\"`). `MCheckableTag` is a toggleable chip for\nfilters (`v-model:checked`). For counts on an icon use `MBadge`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tag.json#/components/components-tag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tag.json#/components/components-tag"
+      }
+    },
+    "components-timeline": {
+      "id": "components-timeline",
+      "name": "MTimeline",
+      "description": "A vertical sequence of events — ticket activity/audit history, asset\nlocation history, approval steps. **`mode` defaults to `alternate`** in\n`MTimeline`; the product's audit trail uses `mode=\"left\"`.\nFor a step-by-step process with a current step use `MSteps`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-timeline.json#/components/components-timeline"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-timeline.json#/components/components-timeline"
+      }
+    },
+    "components-timepicker": {
+      "id": "components-timepicker",
+      "name": "MTimePicker",
+      "description": "Picks a time of day (business hours, shift start, maintenance window). Not\n`v-model`: pass `value` (a string in `format`, a timestamp, a Date or a\nmoment) and listen to `change(formattedString, moment)`. For a date, or a\ndate + time, use `MDatePicker`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-timepicker.json#/components/components-timepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-timepicker.json#/components/components-timepicker"
+      }
+    },
+    "components-toast-notification": {
+      "id": "components-toast-notification",
+      "name": "Toast&Notification",
+      "description": "Transient feedback from the UI library services (`@ui/services`).\n\n- **Toast** — `successToast(text, duration = 3, onClose)` etc.: a short line at\n  the top centre after an action (\"Request saved\"). `loadingToast` stays until\n  closed (duration `0`). At most 3 are shown at once.\n- **Notification** — `successNotification({ message, description, duration = 3,\n  placement = 'topRight', key })`: a card in the corner for something with\n  detail (an import finished, a background job failed). Reuse a `key` to update\n  one notification instead of stacking.\n\nInside components the same functions are available as `this.$toast` /\n`this.$notification`, or via the product's `useNotifications()` composable.\nFor inline, persistent messages use `MAlert`; for a decision use `confirm()`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-toast-notification.json#/components/components-toast-notification"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-toast-notification.json#/components/components-toast-notification"
+      }
+    },
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "MTooltip",
+      "description": "A short, plain-text hint shown on hover/focus — icon-button labels,\ntruncated text, why an action is disabled. The **default slot is the tooltip\ntext** and the `#trigger` slot is the element it attaches to.\nFor interactive or rich content use `MPopover`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tooltip.json#/components/components-tooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tooltip.json#/components/components-tooltip"
+      }
+    },
+    "components-treeselect": {
+      "id": "components-treeselect",
+      "name": "MTreeSelect",
+      "description": "Picks from a hierarchy — request / service categories, locations, CI classes.\nSearch is on by default (`showSearch: true`, matching `label`). Nodes are\n`{ value, key, label, children }`. The wrapper emits **only `change`** (no\n`update:modelValue`), so bind `:model-value` + `@change`. Selected nodes are\nshown with `SHOW_ALL`. For a flat list use **Select**.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-treeselect.json#/components/components-treeselect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-treeselect.json#/components/components-treeselect"
+      }
+    },
+    "components-upload": {
+      "id": "components-upload",
+      "name": "MUpload",
+      "description": "Attaches files to tickets, comments and knowledge articles. Wraps Ant's\n`Upload`; the default slot is the trigger (button, link or drop zone) and the\nfile list renders underneath. In product forms prefer `FlotoAttachment`, which\ntalks to the attachment API and enforces size/extension rules.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-upload.json#/components/components-upload"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-upload.json#/components/components-upload"
+      }
+    },
+    "layout-affix": {
+      "id": "layout-affix",
+      "name": "MAffix",
+      "description": "Affix pins its content (a tab bar, a section title, a toolbar) when the\nscroll container scrolls past it. By default it attaches to the product's\nscroll panel (`.__panel`, `.ps-container` or `.main-detail-scroll`, else\n`document.body`); pass `getAffixContainer` to use another element.\nFor a permanently fixed bar use CSS `position: sticky` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-affix.json#/components/layout-affix"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-affix.json#/components/layout-affix"
+      }
+    },
+    "layout-divider": {
+      "id": "layout-divider",
+      "name": "MDivider",
+      "description": "Divider separates groups of content in a form, panel or menu. Use a titled\ndivider to introduce a section; use `type=\"vertical\"` between inline actions.\nFor separating menu entries use `MMenuDivider` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-divider.json#/components/layout-divider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-divider.json#/components/layout-divider"
+      }
+    },
+    "layout-grid": {
+      "id": "layout-grid",
+      "name": "MRow",
+      "description": "`MRow` / `MCol` lay out forms and detail panels on a **12-column** grid.\nEvery column size (`size`, `offset`, `push`, `pull`, `xs`…`xxl`) is doubled\ninternally onto Ant's 24-column grid, so `size=\"6\"` is half the row.\nA column without `size` grows to fill the remaining space; `autoSize`\nshrinks it to its content. Use it for form field layout; for simple inline\ngroups prefer flex utility classes (`flex`, `gap-2`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-grid.json#/components/layout-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-grid.json#/components/layout-grid"
+      }
+    },
+    "layout-layout": {
+      "id": "layout-layout",
+      "name": "MLayoutSider",
+      "description": "Page-level layout frame: `MLayout` holds an `MLayoutHeader`, an optional\n`MLayoutSider` (the left nav) and `MLayoutContent`. The product's app shell\n(`views/layouts/main.vue`) is `MLayout > Header + MLayout(contentContainer) > NavBar(MLayoutSider) + MLayout > MLayoutContent`.\nUse it only for full-page shells — for sections inside a page use `MRow`/`MCol` or flex.\n\nNote: in the current library `MLayoutHeader`, `MLayoutContent` and `MLayoutFooter`\nimport Ant's root `Layout`, so they render as a nested `.ant-layout` (a flex column)\nrather than `.ant-layout-header/-content/-footer`. Height, padding and colours\ncome from the classes the product puts on them (shown inline here).\n`MLayoutSider` is the real `Layout.Sider` and passes every attr through\n(`collapsed`, `width`, `trigger`, `v-model:collapsed`…).",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-layout.json#/components/layout-layout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-layout.json#/components/layout-layout"
+      }
+    },
+    "app-components-actions-delete-button": {
+      "id": "app-components-actions-delete-button",
+      "name": "FlotoDeleteBtn",
+      "description": "Trash button with an inline popconfirm (`FlotoDeleteBtn`). Use it for\ndeleting one row or item in place; `confirm` fires only after the user says\nYes. For bulk or high-impact deletes use `FlotoConfirmModal`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-actions-delete-button.json#/components/app-components-actions-delete-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-actions-delete-button.json#/components/app-components-actions-delete-button"
+      }
+    },
+    "app-components-actions-download-link": {
+      "id": "app-components-actions-download-link",
+      "name": "FlotoDownloadLink",
+      "description": "Clickable that downloads a file through the authenticated API client (so the\ntoken is sent) and shows a spinner while it runs. With\n`allowBackgroundDownload` the server generates the file and a notification\nreports the reference id instead. For a plain public URL use a normal `<a download>`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-actions-download-link.json#/components/app-components-actions-download-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-actions-download-link.json#/components/app-components-actions-download-link"
+      }
+    },
+    "app-components-actions-export-popover": {
+      "id": "app-components-actions-export-popover",
+      "name": "FlotoExportPopover",
+      "description": "Download / Export panel for dashboards and reports. *Download* returns the\nfile now (PDF or image, optional password for PDFs); *Export* emails it to\nrecipients. The caller supplies `downloadFn` / `exportFn` (each receives\n`{ format, emails, enabled, protectedPassword }` and returns a promise); the\n`image` format is handed back through `@download-image` because the caller\ncaptures it from the live DOM.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-actions-export-popover.json#/components/app-components-actions-export-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-actions-export-popover.json#/components/app-components-actions-export-popover"
+      }
+    },
+    "app-components-data-crud": {
+      "id": "app-components-data-crud",
+      "name": "FlotoCrud",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-data-crud.json#/components/app-components-data-crud"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-data-crud.json#/components/app-components-data-crud"
+      }
+    },
+    "app-components-data-crud-container": {
+      "id": "app-components-data-crud-container",
+      "name": "FlotoCrudContainer",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-data-crud-container.json#/components/app-components-data-crud-container"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-data-crud-container.json#/components/app-components-data-crud-container"
+      }
+    },
+    "app-components-data-drawer-form": {
+      "id": "app-components-data-drawer-form",
+      "name": "FlotoDrawerForm",
+      "description": "`FlotoDrawerForm` is a `FlotoDrawer` wrapped in a validating `FlotoForm`:\n`submit` only fires once every `FlotoFormItem` rule passes. It is the default\ncreate/edit form of `FlotoCrudContainer`, and is used standalone for quick\nside-panel forms. For a full-page form use `FlotoForm` inside `FlotoFixedView`;\nfor a confirmation use `FlotoConfirmModal`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-data-drawer-form.json#/components/app-components-data-drawer-form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-data-drawer-form.json#/components/app-components-data-drawer-form"
+      }
+    },
+    "app-components-display-card-list": {
+      "id": "app-components-display-card-list",
+      "name": "FlotoCardList",
+      "description": "Vertical list of row cards (icon tile, title, subtitle, actions) with a header\nline, built-in loading skeleton and empty state. Used in detail sidebars\n(patch files, affected products, linked assets). For tabular data use\n`FlotoCrudContainer`; for a card *grid* use the entity card grid.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-display-card-list.json#/components/app-components-display-card-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-display-card-list.json#/components/app-components-display-card-list"
+      }
+    },
+    "app-components-display-chart-wireframe": {
+      "id": "app-components-display-chart-wireframe",
+      "name": "FlotoChartWireframe",
+      "description": "`FlotoChartWireframe` is a static, decorative chart illustration (tints of\none colour, `aria-hidden`) used as a widget preview — e.g. the dashboard\nlayout drawer's tile thumbnails. It stretches to fill its box. For a real\nchart with data use `FlotoChart` / Highcharts.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-display-chart-wireframe.json#/components/app-components-display-chart-wireframe"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-display-chart-wireframe.json#/components/app-components-display-chart-wireframe"
+      }
+    },
+    "app-components-display-computer-list": {
+      "id": "app-components-display-computer-list",
+      "name": "FlotoComputerList",
+      "description": "Searchable list of managed endpoints (patch agents) — table or card view —\nbacked by `FlotoCrudContainer`. Used wherever endpoints are picked or shown:\npatch deployments, packages, remote offices, CMDB. Rows come from\n`POST /endpoint/search/byqual` (or a custom `fetchFn`); poller and remote\noffice names are resolved by id afterwards.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-display-computer-list.json#/components/app-components-display-computer-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-display-computer-list.json#/components/app-components-display-computer-list"
+      }
+    },
+    "app-components-display-dot": {
+      "id": "app-components-display-dot",
+      "name": "FlotoDot",
+      "description": "Small colour swatch: status/priority colour next to a label, legend keys,\nonline indicators. Use `shape=\"square\"` for category colours. For a plain\ninline separator between meta items use `FlotoDotSeparator`; for a count\nbadge use `MBadge`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-display-dot.json#/components/app-components-display-dot"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-display-dot.json#/components/app-components-display-dot"
+      }
+    },
+    "app-components-display-dot-separator": {
+      "id": "app-components-display-dot-separator",
+      "name": "FlotoDotSeparator",
+      "description": "A 4px dot that separates inline meta items (requester · department · time).\nPurely decorative; use `MDivider type=\"vertical\"` when a full rule is wanted,\nand `FlotoDot` for a coloured status swatch.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-display-dot-separator.json#/components/app-components-display-dot-separator"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-display-dot-separator.json#/components/app-components-display-dot-separator"
+      }
+    },
+    "app-components-display-paginated-list": {
+      "id": "app-components-display-paginated-list",
+      "name": "FlotoPaginatedList",
+      "description": "Renderless paging/selection engine behind every product list (it powers\n`FlotoCrudContainer`). It calls `fetchFn(limit, offset, sort)` — which must\nresolve `{ items, total }` — and exposes items, page info, loading/error,\nselection and sort helpers through its default scoped slot. It renders **no\nmarkup of its own**; the host draws the rows and the `MPagination`.\n\nReach for `FlotoCrudContainer` for a standard table page; use this directly\nonly for custom list layouts (cards, feeds, pickers).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-display-paginated-list.json#/components/app-components-display-paginated-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-display-paginated-list.json#/components/app-components-display-paginated-list"
+      }
+    },
+    "app-components-display-pill": {
+      "id": "app-components-display-pill",
+      "name": "FlotoPill",
+      "description": "`FlotoPill` is the product-wide chip: a muted neutral chip (optionally with an\naccent dot or a selected state) or, with `background`, a filled pill tinted\nfrom `color` — used for status / priority labels, type tags and counters.\nFor a dismissible tag use `MTag`; for a ticket ID use `.resource-name-pill`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-display-pill.json#/components/app-components-display-pill"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-display-pill.json#/components/app-components-display-pill"
+      }
+    },
+    "app-components-display-popper": {
+      "id": "app-components-display-popper",
+      "name": "MPopper",
+      "description": "Thin wrapper over Ant's `Popover` (registered globally as **`MPopper`** — it\noverrides the library component of that name). Uncontrolled by default\n(opens on `trigger`); with `controlled` the `open` prop alone decides\nvisibility. Emits `show` / `hide`. Renders into `document.body` unless\n`getPopupContainer` says otherwise.\n\nPrefer `MPopover` from the library for new code; `MPopper` remains for the\nproduct call sites built on it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-display-popper.json#/components/app-components-display-popper"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-display-popper.json#/components/app-components-display-popper"
+      }
+    },
+    "app-components-display-read-more": {
+      "id": "app-components-display-read-more",
+      "name": "FlotoReadMore",
+      "description": "Clamps long content (ticket descriptions, remarks, approval notes) to a fixed\nheight and adds a **Read more / Read less** link. The toggle only appears when\nthe measured content is taller than `height` (measured ~450 ms after mount and\non every resize).\n\nUse `viewOnly` when the surface is too narrow to expand in place — the toggle\nthen emits `view` so the host can open a dialog. For one-line truncation use\nCSS `truncate` + tooltip instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-display-read-more.json#/components/app-components-display-read-more"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-display-read-more.json#/components/app-components-display-read-more"
+      }
+    },
+    "app-components-display-user-avatar": {
+      "id": "app-components-display-user-avatar",
+      "name": "FlotoUserAvatar",
+      "description": "Square user avatar used in ticket lists, conversations, assignee pickers and\nchat. Pass `avatar` (image URL) directly, or `userId` to resolve the user from\nthe technician store or `GET /user/{id}` (cached). Falls back to a user icon.\nOptional online-status dot, call pulse and name tooltip.\n\nFor a generic (non-user) avatar use `MAvatar`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-display-user-avatar.json#/components/app-components-display-user-avatar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-display-user-avatar.json#/components/app-components-display-user-avatar"
+      }
+    },
+    "app-components-feedback-loading-confirm-modal": {
+      "id": "app-components-feedback-loading-confirm-modal",
+      "name": "FlotoConfirmModal",
+      "description": "Centered Yes/No modal for destructive or irreversible actions that deserve a\nfull stop (bulk delete, restore a workflow version, archive). Control it with\n`v-model` (or `:open`). For a single-row delete next to the item, prefer the\nlighter popconfirm in `FlotoDeleteBtn`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-feedback-loading-confirm-modal.json#/components/app-components-feedback-loading-confirm-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-feedback-loading-confirm-modal.json#/components/app-components-feedback-loading-confirm-modal"
+      }
+    },
+    "app-components-feedback-loading-content-loader": {
+      "id": "app-components-feedback-loading-content-loader",
+      "name": "FlotoContentLoader",
+      "description": "Swaps a skeleton in while `loading` is true, then fades the real content in.\nWrap any panel that fetches data; pick the `skeleton` that matches the final\nlayout (see *Product/Feedback/Skeletons*). Loading state goes through the\nglobal loading store, so a quick true→false flip never flashes a skeleton.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-feedback-loading-content-loader.json#/components/app-components-feedback-loading-content-loader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-feedback-loading-content-loader.json#/components/app-components-feedback-loading-content-loader"
+      }
+    },
+    "app-components-feedback-loading-license-checker": {
+      "id": "app-components-feedback-loading-license-checker",
+      "name": "FlotoLicenseChecker",
+      "description": "Gate around the whole app layout (technician and support portal). On mount it\nfetches the tenant license (`GET /tenant/licenseCode`); while the license or\ntrial is valid it renders its slot, otherwise it replaces the app with a\n\"license expired — contact sales\" message. It keeps watching the license store\nevery 60 s.\n\nLayout-level only: never wrap individual pages with it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-feedback-loading-license-checker.json#/components/app-components-feedback-loading-license-checker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-feedback-loading-license-checker.json#/components/app-components-feedback-loading-license-checker"
+      }
+    },
+    "app-components-feedback-loading-loading-error": {
+      "id": "app-components-feedback-loading-loading-error",
+      "name": "FlotoLoadError",
+      "description": "Inline error state for a section that failed to load (registered as\n`FlotoLoadError`). Shows a red message with an alert icon; the default slot\n(e.g. a Retry button) is hidden for `authorizationError`. `size=\"small\"`\nrenders an `h5` instead of an `h1` for panels and drawers.\n\nFor an empty-but-successful result use `FlotoNoData`; for transient failures\nof an action use a toast.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-feedback-loading-loading-error.json#/components/app-components-feedback-loading-loading-error"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-feedback-loading-loading-error.json#/components/app-components-feedback-loading-loading-error"
+      }
+    },
+    "app-components-feedback-loading-no-data": {
+      "id": "app-components-feedback-loading-no-data",
+      "name": "FlotoNoData",
+      "description": "Empty state for lists, panels and pickers. The default `flotomate` type is a\ncompact info line (message slot + optional action slot); any other `type`\nrenders the library's illustrated `MNoData`. `size=\"small\"` uses an `h5`.\n\nUse it when a request succeeded with no rows; for failures use `FlotoLoadError`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-feedback-loading-no-data.json#/components/app-components-feedback-loading-no-data"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-feedback-loading-no-data.json#/components/app-components-feedback-loading-no-data"
+      }
+    },
+    "app-components-feedback-loading-skeletons": {
+      "id": "app-components-feedback-loading-skeletons",
+      "name": "FlotoDefaultSkeleton",
+      "description": "Shimmer placeholders shown while a page or panel loads. Each one mirrors the\nlayout of the real content it stands in for, so nothing jumps when data lands.\n\nDo not render these directly in feature code: pass `skeleton=\"<name>\"` to\n`FlotoContentLoader` (see *Product/Feedback/Content Loader*), which picks the\nright one and hides it once loading ends. For inline spinners use `MSpin`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-feedback-loading-skeletons.json#/components/app-components-feedback-loading-skeletons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-feedback-loading-skeletons.json#/components/app-components-feedback-loading-skeletons"
+      }
+    },
+    "app-components-forms-color-select": {
+      "id": "app-components-forms-color-select",
+      "name": "FlotoColorSelect",
+      "description": "Colour field: a dropdown of theme presets (Default, Gray, Green, Blue, Yellow,\nOrange, Red) beside a custom picker whose value lands only on Apply. Value is\na hex string (rgba once it has transparency); `''` means “Default”. Used for\ntag, status and category colours. For a fixed palette of swatches only, use\na select with `FlotoDot` options.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-color-select.json#/components/app-components-forms-color-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-color-select.json#/components/app-components-forms-color-select"
+      }
+    },
+    "app-components-forms-file-picker": {
+      "id": "app-components-forms-file-picker",
+      "name": "FlotoAttachment",
+      "description": "Attachment field (`FlotoAttachment`): uploads each picked file to\n`/upload/file`, keeps `v-model` as the server's `{ realName, refFileName, id,\nsize }` list, and enforces the tenant's size/extension/MIME rules. Renders as a\nbutton, a paperclip link (`asLink`) or a drop zone (`dragDrop`). With\n`localOnly` it uploads nothing and returns raw `File`s for the caller to post.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-file-picker.json#/components/app-components-forms-file-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-file-picker.json#/components/app-components-forms-file-picker"
+      }
+    },
+    "app-components-forms-font-family-selector": {
+      "id": "app-components-forms-font-family-selector",
+      "name": "FlotoFontFamilySelector",
+      "description": "Font picker for My Profile and branding: each option is previewed in its own\ntypeface. Options come from the bundled font catalog (no API). Clearing sends\n`null` so the profile falls back to the organisation default.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-font-family-selector.json#/components/app-components-forms-font-family-selector"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-font-family-selector.json#/components/app-components-forms-font-family-selector"
+      }
+    },
+    "app-components-forms-form": {
+      "id": "app-components-forms-form",
+      "name": "FlotoForm",
+      "description": "Validated form (`FlotoForm`): a vee-validate observer around `MForm`. Submit\nvalidates every `FlotoFormItem` inside and emits `submit` only when all pass;\notherwise an error notification is shown. A rapid double click submits once.\nEvery slot receives `{ validate, validateSilently, submit, reset }`; override\n`#submit` for your own buttons. Use this for any create/edit form; a plain\n`MForm` has no validation.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-form.json#/components/app-components-forms-form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-form.json#/components/app-components-forms-form"
+      }
+    },
+    "app-components-forms-form-item": {
+      "id": "app-components-forms-form-item",
+      "name": "FlotoFormItem",
+      "description": "One validated field (`FlotoFormItem`): label, required mark (derived from\n`rules`), error message and — by default — an `MInput`. Put any other control\n(picker, date, switch) in the default slot and bind `v-model` on both. Rules\nare vee-validate strings (`\"required|email|max:100\"`) or objects. Must live in\na `FlotoForm` for submit-time validation; it also validates as you type.\nFor a display-only label/value pair use `FlotoFormItemReadOnly`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-form-item.json#/components/app-components-forms-form-item"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-form-item.json#/components/app-components-forms-form-item"
+      }
+    },
+    "app-components-forms-form-item-read-only": {
+      "id": "app-components-forms-form-item-read-only",
+      "name": "FlotoFormItemReadOnly",
+      "description": "Label + value laid out exactly like a form field, but not editable — for\nview-mode details (execution logs, approval summaries) next to real fields.\nLong values truncate. For an editable field use `FlotoFormItem`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-form-item-read-only.json#/components/app-components-forms-form-item-read-only"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-form-item-read-only.json#/components/app-components-forms-form-item-read-only"
+      }
+    },
+    "app-components-forms-language-selector": {
+      "id": "app-components-forms-language-selector",
+      "name": "FlotoLanguageSelector",
+      "description": "Language dropdown for the user profile and the organization account page.\nOptions are the languages the tenant enabled (`GET /enabled/languages`,\n`[{ key, value }]`); the value is the language key (`en`, `ar`, `ja` …).\n\nOnly for UI-language preferences — for content language fields use a\nregular `FlotoDropdownPicker`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-language-selector.json#/components/app-components-forms-language-selector"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-language-selector.json#/components/app-components-forms-language-selector"
+      }
+    },
+    "app-components-forms-module-selector": {
+      "id": "app-components-forms-module-selector",
+      "name": "FlotoModuleSelector",
+      "description": "Picks which ITSM module a record (approval rule, change model, workflow …)\napplies to. Renders as a **button radio group** by default, or a searchable\n`FlotoDropdownPicker` with `asDropdown`. Options come from the license, the\n`availableModules` whitelist, or an explicit `options` list. With `confirm`\na \"reset form?\" modal guards the change.\n\nFor switching the *page* between modules use `FlotoModuleTabs` instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-module-selector.json#/components/app-components-forms-module-selector"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-module-selector.json#/components/app-components-forms-module-selector"
+      }
+    },
+    "app-components-forms-rich-editor": {
+      "id": "app-components-forms-rich-editor",
+      "name": "FlotoRichEditor",
+      "description": "Rich text editor (tiptap / aieditor) for request descriptions, replies, notes,\nsolutions and knowledge articles. Toolbar with formatting, links, images,\ntables and AI tone tools (when the AI licence is on). Registered globally as\n`FlotoRichEditor` and used in ~80 places.\n\nUse `readOnly` to display saved HTML, `minRows` / `maxHeight` to size it, and\n`affixToolbar` to pin the toolbar while the content scrolls.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-rich-editor.json#/components/app-components-forms-rich-editor"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-rich-editor.json#/components/app-components-forms-rich-editor"
+      }
+    },
+    "app-components-forms-scrollable-dropdown": {
+      "id": "app-components-forms-scrollable-dropdown",
+      "name": "FlotoScrollDropdown",
+      "description": "Low-level popover menu behind most product pickers (registered as\n`FlotoScrollDropdown`): a trigger slot, a scrollable menu of `options`\n(`{ key, text }`), keyboard navigation (↑/↓/Enter), `before-menu` /\n`after-menu` slots (search box, footer action) and a `no-data` state.\nSingle selection emits the item `key` and closes; `multiple` toggles values.\n\nPrefer `FlotoDropdownPicker` (search, tags, async options) for form fields;\nuse this only for custom triggers such as header selectors.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-scrollable-dropdown.json#/components/app-components-forms-scrollable-dropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-scrollable-dropdown.json#/components/app-components-forms-scrollable-dropdown"
+      }
+    },
+    "app-components-forms-time-range-picker": {
+      "id": "app-components-forms-time-range-picker",
+      "name": "FlotoTimeRangePicker",
+      "description": "Dashboard / report time filter: a pill showing the active range that opens a\npanel with an **absolute range** (From/To date pickers + Apply) and a\nsearchable list of **quick ranges** (Today, Last 7 Days, This Month …).\n\n`modelValue` is the board's data filter `{ timeType, startDate, endDate }`; the\npicker never mutates it — it emits `change` with the new filter and the host\nstores it. A preset shows its name; a custom range shows the resolved dates.\nFor a single date field use `FlotoDatePicker`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-time-range-picker.json#/components/app-components-forms-time-range-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-time-range-picker.json#/components/app-components-forms-time-range-picker"
+      }
+    },
+    "app-components-forms-tree-picker": {
+      "id": "app-components-forms-tree-picker",
+      "name": "FlotoTreePicker",
+      "description": "`FlotoTreePicker` picks one or many nodes from a hierarchy (`{ id, name,\nchildren, color? }`) in a popover — the base of the category, department,\nlocation and CI-type pickers. Large trees render through a virtualised list\n(`is-larg-data-set`, default on). For a flat list use `FlotoDropdownPicker`;\nfor a domain picker use the specific `Floto*Picker` which loads its own tree.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-tree-picker.json#/components/app-components-forms-tree-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-tree-picker.json#/components/app-components-forms-tree-picker"
+      }
+    },
+    "app-components-forms-value-input": {
+      "id": "app-components-forms-value-input",
+      "name": "FlotoValueInput",
+      "description": "Polymorphic value editor used by search/qualification builders, form rules,\nworkflows and bulk update: given an `inputType` (a field's type) it renders the\nmatching picker — priority, status, technician, department, date, switch,\ntags, number … — and falls back to a plain `MInput`. Extra attrs (e.g.\n`placeholder`, `multiple`, `module-name`) pass through to the picker.\n\nUse it when the field type is only known at runtime; when you know the field,\nuse the specific picker directly.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-forms-value-input.json#/components/app-components-forms-value-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-forms-value-input.json#/components/app-components-forms-value-input"
+      }
+    },
+    "app-components-layout-admin-page": {
+      "id": "app-components-layout-admin-page",
+      "name": "FlotoAdminPage",
+      "description": "Page frame for Admin screens: a fixed-height view with a `#header-content`\narea and a scrolling body (or a non-scrolling flex body with `removeScroll`,\nfor pages whose content — usually `FlotoCrudContainer` — scrolls itself).\nRegistered as `AdminPage`. Not for module list/detail pages, which use their\nown page header.\n\n`backLink`, `hideBreadcrumb` and `showDivider` are accepted but currently inert\n(the admin header is commented out mid-migration).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-layout-admin-page.json#/components/app-components-layout-admin-page"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-layout-admin-page.json#/components/app-components-layout-admin-page"
+      }
+    },
+    "app-components-layout-bordered-actions": {
+      "id": "app-components-layout-bordered-actions",
+      "name": "FlotoBorderedActions",
+      "description": "Hover frame used by the form builder: on hover (or when `active`) the block\ngets a dashed outline and an action tab (edit, duplicate, delete) appears\nabove its top-right corner. Leave room above the block for the tab.\n`disabled` turns it into a plain wrapper (e.g. outside builder mode).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-layout-bordered-actions.json#/components/app-components-layout-bordered-actions"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-layout-bordered-actions.json#/components/app-components-layout-bordered-actions"
+      }
+    },
+    "app-components-layout-drawer": {
+      "id": "app-components-layout-drawer",
+      "name": "FlotoDrawer",
+      "description": "Side panel for secondary detail or a short task without leaving the page\n(version history, tool selection, user details). Content scrolls inside the\ndrawer; the `#actions` slot becomes a sticky footer. For a create/edit form\nuse `FlotoDrawerForm`, which adds submit/cancel handling.\n\nExtra attributes (`width`, `placement`, `wrap-style` …) pass through to `MDrawer`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-layout-drawer.json#/components/app-components-layout-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-layout-drawer.json#/components/app-components-layout-drawer"
+      }
+    },
+    "app-components-layout-expand": {
+      "id": "app-components-layout-expand",
+      "name": "FlotoExpand",
+      "description": "Height transition for a single child that is added/removed with `v-if`.\nIt has no state of its own — wrap the element you toggle. When you also want\na trigger and open/closed state, use `FlotoExpandableView`, which is built on this.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-layout-expand.json#/components/app-components-layout-expand"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-layout-expand.json#/components/app-components-layout-expand"
+      }
+    },
+    "app-components-layout-expandable-view": {
+      "id": "app-components-layout-expandable-view",
+      "name": "FlotoExpandableView",
+      "description": "Show/hide a block under a trigger with a height animation (`FlotoExpand`).\nThe trigger slot receives `{ toggle, expand, collapse, expanded }`, so the\ncaller draws its own header. For several sibling sections with one open at a\ntime use `MCollapse`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-layout-expandable-view.json#/components/app-components-layout-expandable-view"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-layout-expandable-view.json#/components/app-components-layout-expandable-view"
+      }
+    },
+    "app-components-layout-module": {
+      "id": "app-components-layout-module",
+      "name": "FlotoModule",
+      "description": "Root wrapper of every module's `main.vue` (`<FlotoModule><RouterView/></FlotoModule>`).\nBefore rendering its default slot it loads the module's translations for the\ncurrent locale plus tenant label overrides (`GET api/public/override/lang/data/{locale}`),\nshowing the `#loading` slot meanwhile. Results are cached per locale + module,\nso remounts render instantly.\n\nOnly for module roots — pages and components never need it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-layout-module.json#/components/app-components-layout-module"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-layout-module.json#/components/app-components-layout-module"
+      }
+    },
+    "app-components-layout-no-scroll": {
+      "id": "app-components-layout-no-scroll",
+      "name": "FlotoFixedView",
+      "description": "Fixed-height page frame (`_base-no-scroll.vue`, registered as\n**`FlotoFixedView`**). It fills its parent and clips overflow, so the page\nitself never scrolls — only regions inside it (wrapped in `FlotoScrollView`)\ndo. That is how list/detail pages keep their header and toolbar pinned while\nthe table scrolls. Nested fixed views can collapse to a single box with\n`flattenNested` (Safari layout cost).\n\nUse as the root of full-height pages; for normal flowing content use nothing.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-layout-no-scroll.json#/components/app-components-layout-no-scroll"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-layout-no-scroll.json#/components/app-components-layout-no-scroll"
+      }
+    },
+    "app-components-layout-page-header": {
+      "id": "app-components-layout-page-header",
+      "name": "FlotoPageHeader",
+      "description": "Header row at the top of every product page and drawer: optional back link,\na title that truncates (with a tooltip carrying the full text), and slots for\nactions, metadata and extra rows. Titles over 100 characters are cut with `...`.\n\nUse it for page/panel titles. For a section heading *inside* a page use plain\ntypography; for a tabbed module header add `FlotoModuleTabs` below it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-layout-page-header.json#/components/app-components-layout-page-header"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-layout-page-header.json#/components/app-components-layout-page-header"
+      }
+    },
+    "app-components-layout-scroll": {
+      "id": "app-components-layout-scroll",
+      "name": "FlotoScrollView",
+      "description": "The product's scroll container (`_base-scroll.vue`, registered as\n**`FlotoScrollView`**): perfect-scrollbar with overlay thumbs that fade in on\nscroll, nested-scroll wheel hand-off, RTL-correct horizontal scrolling and\nauto re-measure when content resizes. Give it a bounded height (flex child or\nexplicit height). Exposes `scrollToTop()`, `update()`, `getScrollElement()`.\n\nUse it for every scrollable panel/page region instead of `overflow: auto`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-layout-scroll.json#/components/app-components-layout-scroll"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-layout-scroll.json#/components/app-components-layout-scroll"
+      }
+    },
+    "app-components-layout-scroll-view": {
+      "id": "app-components-layout-scroll-view",
+      "name": "BaseScrollView",
+      "description": "Legacy vertical-only perfect-scrollbar container (`_base-scroll-view.vue`,\nregistered as **`BaseScrollView`**) with the Vue 2 `vuescroll` feel:\nhorizontal scrolling suppressed, wheel events never propagate to the page.\nExposes `scrollToTop()` and `getScrollElement()`.\n\nNew code should use `FlotoScrollView` (Product/Layout/Scroll), which adds\nfading thumbs, nested-scroll hand-off and RTL support.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-layout-scroll-view.json#/components/app-components-layout-scroll-view"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-layout-scroll-view.json#/components/app-components-layout-scroll-view"
+      }
+    },
+    "app-components-navigation-action-menu-wrapper": {
+      "id": "app-components-navigation-action-menu-wrapper",
+      "name": "FlotoActionMenuWrapper",
+      "description": "Adds keyboard navigation to a \"more actions\" dropdown menu: after the menu\nopens, call `updateMenuItems(menuEl)` (exposed) and ↑/↓/Home/End move the\nhighlight, Enter/Space activate, Esc closes. It renders only a `role=\"menu\"`\nwrapper — the trigger, `MDropdown` and `MMenu` are the caller's (see the\nasset and discovery action menus). Mark the clickable element in an item with\n`id=\"action-menu-child\"`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-navigation-action-menu-wrapper.json#/components/app-components-navigation-action-menu-wrapper"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-navigation-action-menu-wrapper.json#/components/app-components-navigation-action-menu-wrapper"
+      }
+    },
+    "app-components-navigation-anchor-link": {
+      "id": "app-components-navigation-anchor-link",
+      "name": "FlotoAnchorLink",
+      "description": "A link-styled clickable that is not a navigation: it renders\n`<a role=\"button\" tabindex=\"0\">` and fires `click` on mouse, Enter and Space.\nUse it for inline actions in text (\"Show more\", \"Clear all\"). For navigation\nuse `FlotoLink`; for a real button use `MButton`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-navigation-anchor-link.json#/components/app-components-navigation-anchor-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-navigation-anchor-link.json#/components/app-components-navigation-anchor-link"
+      }
+    },
+    "app-components-navigation-app-link": {
+      "id": "app-components-navigation-app-link",
+      "name": "FlotoLink",
+      "description": "In-app navigation (`FlotoLink`, file `_base-app-link.vue`). Renders a\n`RouterLink`, or an `MButton` that pushes the route when `asButton` is set\n(e.g. \"Add Access Scope\" toolbar buttons). All attributes (`to`, `target`,\n`variant` …) pass through. `disabled` blocks navigation and sets\n`aria-disabled`; `target=\"_blank\"` gets `rel=\"noopener noreferrer\"`.\nFor an action that doesn't navigate use `FlotoAnchorLink`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-navigation-app-link.json#/components/app-components-navigation-app-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-navigation-app-link.json#/components/app-components-navigation-app-link"
+      }
+    },
+    "app-components-navigation-back-button": {
+      "id": "app-components-navigation-back-button",
+      "name": "FlotoBackButton",
+      "description": "Small square chevron that returns to the parent page (detail → list, form →\ndetail). It is a `FlotoLink`, so pass `to`. The chevron flips for RTL users.\nSits before a page title.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-navigation-back-button.json#/components/app-components-navigation-back-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-navigation-back-button.json#/components/app-components-navigation-back-button"
+      }
+    },
+    "app-components-navigation-module-tabs": {
+      "id": "app-components-navigation-module-tabs",
+      "name": "FlotoModuleTabs",
+      "description": "Tab strip that switches an admin/list page between ITSM modules (Request,\nProblem, Change, Asset …). Tabs are filtered by the **license** (modules the\ntenant bought), then by `availableModules`, minus `excludedModules`, plus\n`additionalModules`. If the current value is not available it auto-selects\nthe first tab and emits `change`.\n\nStories run with a licensed tenant (Request, Service Catalog, Problem, Change,\nRelease, Asset, CMDB, Contract, Purchase, Project). For generic tabs use `MTab`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-navigation-module-tabs.json#/components/app-components-navigation-module-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-navigation-module-tabs.json#/components/app-components-navigation-module-tabs"
+      }
+    },
+    "app-components-navigation-nav-list": {
+      "id": "app-components-navigation-nav-list",
+      "name": "FlotoNavList",
+      "description": "Grouped, collapsible side-panel list (the dashboard sidebar). Each group header\nshows a chevron, an optional `#group-icon`, the name and an item count; rows\nare drawn by the host through `#row`. Rows are a fixed 34 px and **windowed**,\nso thousands of items stay cheap. Shows `FlotoNoData` when `groups` is empty.\n\nGroups arrive pre-filtered and pre-grouped — search/tab rules belong to the\nhost. For app navigation use the layout sidebar; for flat menus use `MMenu`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-navigation-nav-list.json#/components/app-components-navigation-nav-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-navigation-nav-list.json#/components/app-components-navigation-nav-list"
+      }
+    },
+    "app-components-not-defined-in-the-product-anchor-links": {
+      "id": "app-components-not-defined-in-the-product-anchor-links",
+      "name": "AnchorLinks",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-anchor-links.json#/components/app-components-not-defined-in-the-product-anchor-links"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-anchor-links.json#/components/app-components-not-defined-in-the-product-anchor-links"
+      }
+    },
+    "app-components-not-defined-in-the-product-checkbox": {
+      "id": "app-components-not-defined-in-the-product-checkbox",
+      "name": "Checkbox",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-checkbox.json#/components/app-components-not-defined-in-the-product-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-checkbox.json#/components/app-components-not-defined-in-the-product-checkbox"
+      }
+    },
+    "app-components-not-defined-in-the-product-checkbox-group": {
+      "id": "app-components-not-defined-in-the-product-checkbox-group",
+      "name": "CheckboxGroup",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-checkbox-group.json#/components/app-components-not-defined-in-the-product-checkbox-group"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-checkbox-group.json#/components/app-components-not-defined-in-the-product-checkbox-group"
+      }
+    },
+    "app-components-not-defined-in-the-product-date-time-picker": {
+      "id": "app-components-not-defined-in-the-product-date-time-picker",
+      "name": "DateTimePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-date-time-picker.json#/components/app-components-not-defined-in-the-product-date-time-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-date-time-picker.json#/components/app-components-not-defined-in-the-product-date-time-picker"
+      }
+    },
+    "app-components-not-defined-in-the-product-file-uploader": {
+      "id": "app-components-not-defined-in-the-product-file-uploader",
+      "name": "FileUploader",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-file-uploader.json#/components/app-components-not-defined-in-the-product-file-uploader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-file-uploader.json#/components/app-components-not-defined-in-the-product-file-uploader"
+      }
+    },
+    "app-components-not-defined-in-the-product-item-picker": {
+      "id": "app-components-not-defined-in-the-product-item-picker",
+      "name": "ItemPicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-item-picker.json#/components/app-components-not-defined-in-the-product-item-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-item-picker.json#/components/app-components-not-defined-in-the-product-item-picker"
+      }
+    },
+    "app-components-not-defined-in-the-product-loader": {
+      "id": "app-components-not-defined-in-the-product-loader",
+      "name": "Loader",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-loader.json#/components/app-components-not-defined-in-the-product-loader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-loader.json#/components/app-components-not-defined-in-the-product-loader"
+      }
+    },
+    "app-components-not-defined-in-the-product-skeleton": {
+      "id": "app-components-not-defined-in-the-product-skeleton",
+      "name": "Skeleton",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-skeleton.json#/components/app-components-not-defined-in-the-product-skeleton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-skeleton.json#/components/app-components-not-defined-in-the-product-skeleton"
+      }
+    },
+    "app-components-not-defined-in-the-product-spin": {
+      "id": "app-components-not-defined-in-the-product-spin",
+      "name": "Spin",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-spin.json#/components/app-components-not-defined-in-the-product-spin"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-spin.json#/components/app-components-not-defined-in-the-product-spin"
+      }
+    },
+    "app-components-not-defined-in-the-product-switch": {
+      "id": "app-components-not-defined-in-the-product-switch",
+      "name": "Switch",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-switch.json#/components/app-components-not-defined-in-the-product-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-switch.json#/components/app-components-not-defined-in-the-product-switch"
+      }
+    },
+    "app-components-not-defined-in-the-product-tag-input": {
+      "id": "app-components-not-defined-in-the-product-tag-input",
+      "name": "TagInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-tag-input.json#/components/app-components-not-defined-in-the-product-tag-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-tag-input.json#/components/app-components-not-defined-in-the-product-tag-input"
+      }
+    },
+    "app-components-not-defined-in-the-product-time-input": {
+      "id": "app-components-not-defined-in-the-product-time-input",
+      "name": "TimeInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-time-input.json#/components/app-components-not-defined-in-the-product-time-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-time-input.json#/components/app-components-not-defined-in-the-product-time-input"
+      }
+    },
+    "app-components-not-defined-in-the-product-user-picker": {
+      "id": "app-components-not-defined-in-the-product-user-picker",
+      "name": "UserPicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-not-defined-in-the-product-user-picker.json#/components/app-components-not-defined-in-the-product-user-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-not-defined-in-the-product-user-picker.json#/components/app-components-not-defined-in-the-product-user-picker"
+      }
+    },
+    "app-components-overlays-task-drawer": {
+      "id": "app-components-overlays-task-drawer",
+      "name": "FlotoTaskDrawer",
+      "description": "`FlotoTaskDrawer` opens a task in a 70% drawer: Details (fields, parent\nticket, description), Comments, Work Log, Checklist and Audit Trail tabs,\nwith Reopen / Delete / Cancel actions. Give it a `default-task` (already\nloaded row — My Tasks list) or `task-id` + `parent-id` + `module-name` to\nfetch `GET /<module>/<parentId>/task/<taskId>` when it opens. Open it from\nthe `trigger` slot (`{ open }`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-overlays-task-drawer.json#/components/app-components-overlays-task-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-overlays-task-drawer.json#/components/app-components-overlays-task-drawer"
+      }
+    },
+    "app-components-overlays-user-drawer": {
+      "id": "app-components-overlays-user-drawer",
+      "name": "FlotoUserDrawer",
+      "description": "`FlotoUserDrawer` renders a user's name (optionally with avatar) as a link\nthat opens a 50% drawer with the full profile, recent requests, assets and\nCIs. It fetches the user via `GET user/<id>` (cached). Use it wherever a\nperson is shown in a list or detail header; pass `disabled` for plain text.\nSystem / guest / anonymised users never open.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-overlays-user-drawer.json#/components/app-components-overlays-user-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-overlays-user-drawer.json#/components/app-components-overlays-user-drawer"
+      }
+    },
+    "app-components-pickers-all-pickers": {
+      "id": "app-components-pickers-all-pickers",
+      "name": "AllPickers",
+      "description": "Every data picker in one labelled, form-like grid — a quick visual audit of\nthe whole family (trigger sizes, placeholders, alignment) for designers.\nEach picker is the real product component fed by mocked server data.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-all-pickers.json#/components/app-components-pickers-all-pickers"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-all-pickers.json#/components/app-components-pickers-all-pickers"
+      }
+    },
+    "app-components-pickers-announcement-picker": {
+      "id": "app-components-pickers-announcement-picker",
+      "name": "FlotoAnnouncementPicker",
+      "description": "Picks an announcement. Searches the server as you type (`POST /announcement/info/search/byqual`) and resolves a saved id on first load so the trigger never shows a blank label.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-announcement-picker.json#/components/app-components-pickers-announcement-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-announcement-picker.json#/components/app-components-pickers-announcement-picker"
+      }
+    },
+    "app-components-pickers-approval-status-picker": {
+      "id": "app-components-pickers-approval-status-picker",
+      "name": "FlotoApprovalStatusPicker",
+      "description": "Picks an approval status from a fixed list (Not Requested, Pending, Approved, Rejected, Ignored, Pre-approved, Referred Back). No API call. Use `excludedStatus` to hide states that do not apply.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-approval-status-picker.json#/components/app-components-pickers-approval-status-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-approval-status-picker.json#/components/app-components-pickers-approval-status-picker"
+      }
+    },
+    "app-components-pickers-asset-type-picker": {
+      "id": "app-components-pickers-asset-type-picker",
+      "name": "FlotoAssetTypePicker",
+      "description": "Picks an asset type from the asset-type tree (`GET /asset/assettype`), rooted at `systemName` (default \"Hardware\"). Shows each type's icon. Requires the Asset module to be licensed.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-asset-type-picker.json#/components/app-components-pickers-asset-type-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-asset-type-picker.json#/components/app-components-pickers-asset-type-picker"
+      }
+    },
+    "app-components-pickers-avatar-name": {
+      "id": "app-components-pickers-avatar-name",
+      "name": "FlotoAvatarName",
+      "description": "`FlotoAvatarName` is the option row the user pickers (technician, requester,\nemail) render: avatar, name (ellipsised) and an optional trailing slot for a\nload indicator. It is display-only — use the Technician or Requester Picker to\nchoose a person.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-avatar-name.json#/components/app-components-pickers-avatar-name"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-avatar-name.json#/components/app-components-pickers-avatar-name"
+      }
+    },
+    "app-components-pickers-business-hours-picker": {
+      "id": "app-components-pickers-business-hours-picker",
+      "name": "FlotoBusinessHourPicker",
+      "description": "Picks an SLA business-hours calendar. Loads enabled calendars from `GET /bizHour`. Renders as an input and is searchable by default.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-business-hours-picker.json#/components/app-components-pickers-business-hours-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-business-hours-picker.json#/components/app-components-pickers-business-hours-picker"
+      }
+    },
+    "app-components-pickers-business-service-picker": {
+      "id": "app-components-pickers-business-service-picker",
+      "name": "FlotoBusinessServicePicker",
+      "description": "Picks a business service. Reads the business-service store (`POST /businessservice/search/byqual`); archived saved values are fetched separately and shown disabled.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-business-service-picker.json#/components/app-components-pickers-business-service-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-business-service-picker.json#/components/app-components-pickers-business-service-picker"
+      }
+    },
+    "app-components-pickers-category-picker": {
+      "id": "app-components-pickers-category-picker",
+      "name": "FlotoCategoryPicker",
+      "description": "Picks a ticket category from a tree (`GET /<module>/category`). By default only leaf categories are selectable (hierarchy config, `GET /category/hierarchyManagement`); `fullPath` shows the path under the trigger. For service-catalog categories use the Service Category Picker.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-category-picker.json#/components/app-components-pickers-category-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-category-picker.json#/components/app-components-pickers-category-picker"
+      }
+    },
+    "app-components-pickers-change-type-picker": {
+      "id": "app-components-pickers-change-type-picker",
+      "name": "FlotoChangeTypePicker",
+      "description": "Picks a change type (Standard, Normal, Emergency …). Options come from the change-type store (`POST /change/changetype/search/byqual`). With `mandatory` it selects the first option.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-change-type-picker.json#/components/app-components-pickers-change-type-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-change-type-picker.json#/components/app-components-pickers-change-type-picker"
+      }
+    },
+    "app-components-pickers-ci-type-picker": {
+      "id": "app-components-pickers-ci-type-picker",
+      "name": "FlotoCITypePicker",
+      "description": "Picks a CMDB configuration-item type from the CI-type tree (`GET /cmdb/citype`), rooted at `systemName` (default \"Base CI\").",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-ci-type-picker.json#/components/app-components-pickers-ci-type-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-ci-type-picker.json#/components/app-components-pickers-ci-type-picker"
+      }
+    },
+    "app-components-pickers-date-picker": {
+      "id": "app-components-pickers-date-picker",
+      "name": "FlotoDatePicker",
+      "description": "`FlotoDatePicker` picks a date (and time, by default) in the signed-in\nuser's time zone and emits epoch milliseconds. Typing a date is allowed\n(`inputReadOnly` turns it off). Use `showTime: false` for date-only fields,\n`minDate`/`maxDate` to bound the range, and `appendToBody: false` inside a\npopover so the calendar does not close its host. For times of day use the\nTime Picker; for durations use Day/Time or Estimated Time.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-date-picker.json#/components/app-components-pickers-date-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-date-picker.json#/components/app-components-pickers-date-picker"
+      }
+    },
+    "app-components-pickers-daytime-picker": {
+      "id": "app-components-pickers-daytime-picker",
+      "name": "FlotoDaytimePicker",
+      "description": "`FlotoDaytimePicker` enters a duration as \"number + unit\" (minutes, hours,\ndays …) and emits milliseconds — e.g. SLA targets or reminder offsets. Limit\nthe units with `allowedUnits`. For effort estimates with an inline\nedit/confirm flow use the Estimated Time Picker.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-daytime-picker.json#/components/app-components-pickers-daytime-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-daytime-picker.json#/components/app-components-pickers-daytime-picker"
+      }
+    },
+    "app-components-pickers-department-picker": {
+      "id": "app-components-pickers-department-picker",
+      "name": "FlotoDepartmentPicker",
+      "description": "Picks a department from the organisation tree (`GET /department`). Only leaf departments are selectable unless the hierarchy config (`GET /department/hierarchyManagement`) allows parents.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-department-picker.json#/components/app-components-pickers-department-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-department-picker.json#/components/app-components-pickers-department-picker"
+      }
+    },
+    "app-components-pickers-dropdown-picker": {
+      "id": "app-components-pickers-dropdown-picker",
+      "name": "FlotoDropdownPicker",
+      "description": "`FlotoDropdownPicker` is the base every product picker is built on: a click-\npopover with an option list, optional search, single or multiple selection,\nkeyboard navigation (↑ ↓ Enter) and a replaceable trigger. Use it for a\nshort-to-medium list of choices (lookups, enums). For hierarchical data use\nthe tree pickers (category, department, location); for free text use `MInput`.\n\nOptions are `{ key, text, color?, disabled?, archived? }` (`id`/`value` and\n`name`/`label` also work). Archived options are hidden from the list.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-dropdown-picker.json#/components/app-components-pickers-dropdown-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-dropdown-picker.json#/components/app-components-pickers-dropdown-picker"
+      }
+    },
+    "app-components-pickers-due-date-picker": {
+      "id": "app-components-pickers-due-date-picker",
+      "name": "FlotoDueDatePicker",
+      "description": "`FlotoDueDatePicker` shows a ticket's due time as a live countdown (\"Due in\n1 day 2 hours\", red when overdue) and lets the user change it from a calendar\n(pencil icon). The counter pauses when the ticket's status (`statusId`) is a\npaused/stopped status of `moduleName` (from the status store).\n`compactView` is the Kanban-card form; `asDropdown` the header tile.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-due-date-picker.json#/components/app-components-pickers-due-date-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-due-date-picker.json#/components/app-components-pickers-due-date-picker"
+      }
+    },
+    "app-components-pickers-email-picker": {
+      "id": "app-components-pickers-email-picker",
+      "name": "FlotoEmailPicker",
+      "description": "`FlotoEmailPicker` is the \"To : / Cc :\" recipient field of the reply and\nnotification composers. Each address becomes a removable chip; typing\nsuggests known users (`POST /requester/search/email`) and any valid address is\naccepted on Enter, Tab or blur. `ccEmail` renders the Cc row. For non-email\nfree-text chips use Tags Input.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-email-picker.json#/components/app-components-pickers-email-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-email-picker.json#/components/app-components-pickers-email-picker"
+      }
+    },
+    "app-components-pickers-estimated-time-picker": {
+      "id": "app-components-pickers-estimated-time-picker",
+      "name": "FlotoEstimatedTimePicker",
+      "description": "`FlotoEstimatedTimePicker` captures an effort estimate (hours by default) and\nemits milliseconds. On detail pages it shows the formatted value and switches\nto \"number + unit\" with ✓ / ✕ when clicked; with `asInput` it is a plain form\nfield. Use `allowedUnits` / `additionalUnits` to offer minutes or days.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-estimated-time-picker.json#/components/app-components-pickers-estimated-time-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-estimated-time-picker.json#/components/app-components-pickers-estimated-time-picker"
+      }
+    },
+    "app-components-pickers-impact-picker": {
+      "id": "app-components-pickers-impact-picker",
+      "name": "FlotoImpactPicker",
+      "description": "Picks a ticket impact. Options come from the impact store (`GET /impact/list`, shared fixture). With `mandatory` an empty value is replaced by the default impact.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-impact-picker.json#/components/app-components-pickers-impact-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-impact-picker.json#/components/app-components-pickers-impact-picker"
+      }
+    },
+    "app-components-pickers-location-picker": {
+      "id": "app-components-pickers-location-picker",
+      "name": "FlotoLocationPicker",
+      "description": "Picks a location from the site tree (`GET /location`), e.g. country → office. Leaf-only selection follows the hierarchy config (`GET /location/hierarchyManagement`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-location-picker.json#/components/app-components-pickers-location-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-location-picker.json#/components/app-components-pickers-location-picker"
+      }
+    },
+    "app-components-pickers-picker-trigger": {
+      "id": "app-components-pickers-picker-trigger",
+      "name": "FlotoDropdownTrigger",
+      "description": "`FlotoDropdownTrigger` is the labelled \"icon + label + value\" trigger used on\nticket detail headers and cards. It is not a picker on its own: pass it to a\npicker's `#trigger` slot (`v-bind=\"slotData\"` gives it `currentItem` and\n`toggle`). The icon tile takes the selected option's colour. `compactView`\nshrinks it to an icon with a tooltip (Kanban cards).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-picker-trigger.json#/components/app-components-pickers-picker-trigger"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-picker-trigger.json#/components/app-components-pickers-picker-trigger"
+      }
+    },
+    "app-components-pickers-priority-picker": {
+      "id": "app-components-pickers-priority-picker",
+      "name": "FlotoPriorityPicker",
+      "description": "Picks a ticket priority. Options load from `/priority/list` (mocked here with\nthe shared `PRIORITIES` fixture) and render through `FlotoDropdownPicker`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-priority-picker.json#/components/app-components-pickers-priority-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-priority-picker.json#/components/app-components-pickers-priority-picker"
+      }
+    },
+    "app-components-pickers-project-type-picker": {
+      "id": "app-components-pickers-project-type-picker",
+      "name": "FlotoProjectTypePicker",
+      "description": "Picks a project type. Options come from the project-type store (`POST /project/projecttype/search/byqual`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-project-type-picker.json#/components/app-components-pickers-project-type-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-project-type-picker.json#/components/app-components-pickers-project-type-picker"
+      }
+    },
+    "app-components-pickers-reason-type-picker": {
+      "id": "app-components-pickers-reason-type-picker",
+      "name": "FlotoReasonTypePicker",
+      "description": "Picks the reason for a change. Options come from the reason-type store (`POST /change/reasontype/search/byqual`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-reason-type-picker.json#/components/app-components-pickers-reason-type-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-reason-type-picker.json#/components/app-components-pickers-reason-type-picker"
+      }
+    },
+    "app-components-pickers-requester-email": {
+      "id": "app-components-pickers-requester-email",
+      "name": "FlotoRequesterEmail",
+      "description": "`FlotoRequesterEmail` is the requester field on the create-ticket form: type a\nname or email and pick a match (`POST /requester/search/email`, 2+ characters).\nAn unknown value is kept as typed and, with `showHint`, offers to create the\nrequester. The funnel button opens the advanced user-selection drawer.\nUse the Requester Picker when only existing requesters may be chosen.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-requester-email.json#/components/app-components-pickers-requester-email"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-requester-email.json#/components/app-components-pickers-requester-email"
+      }
+    },
+    "app-components-pickers-requester-group-picker": {
+      "id": "app-components-pickers-requester-group-picker",
+      "name": "FlotoRequesterGroupPicker",
+      "description": "Picks a requester group. Options come from the user-group store (`GET /requester/group/list`). For technician groups use the Technician Group Picker.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-requester-group-picker.json#/components/app-components-pickers-requester-group-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-requester-group-picker.json#/components/app-components-pickers-requester-group-picker"
+      }
+    },
+    "app-components-pickers-requester-picker": {
+      "id": "app-components-pickers-requester-picker",
+      "name": "FlotoRequesterPicker",
+      "description": "Picks a requester. Searches the server (`POST /requester/search/byqual`) when opened and as you type; supports multiple selection and an advanced-search drawer.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-requester-picker.json#/components/app-components-pickers-requester-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-requester-picker.json#/components/app-components-pickers-requester-picker"
+      }
+    },
+    "app-components-pickers-risk-type-picker": {
+      "id": "app-components-pickers-risk-type-picker",
+      "name": "FlotoRiskTypePicker",
+      "description": "Picks a change risk level; each option carries its colour dot. Options come from the risk-type store (`POST /change/risktype/search/byqual`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-risk-type-picker.json#/components/app-components-pickers-risk-type-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-risk-type-picker.json#/components/app-components-pickers-risk-type-picker"
+      }
+    },
+    "app-components-pickers-role-picker": {
+      "id": "app-components-pickers-role-picker",
+      "name": "FlotoRolePicker",
+      "description": "Picks a user role. Loads roles from `POST /role/search/byqual`; pass `roles` to supply them yourself. With `mandatory` the default role is selected.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-role-picker.json#/components/app-components-pickers-role-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-role-picker.json#/components/app-components-pickers-role-picker"
+      }
+    },
+    "app-components-pickers-service-category-picker": {
+      "id": "app-components-pickers-service-category-picker",
+      "name": "FlotoServiceCategoryPicker",
+      "description": "Picks a service-catalog category as a flat list (`GET /service_catalog/category`). For ticket categories (a tree) use the Category Picker.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-service-category-picker.json#/components/app-components-pickers-service-category-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-service-category-picker.json#/components/app-components-pickers-service-category-picker"
+      }
+    },
+    "app-components-pickers-source-picker": {
+      "id": "app-components-pickers-source-picker",
+      "name": "FlotoSourcePicker",
+      "description": "Picks how a ticket arrived (Email, Portal, Phone …). Reads the source store, which the app warms at sign-in (`GET /source/list`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-source-picker.json#/components/app-components-pickers-source-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-source-picker.json#/components/app-components-pickers-source-picker"
+      }
+    },
+    "app-components-pickers-status-picker": {
+      "id": "app-components-pickers-status-picker",
+      "name": "FlotoStatusPicker",
+      "description": "Picks a ticket status for a module (`moduleName`). Reads the status store (`GET /<module>/status/list`). Supports `excludedStatus`, `allowedStatus` and a `stage` filter.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-status-picker.json#/components/app-components-pickers-status-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-status-picker.json#/components/app-components-pickers-status-picker"
+      }
+    },
+    "app-components-pickers-support-level-picker": {
+      "id": "app-components-pickers-support-level-picker",
+      "name": "FlotoSupportLevelPicker",
+      "description": "Picks a support tier (Tier 0–4) from a fixed list. No API call.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-support-level-picker.json#/components/app-components-pickers-support-level-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-support-level-picker.json#/components/app-components-pickers-support-level-picker"
+      }
+    },
+    "app-components-pickers-tags-input": {
+      "id": "app-components-pickers-tags-input",
+      "name": "FlotoTagsInput",
+      "description": "`FlotoTagsInput` is the form-field version of the tags control: chips and an\nalways-visible input in one bordered box; Enter adds the text, Backspace on\nan empty input removes the last chip. Suggestions come from existing tags\n(`GET /public/searchTags`). `compact` fits table cells / filters.\nFor a detail-sidebar list with a \"+\" button use Tags Picker.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-tags-input.json#/components/app-components-pickers-tags-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-tags-input.json#/components/app-components-pickers-tags-input"
+      }
+    },
+    "app-components-pickers-tags-picker": {
+      "id": "app-components-pickers-tags-picker",
+      "name": "FlotoTagsPicker",
+      "description": "`FlotoTagsPicker` shows a ticket's tags as chips with a \"+\" button that opens\nan inline input with suggestions from existing tags (`GET /public/searchTags`).\nUsed in detail sidebars. `type: 'email'` turns it into an email list; `maxVisible`\ncollapses extra chips into \"+N\". For an always-visible input in a form, use Tags Input.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-tags-picker.json#/components/app-components-pickers-tags-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-tags-picker.json#/components/app-components-pickers-tags-picker"
+      }
+    },
+    "app-components-pickers-target-environment-picker": {
+      "id": "app-components-pickers-target-environment-picker",
+      "name": "FlotoTargetEnvironmentPicker",
+      "description": "Picks the environment a change targets. Searches the server as you type (`POST /change/targetenvironment/search/byqual`). Renders as an input.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-target-environment-picker.json#/components/app-components-pickers-target-environment-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-target-environment-picker.json#/components/app-components-pickers-target-environment-picker"
+      }
+    },
+    "app-components-pickers-task-type-picker": {
+      "id": "app-components-pickers-task-type-picker",
+      "name": "FlotoTaskTypePicker",
+      "description": "Picks a task type. Options come from the task store (`POST /tasktype/search/byqual`). With `mandatory` it defaults to \"Implementation\".",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-task-type-picker.json#/components/app-components-pickers-task-type-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-task-type-picker.json#/components/app-components-pickers-task-type-picker"
+      }
+    },
+    "app-components-pickers-technician-group-picker": {
+      "id": "app-components-pickers-technician-group-picker",
+      "name": "FlotoTechnicianGroupPicker",
+      "description": "Picks a technician (support) group. Options come from the user-group store (`POST /technician/group/search/byqual`). Can highlight a `suggestedValue`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-technician-group-picker.json#/components/app-components-pickers-technician-group-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-technician-group-picker.json#/components/app-components-pickers-technician-group-picker"
+      }
+    },
+    "app-components-pickers-technician-picker": {
+      "id": "app-components-pickers-technician-picker",
+      "name": "FlotoTechnicianPicker",
+      "description": "Picks a technician (with avatar). Reads the technician store (`GET /technician/list`) plus `/technician/active/list` for availability. Supports group scoping (`groupId`), `excludeIds` and an advanced-search drawer.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-technician-picker.json#/components/app-components-pickers-technician-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-technician-picker.json#/components/app-components-pickers-technician-picker"
+      }
+    },
+    "app-components-pickers-template-picker": {
+      "id": "app-components-pickers-template-picker",
+      "name": "FlotoTemplatePicker",
+      "description": "Picks a ticket template for a module (`POST /<module>/template/search/byqual`, enabled only). Emits `templateSelected` with the full template.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-template-picker.json#/components/app-components-pickers-template-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-template-picker.json#/components/app-components-pickers-template-picker"
+      }
+    },
+    "app-components-pickers-time-picker": {
+      "id": "app-components-pickers-time-picker",
+      "name": "FlotoTimePicker",
+      "description": "`FlotoTimePicker` picks a time of day (e.g. business-hour start/end) through\nthe UI library's `MTimePicker`, in the organisation's time format. Typing is\nallowed unless `inputReadOnly`. Other `MTimePicker` props (`format`,\n`minuteStep`, `disabled` …) pass straight through. For a full timestamp use\nthe Date Picker.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-time-picker.json#/components/app-components-pickers-time-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-time-picker.json#/components/app-components-pickers-time-picker"
+      }
+    },
+    "app-components-pickers-time-zone-picker": {
+      "id": "app-components-pickers-time-zone-picker",
+      "name": "FlotoTimeZonePicker",
+      "description": "Picks a time zone. Reads the time-zone store (`GET /public/supported/timezones`). When `disabled` or `onlyText` it renders the label as plain text.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-time-zone-picker.json#/components/app-components-pickers-time-zone-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-time-zone-picker.json#/components/app-components-pickers-time-zone-picker"
+      }
+    },
+    "app-components-pickers-transition-model-picker": {
+      "id": "app-components-pickers-transition-model-picker",
+      "name": "FlotoTransitionModelPicker",
+      "description": "Picks a transition (change) model for a module (`POST /transitionModel/search/byqual`). Optionally scoped to a service catalog via `serviceCatalogId`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-transition-model-picker.json#/components/app-components-pickers-transition-model-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-transition-model-picker.json#/components/app-components-pickers-transition-model-picker"
+      }
+    },
+    "app-components-pickers-trigger-view": {
+      "id": "app-components-pickers-trigger-view",
+      "name": "FlotoTriggerView",
+      "description": "`TriggerView` is the read-only twin of the Picker Trigger: the same\n\"icon + label + value\" layout for a field that cannot be changed (no arrow,\nno click). Use it next to Picker Triggers on a detail header so read-only\nfields line up; use the Picker Trigger when the value is editable.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-trigger-view.json#/components/app-components-pickers-trigger-view"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-trigger-view.json#/components/app-components-pickers-trigger-view"
+      }
+    },
+    "app-components-pickers-uc-escalation-level-picker": {
+      "id": "app-components-pickers-uc-escalation-level-picker",
+      "name": "FlotoUCEscalationLevelPicker",
+      "description": "Picks an underpinning-contract resolution escalation level (Level 1–5). Fixed list, no API call.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-uc-escalation-level-picker.json#/components/app-components-pickers-uc-escalation-level-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-uc-escalation-level-picker.json#/components/app-components-pickers-uc-escalation-level-picker"
+      }
+    },
+    "app-components-pickers-uc-response-escalation-level-picker": {
+      "id": "app-components-pickers-uc-response-escalation-level-picker",
+      "name": "FlotoUCResponseEscalationLevelPicker",
+      "description": "Picks an underpinning-contract response escalation level (Level 1–5). Fixed list, no API call.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-uc-response-escalation-level-picker.json#/components/app-components-pickers-uc-response-escalation-level-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-uc-response-escalation-level-picker.json#/components/app-components-pickers-uc-response-escalation-level-picker"
+      }
+    },
+    "app-components-pickers-urgency-picker": {
+      "id": "app-components-pickers-urgency-picker",
+      "name": "FlotoUrgencyPicker",
+      "description": "Picks a ticket urgency. Options come from the urgency store (`GET /urgency/list`, shared fixture). With `mandatory` an empty value becomes the default urgency.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-urgency-picker.json#/components/app-components-pickers-urgency-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-urgency-picker.json#/components/app-components-pickers-urgency-picker"
+      }
+    },
+    "app-components-pickers-user-group-picker": {
+      "id": "app-components-pickers-user-group-picker",
+      "name": "FlotoUserGroupPicker",
+      "description": "Picks any user group (technician or requester). Options come from the user-group store (`GET /group/list`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-pickers-user-group-picker.json#/components/app-components-pickers-user-group-picker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-pickers-user-group-picker.json#/components/app-components-pickers-user-group-picker"
+      }
+    },
+    "app-components-search-search-bar": {
+      "id": "app-components-search-search-bar",
+      "name": "FlotoSearchBar",
+      "description": "`FlotoSearchBar` is the list-page search: free-text keywords plus (unless\n`only-keywords`) field qualifications built from the module's form\n(Subject, Priority, Requester …). It emits the server-ready qualification on\n`change` — wire it as `@change=\"handleSearchChange($event, refreshList)\"`\ninside `FlotoCrudContainer`'s `#add-controls`. There is no debounce: a\ncriterion is committed on Enter / selection, never per keystroke. For a\nsimple local filter box use `MInput` with a search prefix icon.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-search-search-bar.json#/components/app-components-search-search-bar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-search-search-bar.json#/components/app-components-search-search-bar"
+      }
+    },
+    "app-components-search-search-selector": {
+      "id": "app-components-search-search-selector",
+      "name": "FlotoSearchSelector",
+      "description": "`FlotoSearchSelector` is the saved-search (\"view\") switcher at the top of a\nlist page: a dropdown of the module's saved searches with an inline filter,\npin-as-default and delete for user-owned searches. It reads the page store\n(`<module>Searches`) and falls back to `availableSearches`. With\n`persist-search` off it simply emits `change` with the chosen search.\nPair it with `FlotoSearchBar` for ad-hoc criteria.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-search-search-selector.json#/components/app-components-search-search-selector"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-search-search-selector.json#/components/app-components-search-search-selector"
+      }
+    },
+    "app-components-third-party-dynamic-scroller": {
+      "id": "app-components-third-party-dynamic-scroller",
+      "name": "DynamicDemo",
+      "description": "**Third-party** (vue-virtual-scroller), registered globally in `src/plugins.js`.\n`DynamicScroller` is the virtual list for rows of different heights: each row\nis a `DynamicScrollerItem` that measures itself. The product uses it in large\npickers, e.g. `data-picker/option-picker/requester-email-selector.vue`, with\n`min-item-size=\"54\"`, `key-field=\"key\"` and `:emit-update=\"false\"`.\n\nNot restyled by the design system: the rows inside it are product components.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-third-party-dynamic-scroller.json#/components/app-components-third-party-dynamic-scroller"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-third-party-dynamic-scroller.json#/components/app-components-third-party-dynamic-scroller"
+      }
+    },
+    "app-components-third-party-dynamic-scroller-item": {
+      "id": "app-components-third-party-dynamic-scroller-item",
+      "name": "DynamicDemo",
+      "description": "**Third-party** (vue-virtual-scroller), registered globally in `src/plugins.js`.\n`DynamicScrollerItem` wraps each row inside a `DynamicScroller` and re-measures\nit when its `size-dependencies` change (here: the name and the optional\ndepartment line). The product passes `:item`, `:active` and\n`:size-dependencies=\"[item.text || item.name || item.label]\"`.\n\nNot restyled by the design system: the rows inside it are product components.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-third-party-dynamic-scroller-item.json#/components/app-components-third-party-dynamic-scroller-item"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-third-party-dynamic-scroller-item.json#/components/app-components-third-party-dynamic-scroller-item"
+      }
+    },
+    "app-components-third-party-recycle-scroller": {
+      "id": "app-components-third-party-recycle-scroller",
+      "name": "RecycleDemo",
+      "description": "**Third-party** (vue-virtual-scroller), registered globally in `src/plugins.js`.\n`RecycleScroller` renders only the rows in view and reuses them while scrolling,\nso a tree with thousands of nodes stays fast. The product uses it in\n`components/hierarchy/InfiniteTree.vue` (category, location and department\ntrees) with a fixed row height and `buffer=\"500\"`.\n\nNot restyled by the design system: the rows inside it are product components.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-third-party-recycle-scroller.json#/components/app-components-third-party-recycle-scroller"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-third-party-recycle-scroller.json#/components/app-components-third-party-recycle-scroller"
+      }
+    },
+    "app-components-utilities-shortcut-handler": {
+      "id": "app-components-utilities-shortcut-handler",
+      "name": "FlotoShortcutHandler",
+      "description": "App-level keyboard shortcut host (mounted once in the main and support-portal\nlayouts). It binds every shortcut in `SHORTCUT_MAP` the user may use —\nfiltered by license, allowed modules and the **Keyboard shortcuts**\npreference — via Mousetrap, and turns each key press into an emitter command\n(`create_request`, `show_shortcut_help`, `next-page` …) that pages listen for.\nRoute shortcuts (`c r` → create request) navigate directly. It also renders\nthe single shortcuts-help popover (`emitter.emit('show_shortcut_popover')`).\n\nPurely technical: it has no UI of its own. This demo logs the commands it emits.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-utilities-shortcut-handler.json#/components/app-components-utilities-shortcut-handler"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-utilities-shortcut-handler.json#/components/app-components-utilities-shortcut-handler"
+      }
+    },
+    "app-components-utilities-theme-component": {
+      "id": "app-components-utilities-theme-component",
+      "name": "FlotoThemeComponent",
+      "description": "Applies the tenant's **brand colour palette** (Admin → Organization → Theme)\nto the whole app: it writes a `<style id=\"custom-theme-style-tag\">` at the end\nof `<head>` with the `--primary`, `--primary-alt`, button and link variables\nfor light and dark themes (derived hover/contrast colours included), keeps\nthat tag last so it wins the cascade, and updates `<meta name=\"theme-color\">`.\n`?colorpalette=` in the route previews an unsaved palette.\n\nMounted once per portal layout (`technician-portal`, `support-portal`); this\ndemo sets the branding store and removes the style tag when it unmounts.",
+      "docgen": {
+        "$ref": "../services/core/docgen/app-components-utilities-theme-component.json#/components/app-components-utilities-theme-component"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/app-components-utilities-theme-component.json#/components/app-components-utilities-theme-component"
+      }
+    },
+    "patterns-confirmation-feedback": {
+      "id": "patterns-confirmation-feedback",
+      "name": "MAlert",
+      "description": "Four ways to tell the user something: toast (`message`), notification,\nconfirm dialog and inline alert. All come from `@ui/services` / `MAlert`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-confirmation-feedback.json#/components/patterns-confirmation-feedback"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-confirmation-feedback.json#/components/patterns-confirmation-feedback"
+      }
+    },
+    "patterns-detail-page": {
+      "id": "patterns-detail-page",
+      "name": "FlotoFormItemReadOnly",
+      "description": "Ticket detail layout: header with the ticket ID, title and actions; the\ndescription and a Conversation / Activity tab area; and a read-only\nproperties side panel built from `FlotoFormItemReadOnly`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-detail-page.json#/components/patterns-detail-page"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-detail-page.json#/components/patterns-detail-page"
+      },
+      "docs": {
+        "patterns-detail-page--docs": {
+          "id": "patterns-detail-page--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/patterns-detail-page.json#/components/patterns-detail-page/docs/patterns-detail-page--docs"
+          },
+          "summary": "# Detail Page The record view for a ticket (incident, service request, problem, change). I..."
+        }
+      }
+    },
+    "patterns-empty-loading-error-states": {
+      "id": "patterns-empty-loading-error-states",
+      "name": "FlotoContentLoader",
+      "description": "Every data region has four states: loading, loaded, empty and error.\n`FlotoContentLoader` handles loading (with a skeleton matching the final\nlayout), `FlotoNoData` the empty state and `FlotoLoadError` failures.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-empty-loading-error-states.json#/components/patterns-empty-loading-error-states"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-empty-loading-error-states.json#/components/patterns-empty-loading-error-states"
+      },
+      "docs": {
+        "patterns-empty-loading-error-states--docs": {
+          "id": "patterns-empty-loading-error-states--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/patterns-empty-loading-error-states.json#/components/patterns-empty-loading-error-states/docs/patterns-empty-loading-error-states--docs"
+          },
+          "summary": "# Empty, Loading & Error States Any region that fetches data can be **loading**, **loaded*..."
+        }
+      }
+    },
+    "patterns-form-page": {
+      "id": "patterns-form-page",
+      "name": "FlotoForm",
+      "description": "A complete \"Create Incident\" page: `FlotoPageHeader` + `FlotoForm` with\n`FlotoFormItem` fields, ITSM pickers and the submit bar. `FlotoForm`\nvalidates every field (vee-validate) before emitting `submit`, and shows the\nstandard \"Validation failed\" notification when something is missing.",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-form-page.json#/components/patterns-form-page"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-form-page.json#/components/patterns-form-page"
+      },
+      "docs": {
+        "patterns-form-page--docs": {
+          "id": "patterns-form-page--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/patterns-form-page.json#/components/patterns-form-page/docs/patterns-form-page--docs"
+          },
+          "summary": "# Form Page A full-page create form — here *Create Incident*. Use this composition for any..."
+        }
+      }
+    }
+  },
+  "meta": {
+    "docgen": "vue-component-meta",
+    "durationMs": 0
+  }
+}

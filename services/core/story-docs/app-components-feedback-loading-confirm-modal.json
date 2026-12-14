@@ -1,0 +1,51 @@
+{
+  "components": {
+    "app-components-feedback-loading-confirm-modal": {
+      "id": "app-components-feedback-loading-confirm-modal",
+      "name": "FlotoConfirmModal",
+      "path": "./stories/product/feedback/ConfirmModal.stories.js",
+      "stories": {
+        "app-components-feedback-loading-confirm-modal--playground": {
+          "id": "app-components-feedback-loading-confirm-modal--playground",
+          "name": "Playground"
+        },
+        "app-components-feedback-loading-confirm-modal--open": {
+          "id": "app-components-feedback-loading-confirm-modal--open",
+          "name": "Open",
+          "description": "Opened on load."
+        },
+        "app-components-feedback-loading-confirm-modal--processing": {
+          "id": "app-components-feedback-loading-confirm-modal--processing",
+          "name": "Processing",
+          "description": "`processing` shows a loading Yes button and hides No."
+        },
+        "app-components-feedback-loading-confirm-modal--restore": {
+          "id": "app-components-feedback-loading-confirm-modal--restore",
+          "name": "Restore",
+          "description": "Non-destructive confirmation (restore a workflow version)."
+        },
+        "app-components-feedback-loading-confirm-modal--custom-actions": {
+          "id": "app-components-feedback-loading-confirm-modal--custom-actions",
+          "name": "Custom actions",
+          "description": "`#actions` slot replaces the default Yes/No footer."
+        },
+        "app-components-feedback-loading-confirm-modal--confirm-flow": {
+          "id": "app-components-feedback-loading-confirm-modal--confirm-flow",
+          "name": "Confirm flow",
+          "description": "Open → Yes emits `confirm` and closes."
+        },
+        "app-components-feedback-loading-confirm-modal--cancel-flow": {
+          "id": "app-components-feedback-loading-confirm-modal--cancel-flow",
+          "name": "Cancel flow",
+          "description": "Open → No emits `cancel`."
+        },
+        "app-components-feedback-loading-confirm-modal--all-variants": {
+          "id": "app-components-feedback-loading-confirm-modal--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

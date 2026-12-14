@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";var t,n=e((()=>{t={name:`asset-management`,translationKey:`asset-management-module`,routePrefix:`asset-management`,routeNamePrefix:`admin.asset-management`,directRoutesAvailable:!1}}));export{n,t};

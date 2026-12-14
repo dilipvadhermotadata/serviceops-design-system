@@ -1,0 +1,25 @@
+{
+  "components": {
+    "foundation-elevation-radius": {
+      "id": "foundation-elevation-radius",
+      "name": "Elevation&Radius",
+      "path": "./stories/foundations/ElevationRadius.stories.js",
+      "stories": {
+        "foundation-elevation-radius--shadows": {
+          "id": "foundation-elevation-radius--shadows",
+          "name": "Shadows"
+        },
+        "foundation-elevation-radius--radius": {
+          "id": "foundation-elevation-radius--radius",
+          "name": "Radius"
+        },
+        "foundation-elevation-radius--borders": {
+          "id": "foundation-elevation-radius--borders",
+          "name": "Borders",
+          "description": "Borders as the components actually draw them."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

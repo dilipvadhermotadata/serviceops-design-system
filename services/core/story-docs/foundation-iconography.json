@@ -1,0 +1,22 @@
+{
+  "components": {
+    "foundation-iconography": {
+      "id": "foundation-iconography",
+      "name": "MIcon",
+      "path": "./stories/foundations/Iconography.stories.js",
+      "stories": {
+        "foundation-iconography--explorer": {
+          "id": "foundation-iconography--explorer",
+          "name": "Explorer",
+          "description": "Searchable catalogue of every registered icon."
+        },
+        "foundation-iconography--sizes-and-states": {
+          "id": "foundation-iconography--sizes-and-states",
+          "name": "Sizes & props",
+          "description": "Sizes and the transform props MIcon supports."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

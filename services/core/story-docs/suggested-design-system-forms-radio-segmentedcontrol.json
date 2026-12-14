@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-forms-radio-segmentedcontrol": {
+      "id": "suggested-design-system-forms-radio-segmentedcontrol",
+      "name": "Radio&SegmentedControl",
+      "path": "./stories/suggested/Radio.stories.js",
+      "stories": {
+        "suggested-design-system-forms-radio-segmentedcontrol--spec": {
+          "id": "suggested-design-system-forms-radio-segmentedcontrol--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

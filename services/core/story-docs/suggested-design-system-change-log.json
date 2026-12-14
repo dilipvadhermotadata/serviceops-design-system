@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-change-log": {
+      "id": "suggested-design-system-change-log",
+      "name": "Changelog",
+      "path": "./stories/suggested/ChangeLog.stories.js",
+      "stories": {
+        "suggested-design-system-change-log--log": {
+          "id": "suggested-design-system-change-log--log",
+          "name": "Change log"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-data-display-accordion": {
+      "id": "suggested-design-system-data-display-accordion",
+      "name": "Accordion",
+      "path": "./stories/suggested/Accordion.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/Accordion.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/Accordion.stories.js:\nimport spec from '../_proposed/specs/Accordion'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Data display/Accordion',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

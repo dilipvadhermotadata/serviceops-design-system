@@ -1,0 +1,50 @@
+{
+  "components": {
+    "components-list": {
+      "id": "components-list",
+      "name": "MList",
+      "path": "./stories/components/data-display/List.stories.js",
+      "stories": {
+        "components-list--playground": {
+          "id": "components-list--playground",
+          "name": "Playground"
+        },
+        "components-list--with-avatar-and-actions": {
+          "id": "components-list--with-avatar-and-actions",
+          "name": "With Avatar And Actions"
+        },
+        "components-list--vertical": {
+          "id": "components-list--vertical",
+          "name": "Vertical"
+        },
+        "components-list--loading": {
+          "id": "components-list--loading",
+          "name": "Loading"
+        },
+        "components-list--empty": {
+          "id": "components-list--empty",
+          "name": "Empty"
+        },
+        "components-list--header-and-footer": {
+          "id": "components-list--header-and-footer",
+          "name": "Header And Footer"
+        },
+        "components-list--grid-layout": {
+          "id": "components-list--grid-layout",
+          "name": "Grid Layout"
+        },
+        "components-list--paginated": {
+          "id": "components-list--paginated",
+          "name": "Paginated",
+          "description": "Interaction: pagination moves to page 2 and shows the next rows."
+        },
+        "components-list--all-variants": {
+          "id": "components-list--all-variants",
+          "name": "All Variants",
+          "description": "Bordered, layout, split and pagination, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

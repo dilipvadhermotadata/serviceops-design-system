@@ -1,0 +1,32 @@
+{
+  "components": {
+    "patterns-empty-loading-error-states": {
+      "id": "patterns-empty-loading-error-states",
+      "name": "FlotoContentLoader",
+      "path": "./stories/patterns/States.stories.js",
+      "stories": {
+        "patterns-empty-loading-error-states--lifecycle": {
+          "id": "patterns-empty-loading-error-states--lifecycle",
+          "name": "Lifecycle (interactive)",
+          "description": "The full lifecycle of a list: switch the simulated response, then Reload."
+        },
+        "patterns-empty-loading-error-states--empty-states": {
+          "id": "patterns-empty-loading-error-states--empty-states",
+          "name": "Empty states",
+          "description": "`FlotoNoData` variants."
+        },
+        "patterns-empty-loading-error-states--skeletons": {
+          "id": "patterns-empty-loading-error-states--skeletons",
+          "name": "Skeletons",
+          "description": "`FlotoContentLoader` skeletons. Pick the one that matches the final layout."
+        },
+        "patterns-empty-loading-error-states--error-states": {
+          "id": "patterns-empty-loading-error-states--error-states",
+          "name": "Error states",
+          "description": "`FlotoLoadError` variants."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,16 @@
+{
+  "components": {
+    "design-system-audit-colours": {
+      "id": "design-system-audit-colours",
+      "name": "Colours",
+      "path": "./stories/audit/Colours.stories.js",
+      "stories": {
+        "design-system-audit-colours--colours": {
+          "id": "design-system-audit-colours--colours",
+          "name": "Colours"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

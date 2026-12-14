@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-technician-group-picker": {
+      "id": "app-components-pickers-technician-group-picker",
+      "name": "FlotoTechnicianGroupPicker",
+      "path": "./stories/product/pickers/TechnicianGroupPicker.stories.js",
+      "description": "Picks a technician (support) group. Options come from the user-group store (`POST /technician/group/search/byqual`). Can highlight a `suggestedValue`.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/TechnicianGroupPicker.stories.js: (10:0)\n> 10 | const meta = {\n     | ^\n\n./stories/product/pickers/TechnicianGroupPicker.stories.js:\nimport FlotoTechnicianGroupPicker from '@components/data-picker/_base-technician-group-picker.vue'\r\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\r\nimport { withPickerStores } from '@sb/picker-stores'\r\nimport { renderPicker, openAndSee } from './_helpers'\r\nimport { autoVariants } from '../../_shared/AutoVariants'\r\n\r\n/**\r\n * Picks a technician (support) group. Options come from the user-group store (`POST /technician/group/search/byqual`). Can highlight a `suggestedValue`.\r\n */\r\nconst meta = {\r\n  title: 'App Components/Pickers/Technician Group Picker',\r\n  component: FlotoTechnicianGroupPicker,\r\n  decorators: [withPickerStores],\r\n  parameters: { mockApi: PICKER_ROUTES },\r\n  argTypes: {\r\n    modelValue: { control: 'object', description: 'Selected key (array when `multiple`).' },\r\n    multiple: { control: 'boolean' },\r\n    disabled: { control: 'boolean' },\r\n    asInput: { control: 'boolean', description: 'Render the trigger as a form input.' },\r\n    placeholder: { control: 'text' },\r\n    suggestedValue: { control: 'number' },\r\n    mandatorySelection: { control: 'boolean' },\r\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\r\n  },\r\n  args: {},\r\n  render: renderPicker(FlotoTechnicianGroupPicker),\r\n}\r\nexport default meta\r\n\r\nexport const Default = {}\r\nexport const Preselected = { args: { modelValue: 2 } }\r\nexport const Multiple = { args: { multiple: true, modelValue: [1, 3] } }\r\nexport const Disabled = { args: { disabled: true, modelValue: 2 } }\r\n\r\n/** Opens the picker and checks the mocked options are listed. */\r\nexport const OpenAndSeeOptions = { play: openAndSee('Network Team') }\r\n\r\n/** Every variant this component offers, with how often the product uses each one. */\r\nexport const AllVariants = autoVariants(meta, 'FlotoTechnicianGroupPicker')\r\n"
+      }
+    }
+  }
+}

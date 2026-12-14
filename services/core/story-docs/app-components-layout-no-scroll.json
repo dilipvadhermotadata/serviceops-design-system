@@ -1,0 +1,32 @@
+{
+  "components": {
+    "app-components-layout-no-scroll": {
+      "id": "app-components-layout-no-scroll",
+      "name": "FlotoFixedView",
+      "path": "./stories/product/layout/NoScroll.stories.js",
+      "stories": {
+        "app-components-layout-no-scroll--pinned-header-scrolling-body": {
+          "id": "app-components-layout-no-scroll--pinned-header-scrolling-body",
+          "name": "Pinned Header Scrolling Body",
+          "description": "The page frame stays 340 px; only the list region scrolls."
+        },
+        "app-components-layout-no-scroll--content-height": {
+          "id": "app-components-layout-no-scroll--content-height",
+          "name": "Content Height",
+          "description": "Without `noHeight` the fill box sizes to content (and the body clips it)."
+        },
+        "app-components-layout-no-scroll--flatten-nested": {
+          "id": "app-components-layout-no-scroll--flatten-nested",
+          "name": "Flatten Nested",
+          "description": "Nested fixed views collapse to one flat box under `flattenNested`."
+        },
+        "app-components-layout-no-scroll--all-variants": {
+          "id": "app-components-layout-no-scroll--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

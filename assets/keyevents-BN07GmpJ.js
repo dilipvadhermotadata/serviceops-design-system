@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";var t,n=e((()=>{t={KEYDOWN:`keydown`,ENTER:`Enter`,SPACE:` `,ESCAPE:`Escape`,ARROW_LEFT:`ArrowLeft`,ARROW_RIGHT:`ArrowRight`,ARROW_UP:`ArrowUp`,ARROW_DOWN:`ArrowDown`}}));export{t as n,n as t};

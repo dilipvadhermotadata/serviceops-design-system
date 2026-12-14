@@ -1,0 +1,36 @@
+{
+  "components": {
+    "app-components-layout-drawer": {
+      "id": "app-components-layout-drawer",
+      "name": "FlotoDrawer",
+      "path": "./stories/product/layout/Drawer.stories.js",
+      "stories": {
+        "app-components-layout-drawer--playground": {
+          "id": "app-components-layout-drawer--playground",
+          "name": "Playground"
+        },
+        "app-components-layout-drawer--open": {
+          "id": "app-components-layout-drawer--open",
+          "name": "Open",
+          "description": "Open on load (controlled by `open`)."
+        },
+        "app-components-layout-drawer--with-after-title": {
+          "id": "app-components-layout-drawer--with-after-title",
+          "name": "With afterTitle",
+          "description": "`#afterTitle` places controls at the right of the title bar."
+        },
+        "app-components-layout-drawer--open-and-close": {
+          "id": "app-components-layout-drawer--open-and-close",
+          "name": "Open and close",
+          "description": "Click the trigger → drawer shows with its content; Close hides it."
+        },
+        "app-components-layout-drawer--all-variants": {
+          "id": "app-components-layout-drawer--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

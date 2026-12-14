@@ -1,0 +1,26 @@
+{
+  "components": {
+    "app-components-layout-scroll-view": {
+      "id": "app-components-layout-scroll-view",
+      "name": "BaseScrollView",
+      "path": "./stories/product/layout/ScrollView.stories.js",
+      "stories": {
+        "app-components-layout-scroll-view--playground": {
+          "id": "app-components-layout-scroll-view--playground",
+          "name": "Playground"
+        },
+        "app-components-layout-scroll-view--no-horizontal-scroll": {
+          "id": "app-components-layout-scroll-view--no-horizontal-scroll",
+          "name": "No Horizontal Scroll",
+          "description": "Wide content is clipped: horizontal scrolling is suppressed."
+        },
+        "app-components-layout-scroll-view--all-variants": {
+          "id": "app-components-layout-scroll-view--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,48 @@
+{
+  "components": {
+    "app-components-display-card-list": {
+      "id": "app-components-display-card-list",
+      "name": "FlotoCardList",
+      "path": "./stories/product/data-display/CardList.stories.js",
+      "stories": {
+        "app-components-display-card-list--playground": {
+          "id": "app-components-display-card-list--playground",
+          "name": "Playground"
+        },
+        "app-components-display-card-list--loading": {
+          "id": "app-components-display-card-list--loading",
+          "name": "Loading"
+        },
+        "app-components-display-card-list--empty": {
+          "id": "app-components-display-card-list--empty",
+          "name": "Empty"
+        },
+        "app-components-display-card-list--no-border": {
+          "id": "app-components-display-card-list--no-border",
+          "name": "No border"
+        },
+        "app-components-display-card-list--long-title-truncated": {
+          "id": "app-components-display-card-list--long-title-truncated",
+          "name": "Long title (truncated)",
+          "description": "Long file names truncate by default…"
+        },
+        "app-components-display-card-list--long-title-wrapped": {
+          "id": "app-components-display-card-list--long-title-wrapped",
+          "name": "Long title (wrapped)",
+          "description": "…or wrap with `titleWrap`."
+        },
+        "app-components-display-card-list--row-action": {
+          "id": "app-components-display-card-list--row-action",
+          "name": "Row action",
+          "description": "Row action emits with its item."
+        },
+        "app-components-display-card-list--all-variants": {
+          "id": "app-components-display-card-list--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

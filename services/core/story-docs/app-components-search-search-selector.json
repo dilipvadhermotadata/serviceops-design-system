@@ -1,0 +1,42 @@
+{
+  "components": {
+    "app-components-search-search-selector": {
+      "id": "app-components-search-search-selector",
+      "name": "FlotoSearchSelector",
+      "path": "./stories/product/search/SearchSelector.stories.js",
+      "stories": {
+        "app-components-search-search-selector--playground": {
+          "id": "app-components-search-search-selector--playground",
+          "name": "Playground"
+        },
+        "app-components-search-search-selector--preselected": {
+          "id": "app-components-search-search-selector--preselected",
+          "name": "Preselected"
+        },
+        "app-components-search-search-selector--as-dropdown-button": {
+          "id": "app-components-search-search-selector--as-dropdown-button",
+          "name": "As Dropdown Button"
+        },
+        "app-components-search-search-selector--exclude-archived-and-spam": {
+          "id": "app-components-search-search-selector--exclude-archived-and-spam",
+          "name": "Exclude Archived And Spam"
+        },
+        "app-components-search-search-selector--without-pin-actions": {
+          "id": "app-components-search-search-selector--without-pin-actions",
+          "name": "Without Pin Actions"
+        },
+        "app-components-search-search-selector--filter-and-select": {
+          "id": "app-components-search-search-selector--filter-and-select",
+          "name": "Filter And Select",
+          "description": "Filter the menu with its search box, then pick a view → `change`."
+        },
+        "app-components-search-search-selector--all-variants": {
+          "id": "app-components-search-search-selector--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,52 @@
+{
+  "components": {
+    "components-badge": {
+      "id": "components-badge",
+      "name": "MBadge",
+      "path": "./stories/components/data-display/Badge.stories.js",
+      "stories": {
+        "components-badge--playground": {
+          "id": "components-badge--playground",
+          "name": "Playground"
+        },
+        "components-badge--counts": {
+          "id": "components-badge--counts",
+          "name": "Counts"
+        },
+        "components-badge--overflow": {
+          "id": "components-badge--overflow",
+          "name": "Overflow"
+        },
+        "components-badge--dot": {
+          "id": "components-badge--dot",
+          "name": "Dot"
+        },
+        "components-badge--status": {
+          "id": "components-badge--status",
+          "name": "Status",
+          "description": "Standalone status dots — no wrapped element, the text sits beside the dot."
+        },
+        "components-badge--custom-style-and-offset": {
+          "id": "components-badge--custom-style-and-offset",
+          "name": "Custom Style And Offset"
+        },
+        "components-badge--live-count": {
+          "id": "components-badge--live-count",
+          "name": "Live Count",
+          "description": "Interaction: the count updates live and the badge disappears at zero."
+        },
+        "components-badge--rules": {
+          "id": "components-badge--rules",
+          "name": "Rules",
+          "description": "Last on the page: which variant for which use case (CODE SUGGESTED; DEV SUGGESTED has its own page)."
+        },
+        "components-badge--all-variants": {
+          "id": "components-badge--all-variants",
+          "name": "All Variants",
+          "description": "Count, dot, status and colour, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

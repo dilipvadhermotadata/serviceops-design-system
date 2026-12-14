@@ -1,0 +1,35 @@
+{
+  "components": {
+    "components-input-group": {
+      "id": "components-input-group",
+      "name": "MInputGroup",
+      "path": "./stories/components/data-entry/InputGroup.stories.js",
+      "stories": {
+        "components-input-group--playground": {
+          "id": "components-input-group--playground",
+          "name": "Playground"
+        },
+        "components-input-group--compact": {
+          "id": "components-input-group--compact",
+          "name": "Compact",
+          "description": "MInputGroup: compact on or off, and sizes."
+        },
+        "components-input-group--not-compact": {
+          "id": "components-input-group--not-compact",
+          "name": "Not Compact",
+          "description": "Without `compact` the children keep their own borders and spacing comes from the grid."
+        },
+        "components-input-group--edit-grouped-value": {
+          "id": "components-input-group--edit-grouped-value",
+          "name": "Edit Grouped Value",
+          "description": "Interaction test: typing into the grouped input updates its own value independently."
+        },
+        "components-input-group--all-variants": {
+          "id": "components-input-group--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

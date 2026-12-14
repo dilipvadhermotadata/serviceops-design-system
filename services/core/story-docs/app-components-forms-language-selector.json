@@ -1,0 +1,35 @@
+{
+  "components": {
+    "app-components-forms-language-selector": {
+      "id": "app-components-forms-language-selector",
+      "name": "FlotoLanguageSelector",
+      "path": "./stories/product/data-entry/LanguageSelector.stories.js",
+      "stories": {
+        "app-components-forms-language-selector--playground": {
+          "id": "app-components-forms-language-selector--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-language-selector--empty": {
+          "id": "app-components-forms-language-selector--empty",
+          "name": "Empty"
+        },
+        "app-components-forms-language-selector--select-language": {
+          "id": "app-components-forms-language-selector--select-language",
+          "name": "Select Language",
+          "description": "Open the dropdown and pick Japanese."
+        },
+        "app-components-forms-language-selector--load-failed": {
+          "id": "app-components-forms-language-selector--load-failed",
+          "name": "Load Failed",
+          "description": "API failure: no options, the field still renders."
+        },
+        "app-components-forms-language-selector--all-variants": {
+          "id": "app-components-forms-language-selector--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

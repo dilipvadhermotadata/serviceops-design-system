@@ -1,0 +1,60 @@
+{
+  "components": {
+    "app-components-display-pill": {
+      "id": "app-components-display-pill",
+      "name": "FlotoPill",
+      "path": "./stories/product/data-display/Pill.stories.js",
+      "stories": {
+        "app-components-display-pill--playground": {
+          "id": "app-components-display-pill--playground",
+          "name": "Playground"
+        },
+        "app-components-display-pill--neutral": {
+          "id": "app-components-display-pill--neutral",
+          "name": "Neutral"
+        },
+        "app-components-display-pill--with-dot": {
+          "id": "app-components-display-pill--with-dot",
+          "name": "With Dot"
+        },
+        "app-components-display-pill--filled": {
+          "id": "app-components-display-pill--filled",
+          "name": "Filled"
+        },
+        "app-components-display-pill--selected": {
+          "id": "app-components-display-pill--selected",
+          "name": "Selected"
+        },
+        "app-components-display-pill--accent": {
+          "id": "app-components-display-pill--accent",
+          "name": "Accent"
+        },
+        "app-components-display-pill--truncated": {
+          "id": "app-components-display-pill--truncated",
+          "name": "Truncated"
+        },
+        "app-components-display-pill--status-set": {
+          "id": "app-components-display-pill--status-set",
+          "name": "Status Set",
+          "description": "Status column look: filled pills from the server's `colourCode`."
+        },
+        "app-components-display-pill--priority-set": {
+          "id": "app-components-display-pill--priority-set",
+          "name": "Priority Set",
+          "description": "Priority column look: neutral chip + coloured dot."
+        },
+        "app-components-display-pill--slot-content": {
+          "id": "app-components-display-pill--slot-content",
+          "name": "Slot Content",
+          "description": "Default slot wins over `label`."
+        },
+        "app-components-display-pill--all-variants": {
+          "id": "app-components-display-pill--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

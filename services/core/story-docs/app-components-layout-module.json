@@ -1,0 +1,27 @@
+{
+  "components": {
+    "app-components-layout-module": {
+      "id": "app-components-layout-module",
+      "name": "FlotoModule",
+      "path": "./stories/product/layout/Module.stories.js",
+      "stories": {
+        "app-components-layout-module--loaded": {
+          "id": "app-components-layout-module--loaded",
+          "name": "Loaded",
+          "description": "Translations resolved: the module content renders."
+        },
+        "app-components-layout-module--loading-state": {
+          "id": "app-components-layout-module--loading-state",
+          "name": "Loading State",
+          "description": "Slow override endpoint (2 s, mocked): the `#loading` slot shows first.\n(Cached per locale — reload the story to see the loading state again.)"
+        },
+        "app-components-layout-module--all-variants": {
+          "id": "app-components-layout-module--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

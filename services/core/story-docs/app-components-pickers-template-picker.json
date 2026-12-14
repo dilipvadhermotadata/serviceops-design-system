@@ -1,0 +1,34 @@
+{
+  "components": {
+    "app-components-pickers-template-picker": {
+      "id": "app-components-pickers-template-picker",
+      "name": "FlotoTemplatePicker",
+      "path": "./stories/product/pickers/TemplatePicker.stories.js",
+      "stories": {
+        "app-components-pickers-template-picker--default": {
+          "id": "app-components-pickers-template-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-template-picker--preselected": {
+          "id": "app-components-pickers-template-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-template-picker--disabled": {
+          "id": "app-components-pickers-template-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-template-picker--open-and-see-options": {
+          "id": "app-components-pickers-template-picker--open-and-see-options",
+          "name": "Open And See Options",
+          "description": "Opens the picker and checks the mocked options are listed."
+        },
+        "app-components-pickers-template-picker--all-variants": {
+          "id": "app-components-pickers-template-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

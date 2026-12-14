@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-navigation-tabs": {
+      "id": "suggested-design-system-navigation-tabs",
+      "name": "Tabs",
+      "path": "./stories/suggested/Tabs.stories.js",
+      "stories": {
+        "suggested-design-system-navigation-tabs--spec": {
+          "id": "suggested-design-system-navigation-tabs--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

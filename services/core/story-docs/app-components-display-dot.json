@@ -1,0 +1,38 @@
+{
+  "components": {
+    "app-components-display-dot": {
+      "id": "app-components-display-dot",
+      "name": "FlotoDot",
+      "path": "./stories/product/data-display/Dot.stories.js",
+      "stories": {
+        "app-components-display-dot--playground": {
+          "id": "app-components-display-dot--playground",
+          "name": "Playground"
+        },
+        "app-components-display-dot--shapes": {
+          "id": "app-components-display-dot--shapes",
+          "name": "Shapes"
+        },
+        "app-components-display-dot--sizes": {
+          "id": "app-components-display-dot--sizes",
+          "name": "Sizes"
+        },
+        "app-components-display-dot--status-legend": {
+          "id": "app-components-display-dot--status-legend",
+          "name": "Status legend",
+          "description": "Typical use: priority / status colour beside its name."
+        },
+        "app-components-display-dot--click-emits-event": {
+          "id": "app-components-display-dot--click-emits-event",
+          "name": "Click emits event"
+        },
+        "app-components-display-dot--all-variants": {
+          "id": "app-components-display-dot--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

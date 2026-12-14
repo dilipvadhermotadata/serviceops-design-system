@@ -1,0 +1,48 @@
+{
+  "components": {
+    "components-switch": {
+      "id": "components-switch",
+      "name": "MSwitch",
+      "path": "./stories/components/data-entry/Switch.stories.js",
+      "stories": {
+        "components-switch--playground": {
+          "id": "components-switch--playground",
+          "name": "Playground"
+        },
+        "components-switch--sizes": {
+          "id": "components-switch--sizes",
+          "name": "Sizes",
+          "description": "MSwitch sizes and states, with product usage."
+        },
+        "components-switch--states": {
+          "id": "components-switch--states",
+          "name": "States"
+        },
+        "components-switch--with-labels": {
+          "id": "components-switch--with-labels",
+          "name": "With Labels"
+        },
+        "components-switch--indeterminate-bulk-edit": {
+          "id": "components-switch--indeterminate-bulk-edit",
+          "name": "Indeterminate Bulk Edit",
+          "description": "Bulk-edit pattern: starts indeterminate, the parent clears `indeterminate` once a side is chosen."
+        },
+        "components-switch--toggle-behaviour": {
+          "id": "components-switch--toggle-behaviour",
+          "name": "Toggle Behaviour",
+          "description": "Interaction test: click and keyboard toggle the switch and emit the new boolean."
+        },
+        "components-switch--disabled-ignores-click": {
+          "id": "components-switch--disabled-ignores-click",
+          "name": "Disabled Ignores Click",
+          "description": "A disabled switch does not emit."
+        },
+        "components-switch--all-variants": {
+          "id": "components-switch--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

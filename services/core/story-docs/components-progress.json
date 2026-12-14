@@ -1,0 +1,47 @@
+{
+  "components": {
+    "components-progress": {
+      "id": "components-progress",
+      "name": "MProgress",
+      "path": "./stories/components/feedback/Progress.stories.js",
+      "stories": {
+        "components-progress--playground": {
+          "id": "components-progress--playground",
+          "name": "Playground"
+        },
+        "components-progress--line": {
+          "id": "components-progress--line",
+          "name": "Line"
+        },
+        "components-progress--circle": {
+          "id": "components-progress--circle",
+          "name": "Circle"
+        },
+        "components-progress--dashboard": {
+          "id": "components-progress--dashboard",
+          "name": "Dashboard"
+        },
+        "components-progress--statuses": {
+          "id": "components-progress--statuses",
+          "name": "Statuses"
+        },
+        "components-progress--sla-timer": {
+          "id": "components-progress--sla-timer",
+          "name": "Sla Timer",
+          "description": "SLA timer pattern: elapsed share of the resolution target, green → amber at\n75% → red when breached, with a custom label."
+        },
+        "components-progress--live-import": {
+          "id": "components-progress--live-import",
+          "name": "Live Import",
+          "description": "Live update: an import job ticks up to 100% and turns green."
+        },
+        "components-progress--all-variants": {
+          "id": "components-progress--all-variants",
+          "name": "All Variants",
+          "description": "Types, statuses and sizes, with product usage."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

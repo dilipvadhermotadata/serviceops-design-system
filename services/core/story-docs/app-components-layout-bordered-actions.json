@@ -1,0 +1,38 @@
+{
+  "components": {
+    "app-components-layout-bordered-actions": {
+      "id": "app-components-layout-bordered-actions",
+      "name": "FlotoBorderedActions",
+      "path": "./stories/product/layout/BorderedActions.stories.js",
+      "stories": {
+        "app-components-layout-bordered-actions--playground": {
+          "id": "app-components-layout-bordered-actions--playground",
+          "name": "Playground"
+        },
+        "app-components-layout-bordered-actions--active": {
+          "id": "app-components-layout-bordered-actions--active",
+          "name": "Active"
+        },
+        "app-components-layout-bordered-actions--small": {
+          "id": "app-components-layout-bordered-actions--small",
+          "name": "Small"
+        },
+        "app-components-layout-bordered-actions--disabled": {
+          "id": "app-components-layout-bordered-actions--disabled",
+          "name": "Disabled"
+        },
+        "app-components-layout-bordered-actions--hover-reveals-actions": {
+          "id": "app-components-layout-bordered-actions--hover-reveals-actions",
+          "name": "Hover reveals actions",
+          "description": "Hover reveals the action tab; clicking an action fires it."
+        },
+        "app-components-layout-bordered-actions--all-variants": {
+          "id": "app-components-layout-bordered-actions--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

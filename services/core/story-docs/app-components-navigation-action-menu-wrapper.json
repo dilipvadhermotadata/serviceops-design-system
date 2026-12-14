@@ -1,0 +1,26 @@
+{
+  "components": {
+    "app-components-navigation-action-menu-wrapper": {
+      "id": "app-components-navigation-action-menu-wrapper",
+      "name": "FlotoActionMenuWrapper",
+      "path": "./stories/product/navigation/ActionMenuWrapper.stories.js",
+      "stories": {
+        "app-components-navigation-action-menu-wrapper--playground": {
+          "id": "app-components-navigation-action-menu-wrapper--playground",
+          "name": "Playground"
+        },
+        "app-components-navigation-action-menu-wrapper--keyboard-navigation": {
+          "id": "app-components-navigation-action-menu-wrapper--keyboard-navigation",
+          "name": "Keyboard navigation",
+          "description": "Open the menu, move down with the keyboard and activate with Enter."
+        },
+        "app-components-navigation-action-menu-wrapper--all-variants": {
+          "id": "app-components-navigation-action-menu-wrapper--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

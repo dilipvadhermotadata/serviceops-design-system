@@ -1,0 +1,48 @@
+{
+  "components": {
+    "components-confirmbtn": {
+      "id": "components-confirmbtn",
+      "name": "MConfirmBtn",
+      "path": "./stories/components/data-entry/ConfirmBtn.stories.js",
+      "stories": {
+        "components-confirmbtn--playground": {
+          "id": "components-confirmbtn--playground",
+          "name": "Playground"
+        },
+        "components-confirmbtn--custom-trigger-and-title": {
+          "id": "components-confirmbtn--custom-trigger-and-title",
+          "name": "Custom Trigger And Title",
+          "description": "MConfirmBtn options. Only the trigger is shown; the confirm opens on click."
+        },
+        "components-confirmbtn--icon-trigger": {
+          "id": "components-confirmbtn--icon-trigger",
+          "name": "Icon Trigger"
+        },
+        "components-confirmbtn--open": {
+          "id": "components-confirmbtn--open",
+          "name": "Open",
+          "description": "Open the popover and see the question — it stays open for the screenshot."
+        },
+        "components-confirmbtn--confirm-flow": {
+          "id": "components-confirmbtn--confirm-flow",
+          "name": "Confirm Flow",
+          "description": "Confirm flow: open → **Yes** → `confirm` fires and the popover closes."
+        },
+        "components-confirmbtn--cancel-flow": {
+          "id": "components-confirmbtn--cancel-flow",
+          "name": "Cancel Flow",
+          "description": "Cancel flow: open → **Cancel** → `cancel` fires, nothing is deleted."
+        },
+        "components-confirmbtn--rules": {
+          "id": "components-confirmbtn--rules",
+          "name": "Rules"
+        },
+        "components-confirmbtn--all-variants": {
+          "id": "components-confirmbtn--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

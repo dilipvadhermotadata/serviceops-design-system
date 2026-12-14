@@ -1,0 +1,50 @@
+{
+  "components": {
+    "components-steps": {
+      "id": "components-steps",
+      "name": "MSteps",
+      "path": "./stories/components/navigation/Steps.stories.js",
+      "stories": {
+        "components-steps--playground": {
+          "id": "components-steps--playground",
+          "name": "Playground"
+        },
+        "components-steps--vertical": {
+          "id": "components-steps--vertical",
+          "name": "Vertical"
+        },
+        "components-steps--small": {
+          "id": "components-steps--small",
+          "name": "Small"
+        },
+        "components-steps--statuses": {
+          "id": "components-steps--statuses",
+          "name": "Statuses"
+        },
+        "components-steps--progress-dot": {
+          "id": "components-steps--progress-dot",
+          "name": "Progress Dot"
+        },
+        "components-steps--with-icons": {
+          "id": "components-steps--with-icons",
+          "name": "With Icons"
+        },
+        "components-steps--clickable": {
+          "id": "components-steps--clickable",
+          "name": "Clickable"
+        },
+        "components-steps--click-step": {
+          "id": "components-steps--click-step",
+          "name": "Click Step",
+          "description": "Interaction test: clicking a step title emits `change` with its index."
+        },
+        "components-steps--all-variants": {
+          "id": "components-steps--all-variants",
+          "name": "All Variants",
+          "description": "Every option, with how often the product uses each one (usage.json)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

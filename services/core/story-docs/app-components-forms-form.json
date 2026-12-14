@@ -1,0 +1,36 @@
+{
+  "components": {
+    "app-components-forms-form": {
+      "id": "app-components-forms-form",
+      "name": "FlotoForm",
+      "path": "./stories/product/data-entry/Form.stories.js",
+      "stories": {
+        "app-components-forms-form--playground": {
+          "id": "app-components-forms-form--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-form--custom-footer": {
+          "id": "app-components-forms-form--custom-footer",
+          "name": "Custom footer",
+          "description": "Custom footer through `#submit`, using its `submit`/`reset` slot props."
+        },
+        "app-components-forms-form--validation-errors": {
+          "id": "app-components-forms-form--validation-errors",
+          "name": "Validation errors",
+          "description": "Submitting empty shows field errors and does not emit `submit`."
+        },
+        "app-components-forms-form--successful-submit": {
+          "id": "app-components-forms-form--successful-submit",
+          "name": "Successful submit",
+          "description": "Filling the required fields and submitting emits `submit` once."
+        },
+        "app-components-forms-form--all-variants": {
+          "id": "app-components-forms-form--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

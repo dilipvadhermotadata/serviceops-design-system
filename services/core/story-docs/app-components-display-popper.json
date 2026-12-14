@@ -1,0 +1,44 @@
+{
+  "components": {
+    "app-components-display-popper": {
+      "id": "app-components-display-popper",
+      "name": "MPopper",
+      "path": "./stories/product/data-display/Popper.stories.js",
+      "stories": {
+        "app-components-display-popper--playground": {
+          "id": "app-components-display-popper--playground",
+          "name": "Playground"
+        },
+        "app-components-display-popper--click-to-open": {
+          "id": "app-components-display-popper--click-to-open",
+          "name": "Click To Open",
+          "description": "Click the trigger: the popover opens and `show` fires."
+        },
+        "app-components-display-popper--hover-trigger": {
+          "id": "app-components-display-popper--hover-trigger",
+          "name": "Hover Trigger"
+        },
+        "app-components-display-popper--controlled-open": {
+          "id": "app-components-display-popper--controlled-open",
+          "name": "Controlled Open",
+          "description": "`controlled` + `open`: always open, trigger clicks do not toggle it."
+        },
+        "app-components-display-popper--externally-controlled": {
+          "id": "app-components-display-popper--externally-controlled",
+          "name": "Externally Controlled",
+          "description": "A host-driven toggle, the way call sites drive a controlled popper."
+        },
+        "app-components-display-popper--disabled": {
+          "id": "app-components-display-popper--disabled",
+          "name": "Disabled"
+        },
+        "app-components-display-popper--all-variants": {
+          "id": "app-components-display-popper--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

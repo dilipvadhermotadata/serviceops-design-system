@@ -1,0 +1,35 @@
+{
+  "components": {
+    "app-components-data-crud": {
+      "id": "app-components-data-crud",
+      "name": "FlotoCrud",
+      "path": "./stories/product/data/Crud.stories.js",
+      "stories": {
+        "app-components-data-crud--playground": {
+          "id": "app-components-data-crud--playground",
+          "name": "Playground"
+        },
+        "app-components-data-crud--create-flow": {
+          "id": "app-components-data-crud--create-flow",
+          "name": "Create Flow",
+          "description": "`create()` opens an item merged with `defaultItem`; Save routes to `createFn`."
+        },
+        "app-components-data-crud--edit-flow": {
+          "id": "app-components-data-crud--edit-flow",
+          "name": "Edit Flow",
+          "description": "`edit(item)` clones the item; Save routes to `updateFn` because it has an `id`."
+        },
+        "app-components-data-crud--activate-and-delete": {
+          "id": "app-components-data-crud--activate-and-delete",
+          "name": "Activate And Delete"
+        },
+        "app-components-data-crud--all-variants": {
+          "id": "app-components-data-crud--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

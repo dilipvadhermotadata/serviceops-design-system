@@ -1,0 +1,45 @@
+{
+  "components": {
+    "layout-divider": {
+      "id": "layout-divider",
+      "name": "MDivider",
+      "path": "./stories/components/general/Divider.stories.js",
+      "stories": {
+        "layout-divider--playground": {
+          "id": "layout-divider--playground",
+          "name": "Playground"
+        },
+        "layout-divider--plain": {
+          "id": "layout-divider--plain",
+          "name": "Plain"
+        },
+        "layout-divider--title-orientation": {
+          "id": "layout-divider--title-orientation",
+          "name": "Title Orientation"
+        },
+        "layout-divider--dashed": {
+          "id": "layout-divider--dashed",
+          "name": "Dashed"
+        },
+        "layout-divider--dark-variant": {
+          "id": "layout-divider--dark-variant",
+          "name": "Dark Variant"
+        },
+        "layout-divider--vertical": {
+          "id": "layout-divider--vertical",
+          "name": "Vertical"
+        },
+        "layout-divider--rules": {
+          "id": "layout-divider--rules",
+          "name": "Rules"
+        },
+        "layout-divider--all-variants": {
+          "id": "layout-divider--all-variants",
+          "name": "All Variants",
+          "description": "Every option, with how often the product uses each one (usage.json)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

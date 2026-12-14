@@ -1,0 +1,49 @@
+{
+  "components": {
+    "app-components-display-user-avatar": {
+      "id": "app-components-display-user-avatar",
+      "name": "FlotoUserAvatar",
+      "path": "./stories/product/data-display/UserAvatar.stories.js",
+      "stories": {
+        "app-components-display-user-avatar--playground": {
+          "id": "app-components-display-user-avatar--playground",
+          "name": "Playground"
+        },
+        "app-components-display-user-avatar--sizes": {
+          "id": "app-components-display-user-avatar--sizes",
+          "name": "Sizes"
+        },
+        "app-components-display-user-avatar--icon-fallback": {
+          "id": "app-components-display-user-avatar--icon-fallback",
+          "name": "Icon Fallback",
+          "description": "No image: the user icon fallback (system / unknown users)."
+        },
+        "app-components-display-user-avatar--online-status": {
+          "id": "app-components-display-user-avatar--online-status",
+          "name": "Online Status"
+        },
+        "app-components-display-user-avatar--with-tooltip": {
+          "id": "app-components-display-user-avatar--with-tooltip",
+          "name": "With Tooltip",
+          "description": "Hover shows the user name; unknown users show `defaultText` (\"System\")."
+        },
+        "app-components-display-user-avatar--resolved-by-user-id": {
+          "id": "app-components-display-user-avatar--resolved-by-user-id",
+          "name": "Resolved By User Id",
+          "description": "`userId` only: resolved via `GET /user/{id}` (mocked)."
+        },
+        "app-components-display-user-avatar--in-ticket-row": {
+          "id": "app-components-display-user-avatar--in-ticket-row",
+          "name": "In Ticket Row",
+          "description": "In context: assignee cell of a ticket row."
+        },
+        "app-components-display-user-avatar--all-variants": {
+          "id": "app-components-display-user-avatar--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

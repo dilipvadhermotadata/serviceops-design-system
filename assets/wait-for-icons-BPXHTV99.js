@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{r as t}from"./Icon-DNNZRdde.js";import{r as n}from"./lucide-registry-CbIAbnWl.js";async function r(e=2e4){let t=Date.now();for(;!n[`lucide-plus`]&&Date.now()-t<e;)await new Promise(e=>setTimeout(e,25));return console.log(`ICONWAIT`,Date.now()-t,Object.keys(n).length),{}}var i=e((()=>{t()}));export{r as n,i as t};

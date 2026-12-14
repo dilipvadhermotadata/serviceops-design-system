@@ -1,0 +1,60 @@
+{
+  "components": {
+    "components-confirm-dialog": {
+      "id": "components-confirm-dialog",
+      "name": "ConfirmDialog",
+      "path": "./stories/components/feedback/ConfirmDialog.stories.js",
+      "stories": {
+        "components-confirm-dialog--playground": {
+          "id": "components-confirm-dialog--playground",
+          "name": "Playground"
+        },
+        "components-confirm-dialog--opened": {
+          "id": "components-confirm-dialog--opened",
+          "name": "Opened",
+          "description": "The dialog open, for the screenshot."
+        },
+        "components-confirm-dialog--confirm-resolves": {
+          "id": "components-confirm-dialog--confirm-resolves",
+          "name": "Confirm Resolves",
+          "description": "OK resolves the promise: the caller deletes and shows a toast."
+        },
+        "components-confirm-dialog--cancel-rejects": {
+          "id": "components-confirm-dialog--cancel-rejects",
+          "name": "Cancel Rejects",
+          "description": "Cancel rejects the promise: nothing changes."
+        },
+        "components-confirm-dialog--defaults": {
+          "id": "components-confirm-dialog--defaults",
+          "name": "Defaults",
+          "description": "Default texts: \"Are you sure?\", Yes / No."
+        },
+        "components-confirm-dialog--primary-action": {
+          "id": "components-confirm-dialog--primary-action",
+          "name": "Primary Action",
+          "description": "Non-danger confirm with a primary OK button."
+        },
+        "components-confirm-dialog--warning-type": {
+          "id": "components-confirm-dialog--warning-type",
+          "name": "Warning Type",
+          "description": "`type: 'warning'` — single-button information dialog."
+        },
+        "components-confirm-dialog--callbacks": {
+          "id": "components-confirm-dialog--callbacks",
+          "name": "Callbacks",
+          "description": "Callback style: `onOk` / `onCancel` instead of the promise."
+        },
+        "components-confirm-dialog--rules": {
+          "id": "components-confirm-dialog--rules",
+          "name": "Rules",
+          "description": "The confirm() service: one button per dialog type."
+        },
+        "components-confirm-dialog--all-variants": {
+          "id": "components-confirm-dialog--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

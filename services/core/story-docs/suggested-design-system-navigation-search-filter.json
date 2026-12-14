@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-navigation-search-filter": {
+      "id": "suggested-design-system-navigation-search-filter",
+      "name": "Search&filter",
+      "path": "./stories/suggested/SearchFilter.stories.js",
+      "stories": {
+        "suggested-design-system-navigation-search-filter--spec": {
+          "id": "suggested-design-system-navigation-search-filter--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

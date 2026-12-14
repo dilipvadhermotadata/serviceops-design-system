@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-DAXXjFlN.js";import{Oc as t,sl as n,zl as r}from"./modulesStore-B2Lp74Ta.js";import{n as i,t as a}from"./_castArrayLikeObject-C_t0l0iE.js";var o=e(((e,o)=>{var s=r(),c=i(),l=t(),u=a(),d=n();o.exports=l(function(e){var t=d(e),n=s(e,u);return t=typeof t==`function`?t:void 0,t&&n.pop(),n.length&&n[0]===e[0]?c(n,void 0,t):[]})}));export{o as t};

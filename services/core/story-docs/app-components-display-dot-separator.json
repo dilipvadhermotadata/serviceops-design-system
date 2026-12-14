@@ -1,0 +1,30 @@
+{
+  "components": {
+    "app-components-display-dot-separator": {
+      "id": "app-components-display-dot-separator",
+      "name": "FlotoDotSeparator",
+      "path": "./stories/product/data-display/DotSeparator.stories.js",
+      "stories": {
+        "app-components-display-dot-separator--playground": {
+          "id": "app-components-display-dot-separator--playground",
+          "name": "Playground"
+        },
+        "app-components-display-dot-separator--in-meta-line": {
+          "id": "app-components-display-dot-separator--in-meta-line",
+          "name": "In a meta line",
+          "description": "Meta line under a ticket subject."
+        },
+        "app-components-display-dot-separator--colors": {
+          "id": "app-components-display-dot-separator--colors",
+          "name": "Colors"
+        },
+        "app-components-display-dot-separator--all-variants": {
+          "id": "app-components-display-dot-separator--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

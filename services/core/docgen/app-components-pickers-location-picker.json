@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-pickers-location-picker": {
+      "id": "app-components-pickers-location-picker",
+      "name": "FlotoLocationPicker",
+      "path": "./stories/product/pickers/LocationPicker.stories.js",
+      "description": "Picks a location from the site tree (`GET /location`), e.g. country → office. Leaf-only selection follows the hierarchy config (`GET /location/hierarchyManagement`).",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/pickers/LocationPicker.stories.js: (10:0)\n> 10 | const meta = {\n     | ^\n\n./stories/product/pickers/LocationPicker.stories.js:\nimport FlotoLocationPicker from '@components/data-picker/_base-location-picker.vue'\nimport { PICKER_ROUTES } from '@sb/fixtures/pickers'\nimport { withPickerStores } from '@sb/picker-stores'\nimport { renderPicker, openAndSee } from './_helpers'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Picks a location from the site tree (`GET /location`), e.g. country → office. Leaf-only selection follows the hierarchy config (`GET /location/hierarchyManagement`).\n */\nconst meta = {\n  title: 'App Components/Pickers/Location Picker',\n  component: FlotoLocationPicker,\n  decorators: [withPickerStores],\n  parameters: { mockApi: PICKER_ROUTES },\n  argTypes: {\n    modelValue: { control: 'object', description: 'Selected node id (array when `multiple`).' },\n    multiple: { control: 'boolean' },\n    disabled: { control: 'boolean' },\n    placeholder: { control: 'text' },\n    unassignedValue: { control: 'number' },\n    onlyLeafNodeSelectable: { control: 'boolean' },\n    validateArchivedValue: { control: 'boolean' },\n    'onUpdate:modelValue': { action: 'update:modelValue', table: { category: 'Events' } },\n  },\n  args: {},\n  render: renderPicker(FlotoLocationPicker, 300),\n}\nexport default meta\n\nexport const Default = {}\nexport const Preselected = { args: { modelValue: 1026 } }\nexport const Multiple = { args: { multiple: true, modelValue: [1023, 1030] } }\nexport const Disabled = { args: { disabled: true, modelValue: 1026 } }\n\n/** Opens the tree and checks the mocked nodes are listed. */\nexport const OpenAndSeeOptions = { play: openAndSee('India') }\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoLocationPicker')\n"
+      }
+    }
+  }
+}

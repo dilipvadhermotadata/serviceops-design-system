@@ -1,0 +1,15 @@
+{
+  "components": {
+    "app-components-navigation-back-button": {
+      "id": "app-components-navigation-back-button",
+      "name": "FlotoBackButton",
+      "path": "./stories/product/navigation/BackButton.stories.js",
+      "description": "Small square chevron that returns to the parent page (detail → list, form →\ndetail). It is a `FlotoLink`, so pass `to`. The chevron flips for RTL users.\nSits before a page title.",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the component declared in meta.component. Import it into the story file.\nstories/product/navigation/BackButton.stories.js: (11:0)\n> 11 | const meta = {\n     | ^\n\n./stories/product/navigation/BackButton.stories.js:\nimport { expect, userEvent, within, waitFor } from 'storybook/test'\nimport { useRouter } from 'vue-router'\nimport FlotoBackButton from '@components/_base-back-button.vue'\nimport { autoVariants } from '../../_shared/AutoVariants'\n\n/**\n * Small square chevron that returns to the parent page (detail → list, form →\n * detail). It is a `FlotoLink`, so pass `to`. The chevron flips for RTL users.\n * Sits before a page title.\n */\nconst meta = {\n  title: 'App Components/Navigation/Back Button',\n  component: FlotoBackButton,\n  argTypes: {\n    to: { control: 'text', description: 'Route to go back to (forwarded to FlotoLink)' },\n  },\n  args: { to: '/request' },\n  render: (args) => ({\n    components: { FlotoBackButton },\n    setup() {\n      const router = useRouter()\n      router.replace('/request/1042')\n      return { args, route: router.currentRoute }\n    },\n    template: `\n      <div class=\"sb-col\">\n        <div class=\"flex items-center gap-2\">\n          <FlotoBackButton v-bind=\"args\" />\n          <h5 class=\"mb-0\">INC-1042 · VPN disconnects every 10 minutes</h5>\n        </div>\n        <div class=\"text-sm text-neutral-regular\">Current route: <code data-testid=\"route\">{{ route.fullPath }}</code></div>\n      </div>`,\n  }),\n}\nexport default meta\n\nexport const Playground = {}\n\n/** Click returns to the list route. */\nexport const GoesBack = {\n  name: 'Goes back',\n  play: async ({ canvasElement }) => {\n    const canvas = within(canvasElement)\n    await waitFor(() => expect(canvas.getByTestId('route')).toHaveTextContent('/request/1042'))\n    await userEvent.click(canvas.getByRole('link', { name: /back/i }))\n    await waitFor(() => expect(canvas.getByTestId('route')).toHaveTextContent(/^\\/request$/))\n  },\n}\n\n/** Every variant this component offers, with how often the product uses each one. */\nexport const AllVariants = autoVariants(meta, 'FlotoBackButton')\n"
+      }
+    }
+  }
+}

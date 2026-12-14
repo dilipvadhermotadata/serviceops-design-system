@@ -1,0 +1,16 @@
+{
+  "components": {
+    "suggested-design-system-data-display-data-table": {
+      "id": "suggested-design-system-data-display-data-table",
+      "name": "Datatable",
+      "path": "./stories/suggested/DataTable.stories.js",
+      "stories": {
+        "suggested-design-system-data-display-data-table--spec": {
+          "id": "suggested-design-system-data-display-data-table--spec",
+          "name": "Spec"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

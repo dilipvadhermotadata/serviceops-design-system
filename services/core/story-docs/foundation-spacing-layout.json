@@ -1,0 +1,26 @@
+{
+  "components": {
+    "foundation-spacing-layout": {
+      "id": "foundation-spacing-layout",
+      "name": "Spacing&Layout",
+      "path": "./stories/foundations/SpacingLayout.stories.js",
+      "stories": {
+        "foundation-spacing-layout--spacing-scale": {
+          "id": "foundation-spacing-layout--spacing-scale",
+          "name": "Spacing Scale"
+        },
+        "foundation-spacing-layout--grid": {
+          "id": "foundation-spacing-layout--grid",
+          "name": "Grid",
+          "description": "MRow / MCol: a 12-column grid (MCol doubles `size` onto Ant's 24-column grid)."
+        },
+        "foundation-spacing-layout--page-layout": {
+          "id": "foundation-spacing-layout--page-layout",
+          "name": "Page Layout",
+          "description": "The standard list/detail page frame: header, toolbar, content."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,37 @@
+{
+  "components": {
+    "app-components-pickers-trigger-view": {
+      "id": "app-components-pickers-trigger-view",
+      "name": "FlotoTriggerView",
+      "path": "./stories/product/pickers/TriggerView.stories.js",
+      "stories": {
+        "app-components-pickers-trigger-view--default": {
+          "id": "app-components-pickers-trigger-view--default",
+          "name": "Default"
+        },
+        "app-components-pickers-trigger-view--secondary": {
+          "id": "app-components-pickers-trigger-view--secondary",
+          "name": "Secondary"
+        },
+        "app-components-pickers-trigger-view--without-icon": {
+          "id": "app-components-pickers-trigger-view--without-icon",
+          "name": "Without Icon"
+        },
+        "app-components-pickers-trigger-view--long-value": {
+          "id": "app-components-pickers-trigger-view--long-value",
+          "name": "Long Value"
+        },
+        "app-components-pickers-trigger-view--custom-value-slot": {
+          "id": "app-components-pickers-trigger-view--custom-value-slot",
+          "name": "Custom Value Slot"
+        },
+        "app-components-pickers-trigger-view--all-variants": {
+          "id": "app-components-pickers-trigger-view--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

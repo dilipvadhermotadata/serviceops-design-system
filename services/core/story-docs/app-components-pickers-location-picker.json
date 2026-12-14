@@ -1,0 +1,38 @@
+{
+  "components": {
+    "app-components-pickers-location-picker": {
+      "id": "app-components-pickers-location-picker",
+      "name": "FlotoLocationPicker",
+      "path": "./stories/product/pickers/LocationPicker.stories.js",
+      "stories": {
+        "app-components-pickers-location-picker--default": {
+          "id": "app-components-pickers-location-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-location-picker--preselected": {
+          "id": "app-components-pickers-location-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-location-picker--multiple": {
+          "id": "app-components-pickers-location-picker--multiple",
+          "name": "Multiple"
+        },
+        "app-components-pickers-location-picker--disabled": {
+          "id": "app-components-pickers-location-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-location-picker--open-and-see-options": {
+          "id": "app-components-pickers-location-picker--open-and-see-options",
+          "name": "Open And See Options",
+          "description": "Opens the tree and checks the mocked nodes are listed."
+        },
+        "app-components-pickers-location-picker--all-variants": {
+          "id": "app-components-pickers-location-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

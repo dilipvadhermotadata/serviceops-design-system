@@ -1,0 +1,25 @@
+{
+  "components": {
+    "app-components-layout-expand": {
+      "id": "app-components-layout-expand",
+      "name": "FlotoExpand",
+      "path": "./stories/product/layout/Expand.stories.js",
+      "stories": {
+        "app-components-layout-expand--playground": {
+          "id": "app-components-layout-expand--playground",
+          "name": "Playground"
+        },
+        "app-components-layout-expand--toggle-interaction": {
+          "id": "app-components-layout-expand--toggle-interaction",
+          "name": "Toggle interaction"
+        },
+        "app-components-layout-expand--all-variants": {
+          "id": "app-components-layout-expand--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "suggested-design-system-forms-select": {
+      "id": "suggested-design-system-forms-select",
+      "name": "Select",
+      "path": "./stories/suggested/Select.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/suggested/Select.stories.js: (4:0)\n> 4 | export default {\n    | ^\n\n./stories/suggested/Select.stories.js:\nimport spec from '../_proposed/specs/Select'\nimport { suggestedStory } from '../_proposed/SuggestedView'\n\nexport default {\n  title: 'Suggested Design System/Forms/Select',\n  tags: ['!autodocs'],\n}\n\nexport const Spec = suggestedStory(spec)\n"
+      }
+    }
+  }
+}

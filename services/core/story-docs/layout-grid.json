@@ -1,0 +1,53 @@
+{
+  "components": {
+    "layout-grid": {
+      "id": "layout-grid",
+      "name": "MRow",
+      "path": "./stories/components/layout/Grid.stories.js",
+      "stories": {
+        "layout-grid--playground": {
+          "id": "layout-grid--playground",
+          "name": "Playground"
+        },
+        "layout-grid--column-sizes": {
+          "id": "layout-grid--column-sizes",
+          "name": "Column Sizes",
+          "description": "Sizes are out of 12."
+        },
+        "layout-grid--gutters": {
+          "id": "layout-grid--gutters",
+          "name": "Gutters"
+        },
+        "layout-grid--auto-size": {
+          "id": "layout-grid--auto-size",
+          "name": "Auto Size",
+          "description": "Columns without `size` share the leftover space (flex-grow); `autoSize`\nhugs its content — used for the action button next to a form field."
+        },
+        "layout-grid--offset-push-pull": {
+          "id": "layout-grid--offset-push-pull",
+          "name": "Offset Push Pull"
+        },
+        "layout-grid--align-and-justify": {
+          "id": "layout-grid--align-and-justify",
+          "name": "Align And Justify"
+        },
+        "layout-grid--responsive": {
+          "id": "layout-grid--responsive",
+          "name": "Responsive",
+          "description": "Breakpoint sizes (`xs` < 576, `sm` ≥ 576, `md` ≥ 768, `lg` ≥ 992, `xl` ≥ 1200). Resize the viewport to see columns reflow."
+        },
+        "layout-grid--form-layout": {
+          "id": "layout-grid--form-layout",
+          "name": "Form Layout",
+          "description": "Realistic use: a two-column request form, as in the product's create/edit forms."
+        },
+        "layout-grid--all-variants": {
+          "id": "layout-grid--all-variants",
+          "name": "All Variants",
+          "description": "Every column size, breakpoint and row option, with how often the product uses each one (usage.json)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

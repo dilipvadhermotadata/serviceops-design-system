@@ -1,0 +1,42 @@
+{
+  "components": {
+    "app-components-pickers-due-date-picker": {
+      "id": "app-components-pickers-due-date-picker",
+      "name": "FlotoDueDatePicker",
+      "path": "./stories/product/pickers/DueDatePicker.stories.js",
+      "stories": {
+        "app-components-pickers-due-date-picker--default": {
+          "id": "app-components-pickers-due-date-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-due-date-picker--overdue": {
+          "id": "app-components-pickers-due-date-picker--overdue",
+          "name": "Overdue"
+        },
+        "app-components-pickers-due-date-picker--as-dropdown": {
+          "id": "app-components-pickers-due-date-picker--as-dropdown",
+          "name": "As Dropdown"
+        },
+        "app-components-pickers-due-date-picker--compact": {
+          "id": "app-components-pickers-due-date-picker--compact",
+          "name": "Compact"
+        },
+        "app-components-pickers-due-date-picker--disabled": {
+          "id": "app-components-pickers-due-date-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-due-date-picker--edit-due-date": {
+          "id": "app-components-pickers-due-date-picker--edit-due-date",
+          "name": "Edit Due Date",
+          "description": "The pencil icon opens the calendar to pick a new due date."
+        },
+        "app-components-pickers-due-date-picker--all-variants": {
+          "id": "app-components-pickers-due-date-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

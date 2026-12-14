@@ -1,0 +1,14 @@
+{
+  "components": {
+    "app-components-not-defined-in-the-product-switch": {
+      "id": "app-components-not-defined-in-the-product-switch",
+      "name": "Switch",
+      "path": "./stories/product/not-defined/FlotoSwitch.stories.js",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/product/not-defined/FlotoSwitch.stories.js: (24:0)\n> 24 | export default { ...nd.meta, title: 'App Components/Not Defined in the Product/Switch' }\n     | ^\n\n./stories/product/not-defined/FlotoSwitch.stories.js:\n/**\n * <FlotoSwitch>: used in the product but NOT DEFINED anywhere, so it renders nothing.\n * The \"Billable\" toggle in the workflow ticket-work action (MSwitch is the product switch).\n * Page built by ./_not-defined.js. Matched in the catalogue by its tag name: FlotoSwitch\n */\nimport { h, resolveComponent } from 'vue'\nimport DsSwitch from '../../_proposed/DsSwitch.vue'\nimport { notDefinedStories } from './_not-defined'\n\nconst nd = notDefinedStories({\n  tag: 'FlotoSwitch',\n  title: 'App Components/Not Defined in the Product/Switch',\n  intent: \"The \\\"Billable\\\" toggle in the workflow ticket-work action (MSwitch is the product switch).\",\n  snippet: \"<FlotoSwitch\\n  v-model=\\\"formData.billable\\\"\\n  :available-keywords=\\\"availableKeywords\\\"\\n  :module-name=\\\"moduleName\\\"\\n  :sub-module-name=\\\"subModuleName\\\"\\n  :keyword-placement=\\\"keywordPlacement\\\"\\n/>\",\n  where: \"components/workflow/nodes/action/ticket-work-action/ticket-work-action-input.vue:60\",\n  args: { modelValue: true, availableKeywords: [], moduleName: 'request', subModuleName: undefined, keywordPlacement: 'bottom' },\n  argTypes: { modelValue: { control: 'boolean' } },\n  \n  closest: { name: 'MSwitch', render: (a) => h(resolveComponent('MSwitch'), { checked: a.modelValue }) },\n  suggested: (a) => h(DsSwitch, { modelValue: a.modelValue, label: 'Billable' }),\n  \n})\n\nexport default { ...nd.meta, title: 'App Components/Not Defined in the Product/Switch' }\nexport const Playground = nd.Playground\nexport const InTheProduct = nd.InTheProduct\nexport const AllVariants = nd.AllVariants\n"
+      }
+    }
+  }
+}

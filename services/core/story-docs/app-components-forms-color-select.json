@@ -1,0 +1,34 @@
+{
+  "components": {
+    "app-components-forms-color-select": {
+      "id": "app-components-forms-color-select",
+      "name": "FlotoColorSelect",
+      "path": "./stories/product/data-entry/ColorSelect.stories.js",
+      "stories": {
+        "app-components-forms-color-select--playground": {
+          "id": "app-components-forms-color-select--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-color-select--custom-color": {
+          "id": "app-components-forms-color-select--custom-color",
+          "name": "Custom colour"
+        },
+        "app-components-forms-color-select--transparent": {
+          "id": "app-components-forms-color-select--transparent",
+          "name": "Transparent"
+        },
+        "app-components-forms-color-select--pick-preset": {
+          "id": "app-components-forms-color-select--pick-preset",
+          "name": "Pick a preset",
+          "description": "Open the menu and pick a preset."
+        },
+        "app-components-forms-color-select--all-variants": {
+          "id": "app-components-forms-color-select--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

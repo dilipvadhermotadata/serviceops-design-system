@@ -1,0 +1,33 @@
+{
+  "components": {
+    "app-components-feedback-loading-loading-error": {
+      "id": "app-components-feedback-loading-loading-error",
+      "name": "FlotoLoadError",
+      "path": "./stories/product/feedback/LoadingError.stories.js",
+      "stories": {
+        "app-components-feedback-loading-loading-error--playground": {
+          "id": "app-components-feedback-loading-loading-error--playground",
+          "name": "Playground"
+        },
+        "app-components-feedback-loading-loading-error--large": {
+          "id": "app-components-feedback-loading-loading-error--large",
+          "name": "Large"
+        },
+        "app-components-feedback-loading-loading-error--authorization-error": {
+          "id": "app-components-feedback-loading-loading-error--authorization-error",
+          "name": "Authorization Error"
+        },
+        "app-components-feedback-loading-loading-error--custom-message": {
+          "id": "app-components-feedback-loading-loading-error--custom-message",
+          "name": "Custom Message"
+        },
+        "app-components-feedback-loading-loading-error--all-variants": {
+          "id": "app-components-feedback-loading-loading-error--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";var t,n,r=e((()=>{t=()=>document.body,n=`flotoPopupContainer`}));export{r as n,t as r,n as t};

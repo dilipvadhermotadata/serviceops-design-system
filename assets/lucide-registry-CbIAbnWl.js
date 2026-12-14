@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DAXXjFlN.js";import{jt as t,t as n}from"./vue.esm-bundler-DNBgFaE9.js";var r,i,a=e((()=>{n(),r=t({}),i={add:e=>Object.assign(r,e)}}));export{a as n,r,i as t};

@@ -1,0 +1,80 @@
+{
+  "components": {
+    "app-components-third-party-dynamic-scroller": {
+      "id": "app-components-third-party-dynamic-scroller",
+      "name": "DynamicDemo",
+      "path": "./stories/product/third-party/DynamicScroller.stories.js",
+      "stories": {
+        "app-components-third-party-dynamic-scroller--playground": {
+          "id": "app-components-third-party-dynamic-scroller--playground",
+          "name": "Playground",
+          "snippet": "<script lang=\"ts\" setup>\nimport { DynamicDemo } from './_scrollers';\n</script>\n\n<template>\n  <DynamicDemo :count=\"2000\" :minItemSize=\"54\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { DynamicDemo } from './_scrollers';\n</script>\n\n<template>\n  <DynamicDemo",
+            {
+              "kind": "attr",
+              "arg": "count",
+              "text": " :count=\"2000\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minItemSize",
+              "text": " :minItemSize=\"54\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "count",
+                "minItemSize"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "app-components-third-party-dynamic-scroller--in-the-product": {
+          "id": "app-components-third-party-dynamic-scroller--in-the-product",
+          "name": "In the product (requester picker)",
+          "snippet": "<script lang=\"ts\" setup>\nimport { DynamicDemo } from './_scrollers';\n</script>\n\n<template>\n  <DynamicDemo :count=\"10000\" :minItemSize=\"54\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { DynamicDemo } from './_scrollers';\n</script>\n\n<template>\n  <DynamicDemo",
+            {
+              "kind": "attr",
+              "arg": "count",
+              "text": " :count=\"10000\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minItemSize",
+              "text": " :minItemSize=\"54\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "count",
+                "minItemSize"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "app-components-third-party-dynamic-scroller--all-variants": {
+          "id": "app-components-third-party-dynamic-scroller--all-variants",
+          "name": "All Variants"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,47 @@
+{
+  "components": {
+    "app-components-forms-file-picker": {
+      "id": "app-components-forms-file-picker",
+      "name": "FlotoAttachment",
+      "path": "./stories/product/data-entry/FilePicker.stories.js",
+      "stories": {
+        "app-components-forms-file-picker--playground": {
+          "id": "app-components-forms-file-picker--playground",
+          "name": "Playground"
+        },
+        "app-components-forms-file-picker--empty": {
+          "id": "app-components-forms-file-picker--empty",
+          "name": "Empty"
+        },
+        "app-components-forms-file-picker--as-link": {
+          "id": "app-components-forms-file-picker--as-link",
+          "name": "As link"
+        },
+        "app-components-forms-file-picker--drag-drop": {
+          "id": "app-components-forms-file-picker--drag-drop",
+          "name": "Drag and drop"
+        },
+        "app-components-forms-file-picker--disabled": {
+          "id": "app-components-forms-file-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-forms-file-picker--local-only": {
+          "id": "app-components-forms-file-picker--local-only",
+          "name": "Local only",
+          "description": "`localOnly`: files are kept client-side and listed with their size."
+        },
+        "app-components-forms-file-picker--remove-asks-for-confirmation": {
+          "id": "app-components-forms-file-picker--remove-asks-for-confirmation",
+          "name": "Remove asks for confirmation",
+          "description": "Removing an uploaded file asks for confirmation first."
+        },
+        "app-components-forms-file-picker--all-variants": {
+          "id": "app-components-forms-file-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

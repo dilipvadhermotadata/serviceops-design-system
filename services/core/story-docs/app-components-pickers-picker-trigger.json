@@ -1,0 +1,42 @@
+{
+  "components": {
+    "app-components-pickers-picker-trigger": {
+      "id": "app-components-pickers-picker-trigger",
+      "name": "FlotoDropdownTrigger",
+      "path": "./stories/product/pickers/PickerTrigger.stories.js",
+      "stories": {
+        "app-components-pickers-picker-trigger--default": {
+          "id": "app-components-pickers-picker-trigger--default",
+          "name": "Default"
+        },
+        "app-components-pickers-picker-trigger--secondary": {
+          "id": "app-components-pickers-picker-trigger--secondary",
+          "name": "Secondary"
+        },
+        "app-components-pickers-picker-trigger--required": {
+          "id": "app-components-pickers-picker-trigger--required",
+          "name": "Required"
+        },
+        "app-components-pickers-picker-trigger--disabled": {
+          "id": "app-components-pickers-picker-trigger--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-picker-trigger--compact": {
+          "id": "app-components-pickers-picker-trigger--compact",
+          "name": "Compact"
+        },
+        "app-components-pickers-picker-trigger--in-pickers": {
+          "id": "app-components-pickers-picker-trigger--in-pickers",
+          "name": "In Pickers",
+          "description": "The real usage: the trigger inside pickers' `#trigger` slot, as on a ticket header."
+        },
+        "app-components-pickers-picker-trigger--all-variants": {
+          "id": "app-components-pickers-picker-trigger--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

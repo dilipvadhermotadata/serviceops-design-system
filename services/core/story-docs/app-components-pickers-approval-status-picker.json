@@ -1,0 +1,38 @@
+{
+  "components": {
+    "app-components-pickers-approval-status-picker": {
+      "id": "app-components-pickers-approval-status-picker",
+      "name": "FlotoApprovalStatusPicker",
+      "path": "./stories/product/pickers/ApprovalStatusPicker.stories.js",
+      "stories": {
+        "app-components-pickers-approval-status-picker--default": {
+          "id": "app-components-pickers-approval-status-picker--default",
+          "name": "Default"
+        },
+        "app-components-pickers-approval-status-picker--preselected": {
+          "id": "app-components-pickers-approval-status-picker--preselected",
+          "name": "Preselected"
+        },
+        "app-components-pickers-approval-status-picker--multiple": {
+          "id": "app-components-pickers-approval-status-picker--multiple",
+          "name": "Multiple"
+        },
+        "app-components-pickers-approval-status-picker--disabled": {
+          "id": "app-components-pickers-approval-status-picker--disabled",
+          "name": "Disabled"
+        },
+        "app-components-pickers-approval-status-picker--open-and-see-options": {
+          "id": "app-components-pickers-approval-status-picker--open-and-see-options",
+          "name": "Open And See Options",
+          "description": "Opens the picker and checks the mocked options are listed."
+        },
+        "app-components-pickers-approval-status-picker--all-variants": {
+          "id": "app-components-pickers-approval-status-picker--all-variants",
+          "name": "All Variants",
+          "description": "Every variant this component offers, with how often the product uses each one."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
